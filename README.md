@@ -1,32 +1,50 @@
-# LightAssets multi-model preference pipeline
+# LLM product-preference elicitation
 
-LightAssets runs the demo's six stages for each selected model, then writes comparison tables across models. OpenAI, Claude, and Gemini use the existing provider clients. Responses, fitted mappings, plots, and prompt/category snapshots are kept inside a unique experiment directory. Profile CSVs are referenced at their original locations.
+This repository tests whether large language models can reproduce aggregate human product preferences—and how the elicitation format changes the answer. The same respondent profiles and product set are sent to OpenAI, Claude, or Gemini models using three prompt styles: direct choice, probability allocation, and preference scores.
 
-## Setup
+The main pipeline collects responses, compares them with a human reference distribution, and runs six analysis stages. Each model is analyzed independently, while comparison-ready CSVs are written at the experiment level. Raw responses, fitted mappings, plots, and snapshots of prompts and categories are preserved for reproducibility.
 
-Use Python 3.10 or newer with a compatible PyTorch wheel. From this folder:
+## Quick start
+
+Requirements: Python 3.10 or newer and a PyTorch wheel compatible with your system.
 
 ```bash
+python3 -m venv .venv
+source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-Set credentials in `.env` or your environment: `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, and/or `GEMINI_API_KEY`. Only selected providers need credentials. Keep actual key values out of model-settings files. Existing `.env` and old outputs are not modified.
-
-## Preview or run
-
-Preview the bundled running-shoes experiment without model requests:
+Preview three bundled running-shoes profiles without an API key or model request:
 
 ```bash
 python scripts/run_pipeline.py --model gpt-4o-mini --num-profiles 3 --dry-run
 ```
 
-Run all six stages for the configured OpenAI model:
+The preview writes rendered prompts to a new timestamped directory under `outputs/`. To run the complete six-stage pipeline, set the credential for the provider you plan to use and remove `--dry-run`:
 
 ```bash
-bash run_all.sh
+export OPENAI_API_KEY="your-key"
+python scripts/run_pipeline.py --model gpt-4o-mini --num-profiles 3
 ```
 
-Select any model IDs supported by your accounts. The following IDs are placeholders except `gpt-4o-mini`:
+You can put credentials in a local `.env` file instead. Supported variables are `OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, and `GEMINI_API_KEY`; only selected providers need a key. Do not put secret values in model-settings JSON files.
+
+> [!CAUTION]
+> Only stage 1 makes model requests, but it can incur provider charges. For N profiles, R repeats, and M models, it plans N × R × 3 × M requests before transient retries.
+
+## Choose a workflow
+
+- `scripts/run_pipeline.py` is the recommended entry point. It runs the demo-compatible collection protocol and any selected analysis stages.
+- `run_all.sh` is a convenience wrapper for the full pipeline. It uses `.venv/bin/python` when available and otherwise uses `python3`.
+- `scripts/run_experiment.py` preserves the original paired collection and aggregation workflow. See the [detailed runner guide](docs/README.md).
+
+Run the full pipeline for the configured OpenAI model:
+
+```bash
+./run_all.sh
+```
+
+Run several models concurrently by supplying model IDs available to your accounts. The Claude and Gemini IDs below are placeholders:
 
 ```bash
 python scripts/run_pipeline.py \
@@ -34,9 +52,7 @@ python scripts/run_pipeline.py \
   --max-workers 3
 ```
 
-Only stage 1 makes API requests. For N profiles, R repeats, and M models, the planned request count is N × R × 3 × M, before transient retries. `--num-profiles` limits the model sample; `--repeats` means responses per profile per style. The demo's misleading use of `--repeats` as a profile limit is not retained.
-
-The default full pipeline uses the demo's running-shoes profiles, 12 options, three prompt templates, and seed 20260907. Its human reference uses **all rows of the human CSV**, even when the model sample is limited. For a matched subset reference, supply a separate subset CSV with `--human-profiles`.
+The default pipeline uses the bundled running-shoes profiles, 12 options, three prompt templates, and seed 20260907. `--num-profiles` takes the first N model profiles, while `--repeats` requests that many responses per profile and prompt style. The human reference still uses **all rows of the human CSV**; pass a separate subset CSV with `--human-profiles` when you need a matched reference sample.
 
 ## Six stages
 
@@ -155,6 +171,26 @@ Two numerical inconsistencies in the demo are corrected: the stage-3 angle uses 
 Provider request transport remains the existing LightAssets implementation; for example, its OpenAI adapter uses Chat Completions while the demo uses Responses. This integration matches the experimental workflow, not bit-for-bit API behavior or stochastic model answers.
 
 The original `python scripts/run_experiment.py` command remains available and defaults to its previous **paired** protocol (shared ordering across styles and weighted mean of per-response softmax probabilities). Use `run_pipeline.py` for the six-stage demo workflow. Existing paired-run files are not silently relabeled or imported into demo analyses.
+
+## Repository guide
+
+```text
+data/categories/       Canonical product names and accepted aliases
+data/demo/             Bundled running-shoes model and human profiles
+data/profiles/         Small synthetic profiles for examples
+prompts/demo/          Templates used by the six-stage pipeline
+scripts/analysis/      Implementations of stages 2–6
+scripts/run_pipeline.py
+                       Main six-stage command-line entry point
+scripts/run_experiment.py
+                       Original paired collection workflow
+docs/Experiments/      Research plans, data notes, and prompt specifications
+docs/Methods/          Detailed analysis-method documentation
+tests/                 Offline unit and integration tests
+outputs/               Generated experiment artifacts
+```
+
+For the research design and source materials, start with the [experiment documentation](docs/Experiments/README_EXPERIMENTS.md). The [methods notes](docs/Methods/) describe the aggregate metrics, Aitchison geometry, coherence standards, and preference-rating optimization in more depth. Run `python scripts/run_pipeline.py --help` for the complete CLI reference.
 
 ## Verification
 
