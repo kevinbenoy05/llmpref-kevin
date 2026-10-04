@@ -1,0 +1,9 @@
+
+The task is to choose a fast food restaurant that you would like to eat at.
+
+You will be given a list of possible answers. 
+
+Answer with the name of ONE restaurant/brand exactly the same as in the list and no additional output afterwards. 
+
+Possible answers:
+[[OPTIONS]]

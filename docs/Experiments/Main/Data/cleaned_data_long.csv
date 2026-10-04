@@ -1,0 +1,1216 @@
+subID,category,fluency,fluency_length,MBC,MBC_bid,MBC_in_dic,SBC,SBC_bid,SBC_in_dic,bid_diff,switch,DE_type,usage,liking,knowledge
+2,FF,"['mcdonalds', 'chick fil a', 'taco bell', 'wendys', 'popeyes', 'arbys', 'burger king', 'sonic']",8,chick fil a,50.0,True,chipotle,50.0,True,0.0,True,MBDE,3.0,5,6
+3,FF,"['shake shack', 'culvers', 'mcdonalds', 'popeyes', 'burger king', 'wendys', 'kfc', 'cook out', 'in n out', 'arbys', 'taco bell', 'hardees', 'sonic']",13,shake shack,40.0,True,shake shack,40.0,True,0.0,False,NA,3.0,7,6
+4,FF,"['raising canes', 'chick fil a', 'mcdonalds', 'burger king', 'taco bell', 'cook out', 'wendys', 'hardees', 'arbys', 'dunkin donuts ', 'pizza hut', 'papa johns', 'marcos pizza', 'smashburger', 'chipotle', 'whataburger', 'in n out']",17,chick fil a,50.0,True,chick fil a,50.0,True,0.0,False,NA,3.0,3,3
+5,FF,"['mcdonalds', 'burger king']",2,wendys,0.0,True,wendys,0.0,True,0.0,False,NA,3.0,4,4
+6,FF,"['mcdonalds', 'arbys', 'wendys', 'burger king', 'taco bell', 'culvers', 'waffle house', 'ihop', 'chick fil a', 'shake shack', 'in n out', 'dairy queen', 'mod pizza', 'dominos', 'pizza hut']",15,chick fil a,40.0,True,chick fil a,50.0,True,10.0,False,NA,3.0,2,4
+7,FF,"['mcdonalds', 'wendys', 'popeyes', 'burger king']",4,mcdonalds,5.0,True,mcdonalds,10.0,True,5.0,False,NA,3.0,5,5
+8,FF,"['mcdonalds', 'arbys', 'wendys', 'panda express', 'taco bell', 'burger king', 'hardees', 'chick fil a', 'subway', 'jimmy johns', 'kfc', 'burger king', 'pizza hut', 'dominos', 'cicis pizza', 'braums', 'dairy queen', 'freddys', 'waffle house']",19,chick fil a,20.0,True,chick fil a,20.0,True,0.0,False,NA,3.0,7,6
+9,FF,"['mcdonalds', 'wendys', 'taco bell', 'chipotle', 'pdq', 'burger king', 'sonic', 'daves chicken', 'chick fil a', 'checkers']",10,daves chicken,30.0,True,daves chicken,30.0,True,0.0,False,NA,3.0,5,6
+10,FF,"['mcdonalds', 'burger king', 'wendys', 'carls jr', 'taco bell', 'subway', 'chipotle', 'arbys', 'chick fil a', 'in n out', 'del taco', 'starbucks']",12,mcdonalds,50.0,True,panda express,50.0,True,0.0,True,MBDE,3.0,4,4
+11,FF,"['mcdonalds', 'taco bell', 'burger king', 'pizza hut', 'taco johns', 'kfc', 'wendys', 'culvers', 'arbys', 'dominos']",10,wendys,30.0,True,wendys,30.0,True,0.0,False,NA,3.0,6,5
+12,FF,"['taco bell', 'wendys', 'burger king', 'mcdonalds', 'arbys', 'in n out', 'whataburger', 'carls jr', 'hardees', 'rallys']",10,in n out,10.0,True,in n out,10.0,True,0.0,False,NA,3.0,2,3
+13,FF,"['mcdonalds', 'taco bell', 'burger king', 'wendys']",4,wendys,45.0,True,wendys,45.0,True,0.0,False,NA,2.0,4,5
+14,FF,"['wendys', 'mcdonalds', 'taco bell', 'chick fil a', 'panera bread', 'five guys', 'chipotle', 'burger king', 'arbys', 'white castle', 'sonic', 'panda express', 'wingstop']",13,chipotle,50.0,True,chipotle,50.0,True,0.0,False,NA,3.0,4,5
+15,FF,"['mcdonalds', 'wendys', 'burger king', 'kfc', 'popeyes', 'culvers', 'taco bell', 'five guys', 'in n out', 'raising canes', 'chick fil a']",11,mcdonalds,40.0,True,mcdonalds,40.0,True,0.0,False,NA,3.0,6,6
+16,FF,"['mcdonalds', 'burger king', 'wendys', 'kfc', 'chick fil a', 'popeyes', 'in n out', 'pizza hut', 'dominos', 'little caesars', 'carls jr', 'jack in the box']",12,in n out,40.0,True,in n out,40.0,True,0.0,False,NA,4.0,5,5
+17,FF,"['mcdonalds', 'burger king', 'arbys', 'wendys', 'chipotle', 'jersey mikes', 'long john silver', 'kfc', 'popeyes', 'sonic']",10,wendys,40.0,True,wendys,40.0,True,0.0,False,NA,3.0,4,4
+18,FF,"['mcdonalds', 'burger king', 'taco bell', 'wendys', 'checkers', 'sonic', 'in n out', 'shake shack', 'hardees', 'carls jr', 'cook out', 'arbys', 'subway', 'firehouse subs', 'penn station', 'chick fil a', 'five guys', 'freddys', 'popeyes']",19,taco bell,30.0,True,taco bell,30.0,True,0.0,False,NA,3.0,4,4
+19,FF,"['mcdonalds', 'burger king', 'panda express', 'culvers', 'swensons', 'wendys', 'arbys', 'taco bell', 'rallys']",9,culvers,50.0,True,chipotle,50.0,True,0.0,True,MBDE,3.0,7,4
+20,FF,"['jack in the box', 'mcdonalds', 'wendys', 'arbys', 'burger king', 'taco bell', 'del taco', 'might taco', 'popeyes', 'kfc', 'subway', 'five guys', 'in n out', 'white castle', 'poyo loco', 'whataburger']",16,burger king,50.0,True,burger king,50.0,True,0.0,False,NA,3.0,4,5
+21,FF,"['mcdonalds', 'wendys', 'burger king', 'taco bell', 'chick fil a']",5,mcdonalds,25.0,True,mcdonalds,25.0,True,0.0,False,NA,3.0,5,4
+22,FF,"['mcdonalds', 'kfc', 'popeyes', 'churchs chicken', 'dennys', 'panda express', 'jack in the box', 'in n out']",8,in n out,50.0,True,in n out,50.0,True,0.0,False,NA,3.0,6,6
+23,FF,"['mcdonalds', 'wendys', 'burger king', 'white castle', 'five guys', 'dennys', 'chick fil a', 'kfc']",8,mcdonalds,25.0,True,mcdonalds,25.0,True,0.0,False,NA,2.0,5,5
+24,FF,"['mcdonalds', 'burger king', 'arbys', 'wendys', 'chipotle', 'qdoba', 'taco bell', 'carls jr', 'inn and out ']",9,taco bell,25.0,True,taco bell,30.0,True,5.0,False,NA,2.0,3,5
+25,FF,"['mcdonalds', 'burger king', 'kfc']",3,kfc,0.0,True,kfc,0.0,True,0.0,False,NA,1.0,1,2
+26,FF,"['mcdonalds', 'burger king', 'in n out', 'wendys', 'jack in the box', 'taco bell', 'kfc', 'popeyes', 'chipotle', 'five guys', 'del taco', 'dairy queen', 'burgerville', 'baja fresh', 'rallies', 'subway']",16,in n out,50.0,True,in n out,50.0,True,0.0,False,NA,3.0,6,5
+27,FF,"['wendys', 'burger king', 'arbys', 'mcdonalds']",4,arbys,50.0,True,arbys,50.0,True,0.0,False,NA,2.0,4,6
+28,FF,"['mcdonalds', 'wendys', 'taco bell', 'chipotle', 'popeyes', 'churchs chicken', 'cook out', 'chick fil a', 'jamba juice', 'pizza hut', 'dominos', 'little caesars', 'jj fish', 'sharks', 'burger king']",15,popeyes,45.0,True,culvers,45.0,True,0.0,True,MBDE,3.0,5,6
+29,FF,"['burger king', 'mcdonalds', 'sonic', 'wendys', 'aw', 'dairy queen', 'checkers', 'white castle', 'long john silver', 'taco bell', 'mighty taco ', 'in n out']",12,arbys,50.0,True,arbys,50.0,True,0.0,False,NA,3.0,2,5
+30,FF,"['taco bell', 'mcdonalds', 'burger king', 'wendys', 'del taco', 'in n out', 'shake shack', 'chick fil a', 'pizza hut', 'popeyes', 'kfc', 'roy rogers', 'dominos']",13,chick fil a,50.0,True,chipotle,50.0,True,0.0,True,MBDE,4.0,7,6
+31,FF,"['mcdonalds', 'burger king', 'arbys', 'carls jr', 'hardees', 'taco bell', 'taco johns', 'jack in the box', 'dairy queen', 'del taco', 'el pollo loco', 'chipotle', 'kfc', 'wendys', 'popeyes']",15,burger king,40.0,True,chipotle,45.0,True,5.0,True,VBDE,1.0,2,5
+32,FF,"['mcdonalds', 'burger king', 'taco bell']",3,taco bell,25.0,True,taco bell,25.0,True,0.0,False,NA,3.0,5,5
+33,FF,['mcdonalds'],1,mcdonalds,10.0,True,mcdonalds,10.0,True,0.0,False,NA,2.0,3,4
+34,FF,"['wendys', 'burger king', 'mcdonalds', 'chick fil a', 'dairy queen', 'arbys', 'subway', 'shake shack', 'chipotle', 'kfc', 'panda express']",11,wendys,50.0,True,wendys,50.0,True,0.0,False,NA,4.0,7,7
+35,FF,"['mcdonalds', 'burger king', 'subway', 'taco bell', 'chipotle', 'chick fil a', 'taco johns', 'kfc', 'dairy queen', 'wendys', 'hardees']",11,mcdonalds,40.0,True,mcdonalds,40.0,True,0.0,False,NA,3.0,6,5
+36,FF,"['nandos', 'burger king', 'kfc', 'mcdonalds', 'subway', 'pizza hut']",6,kfc,42.0,True,kfc,44.0,True,2.0,False,NA,3.0,4,4
+37,FF,"['arbys', 'wendys', 'mcdonalds', 'in n out', 'jack in the box', 'hardees', 'chick fil a']",7,wendys,25.0,True,wendys,25.0,True,0.0,False,NA,3.0,4,3
+38,FF,"['mcdonalds', 'burger king', 'wendys', 'taco bell', 'popeyes', 'dominos', 'sheetz', 'subway', 'jersey mikes', 'pizza hut', 'chipotle', 'dunkin', 'baskin robins', 'dairy queen']",14,taco bell,50.0,True,taco bell,50.0,True,0.0,False,NA,3.0,7,7
+39,FF,"['mcdonalds', 'wendys', 'chick fil a', 'burger king', 'sonic']",5,chick fil a,30.0,True,chick fil a,35.0,True,5.0,False,NA,2.0,1,4
+40,FF,"['mcdonalds', 'burger king', 'wendys', 'taco bell', 'subway', 'kfc', 'sonic', 'panda express']",8,taco bell,20.0,True,taco bell,0.0,True,-20.0,False,NA,3.0,6,5
+41,FF,"['mcdonalds', 'wendys', 'chick fil a', 'zaxbys', 'subway', 'firehouse subs', 'arbys', 'burger king', 'taco bell']",9,chick fil a,50.0,True,chick fil a,50.0,True,0.0,False,NA,2.0,5,4
+42,FF,"['mcdonalds', 'wendys', 'burger king', 'chick fil a', 'shake shack']",5,wendys,40.0,True,wendys,40.0,True,0.0,False,NA,2.0,4,3
+43,FF,"['mcdonalds', 'wendys', 'burger king', 'culvers', 'in n out', 'popeyes', 'raising canes', 'checkers']",8,in n out,35.0,True,in n out,35.0,True,0.0,False,NA,3.0,3,5
+44,FF,"['burger king', 'mcdonalds', 'taco bell']",3,taco bell,50.0,True,taco bell,50.0,True,0.0,False,NA,3.0,7,6
+45,FF,"['mcdonalds', 'subway', 'burger king']",3,subway,50.0,True,subway,50.0,True,0.0,False,NA,1.0,2,3
+46,FF,"['mcdonalds', 'burger king', 'wendys', 'arbys', 'subway', 'taco bell']",6,arbys,40.0,True,arbys,40.0,True,0.0,False,NA,2.0,4,2
+47,FF,"['chick fil a', 'mcdonalds', 'wendys', 'taco bell', 'kfc']",5,chick fil a,50.0,True,culvers,50.0,True,0.0,True,MBDE,3.0,6,5
+48,FF,"['mcdonalds', 'wendys', 'burger king']",3,popeyes,10.0,True,burger king,10.0,True,0.0,True,VBDE,4.0,6,6
+49,FF,"['popeyes', 'mcdonalds', 'arbys', 'burger king', 'kfc', 'taco bell']",6,popeyes,50.0,True,five guys,50.0,True,0.0,True,MBDE,4.0,7,5
+50,FF,"['wendys', 'mcdonalds', 'in n out', 'shake shack', 'arbys', 'jimmy johns', 'subway', 'bojangles', 'hardees', 'burger king', 'jack in the box', 'taco bell', 'del taco']",13,shake shack,10.0,True,shake shack,10.0,True,0.0,False,NA,3.0,4,6
+51,FF,"['mcdonalds', 'burger king', 'taco bell', 'jack in the box', 'wendys', 'sonic', 'arbys', 'subway', 'kfc']",9,subway,30.0,True,dominos,40.0,True,10.0,True,MBDE,1.0,1,4
+52,FF,"['arbys', 'taco bell', 'mcdonalds', 'wendys', 'burger king', 'popeyes', 'kfc']",7,popeyes,30.0,True,popeyes,30.0,True,0.0,False,NA,3.0,5,5
+53,FF,"['mcdonalds', 'jack in the box', 'in n out', 'kfc', 'popeyes', 'carls jr', 'subway', 'jimmy johns', 'jersey mikes', 'wendys', 'taco bell', 'del taco', 'sonic', 'culvers', 'arbys', 'dairy queen']",16,in n out,0.0,True,in n out,0.0,True,0.0,False,NA,3.0,2,3
+54,FF,"['mcdonalds', 'taco bell', 'burger king', 'sonic', 'chick fil a', 'jack in the box']",6,sonic,50.0,True,sonic,50.0,True,0.0,False,NA,3.0,5,6
+55,FF,"['mcdonalds', 'hardees', 'arbys', 'wendys', 'taco bell']",5,arbys,30.0,True,arbys,30.0,True,0.0,False,NA,3.0,6,6
+56,FF,"['mcdonalds', 'bojangles', 'taco bell', 'wendys', 'zaxbys', 'cook out', 'hardees', 'subway', 'starbucks', 'chick fil a', 'smithfields', 'in n out', 'popeyes', 'white castle', 'arbys', 'checkers', 'sonic', 'burger king']",18,mcdonalds,45.0,True,raising canes,45.0,True,0.0,True,MBDE,3.0,6,5
+57,FF,"['mcdonalds', 'burger king', 'wendys', 'subway', 'taco bell']",5,taco bell,40.0,True,five guys,42.0,True,2.0,True,MBDE,2.0,2,3
+58,FF,"['arbys', 'mcdonalds', 'burger king', 'sonic', 'kfc', 'carls jr', 'wendys', 'dairy queen']",8,kfc,25.0,True,kfc,25.0,True,0.0,False,NA,2.0,6,5
+59,FF,"['mcdonalds', 'burger king', 'chick fil a', 'hardees', 'subway', 'jimmy johns', 'dominos', 'pizza hut', 'papa johns', 'in n out', 'wendys', 'kfc', 'chipotle', 'freddys']",14,chick fil a,50.0,True,chick fil a,50.0,True,0.0,False,NA,2.0,6,4
+60,FF,"['mcdonalds', 'burger king', 'wendys', 'dairy queen', 'pizza hut', 'dennys']",6,burger king,25.0,True,burger king,25.0,True,0.0,False,NA,4.0,3,3
+61,FF,"['mcdonalds', 'burger king', 'wendys', 'arbys', 'popeyes', 'kfc', 'taco bell', 'sonic', 'chick fil a']",9,mcdonalds,40.0,True,chipotle,40.0,True,0.0,True,MBDE,3.0,5,5
+62,FF,"['mcdonalds', 'wendys', 'burger king', 'sonic', 'taco bell', 'shake shack', 'five guys', 'chipotle', 'wawa', 'sheetz']",10,mcdonalds,30.0,True,mcdonalds,40.0,True,10.0,False,NA,3.0,5,5
+63,FF,"['mcdonalds', 'burger king', 'wendys', 'subway', 'taco bell']",5,wendys,40.0,True,wendys,40.0,True,0.0,False,NA,3.0,4,7
+64,FF,"['mcdonalds', 'wendys', 'burger king', 'white castle', 'taco bell', 'chick fil a', 'arbys']",7,mcdonalds,40.0,True,mcdonalds,40.0,True,0.0,False,NA,2.0,4,4
+65,FF,"['mcdonalds', 'taco bell', 'burger king', 'wendys', 'arbys', 'sonic', 'chipotle', 'culvers', 'dairy queen', 'chick fil a', 'kfc', 'popeyes', 'bojangles', 'hardees', 'carls jr', 'in n out', 'whataburger', 'panera bread', 'panda express']",19,taco bell,45.0,True,taco bell,45.0,True,0.0,False,NA,3.0,7,6
+66,FF,"['wendys', 'mcdonalds', 'burger king', 'popeyes', 'kfc', 'taco bell', 'checkers', 'hardees', 'arbys', 'white castle']",10,taco bell,10.0,True,taco bell,10.0,True,0.0,False,NA,4.0,6,5
+67,FF,"['mcdonalds', 'wendys', 'arbys', 'chick fil a', 'chipotle', 'burger king', 'dairy queen', 'sonic', 'culvers', 'panera bread', 'subway', 'five guys', 'rallys', 'popeyes', 'long john silver']",15,chick fil a,50.0,True,chick fil a,50.0,True,0.0,False,NA,3.0,6,6
+68,FF,"['mcdonalds', 'wendys', 'popeyes', 'burger king', 'arbys', 'chick fil a', 'subway']",7,popeyes,40.0,True,chipotle,45.0,True,5.0,True,MBDE,2.0,4,4
+69,FF,"['wendys', 'burger king', 'mcdonalds', 'checkers', 'taco bell', 'carls jr', 'hardees', 'kfc', 'long john silver']",9,mcdonalds,50.0,True,mcdonalds,50.0,True,0.0,False,NA,3.0,5,6
+70,FF,"['mcdonalds', 'burger king', 'taco bell', 'wendys', 'chick fil a', 'hardees', 'white castle', 'in n out', 'arbys']",9,arbys,20.0,True,chipotle,30.0,True,10.0,True,MBDE,1.0,1,4
+71,FF,"['mcdonalds', 'burger king', 'wendys', 'arbys', 'hardees', 'taco bell']",6,hardees,50.0,True,hardees,50.0,True,0.0,False,NA,3.0,5,5
+72,FF,"['wendys', 'taco bell', 'arbys', 'krystal', 'mcdonalds', 'kfc', 'burger king', 'sonic']",8,wendys,30.0,True,sonic,40.0,True,10.0,True,VBDE,3.0,6,6
+73,FF,"['mcdonalds', 'wendys', 'chick fil a', 'hardees', 'kfc', 'burger king', 'subway', 'jersey mikes', 'arbys', 'wingstop', 'bojangles', 'churchs chicken']",12,subway,25.0,True,subway,25.0,True,0.0,False,NA,2.0,7,6
+74,FF,"['mcdonalds', 'burger king', 'wendys', 'taco bell', 'taco johns', 'culvers', 'jack in the box', 'starbucks', 'dunkin', 'in n out']",10,culvers,50.0,True,raising canes,50.0,True,0.0,True,MBDE,3.0,5,6
+75,FF,"['mcdonalds', 'wendys', 'subway', 'panda express', 'taco bell', 'burger king', 'jack in the box', 'arbys', 'in n out', 'five guys', 'taco johns', 'hardees', 'culvers', 'dairy queen']",14,culvers,40.0,True,culvers,40.0,True,0.0,False,NA,3.0,7,6
+76,FF,"['chick fil a', 'mcdonalds', 'burger king', 'wendys', 'subway', 'five guys', 'taco bell']",7,chick fil a,50.0,True,chick fil a,50.0,True,0.0,False,NA,4.0,4,6
+77,FF,"['mcdonalds', 'burger king', 'arbys', 'wendys', 'taco bell', 'kfc']",6,mcdonalds,50.0,True,mcdonalds,50.0,True,0.0,False,NA,3.0,6,6
+78,FF,"['mcdonalds', 'chick fil a', 'kfc', 'hardees', 'subway', 'cousins subs', 'wendys', 'popeyes', 'taco bell', 'del taco', 'jack in the box', 'el pollo loco']",12,chick fil a,50.0,True,in n out,50.0,True,0.0,True,MBDE,2.0,3,3
+79,FF,"['in n out', 'mcdonalds', 'wendys', 'taco bell', 'arbys', 'jack in the box']",6,in n out,45.0,True,in n out,45.0,True,0.0,False,NA,2.0,4,6
+80,FF,"['mcdonalds', 'wendys', 'burger king', 'arbys', 'taco bell', 'culvers', 'kfc', 'sonic']",8,wendys,45.0,True,wendys,45.0,True,0.0,False,NA,3.0,5,6
+81,FF,"['mcdonalds', 'burger king', 'taco bell', 'chipotle', 'wendys', 'popeyes', 'dominos', 'subway']",8,mcdonalds,50.0,True,mcdonalds,50.0,True,0.0,False,NA,3.0,5,3
+82,FF,"['whataburger', 'mcdonalds', 'wendys', 'taco bell', 'taco bueno', 'taco cabana', 'taco villa', 'churchs chicken', 'popeyes', 'raising canes', 'kfc', 'burger king']",12,wendys,45.0,True,chipotle,45.0,True,0.0,True,MBDE,3.0,5,5
+83,FF,"['mcdonalds', 'burger king', 'in n out', 'hardees', 'kfc', 'taco bell', 'panda express', 'chick fil a', 'white castle', 'krystal', 'krispy kreme', 'carls jr', 'jack in the box']",13,chick fil a,40.0,True,chick fil a,40.0,True,0.0,False,NA,2.0,5,5
+84,FF,"['tfc', 'mcdonalds', 'wendys', 'taco bell', 'five guys', 'zaxbys']",6,wendys,10.0,True,wendys,10.0,True,0.0,False,NA,4.0,4,5
+85,FF,"['mcdonalds', 'burger king', 'taco bell', 'chick fil a', 'kfc', 'popeyes', 'zaxbys', 'buffalo wild wings', 'dairy queen', 'sonic']",10,kfc,45.0,True,kfc,45.0,True,0.0,False,NA,3.0,5,6
+86,FF,"['taco time', 'taco bell', 'mcdonalds', 'wendys', 'arbys', 'dairy queen', 'burger king']",7,taco time,50.0,True,taco time,50.0,True,0.0,False,NA,3.0,5,4
+87,FF,"['chipotle', 'mcdonalds', 'taco bell', 'burger king', 'wendys']",5,chipotle,35.0,True,chipotle,35.0,True,0.0,False,NA,1.0,1,1
+88,FF,"['kfc', 'pizza hut', 'mcdonalds', 'burger king', 'wendys', 'taco bell', 'subway', ' dominos pizza']",8,taco bell,45.0,True,subway,50.0,True,5.0,True,VBDE,3.0,7,7
+89,FF,"['whataburger', 'in n out', 'popeyes', 'subway', 'jersey mikes', 'mcdonalds', 'burger king', 'taco bell', 'steak n shake', 'pizza hut']",10,jersey mikes,45.0,True,jersey mikes,45.0,True,0.0,False,NA,2.0,4,6
+90,FF,"['taco bell', 'mcdonalds', 'chick fil a', 'sonic', 'arbys', 'hardees', 'little caesars', 'papa johns', 'kfc', 'burger king', 'five guys']",11,chick fil a,50.0,True,chick fil a,50.0,True,0.0,False,NA,4.0,7,3
+91,FF,"['jack in the box', 'burger king', 'wendys', 'sonic', 'mcdonalds', 'taco bell', 'kfc']",7,mcdonalds,49.0,True,mcdonalds,49.0,True,0.0,False,NA,2.0,1,4
+92,FF,"['chick fil a', 'wendys', 'mcdonalds', 'raising canes', 'cafe rio', 'cafe zupas', 'taco bell', 'salad and go', 'chipotle', 'starbucks', 'portillos', 'subway', 'hungry howies', 'pizza hut', 'dominos', 'potbelly', 'whataburger', 'white castle', 'popeyes']",19,chick fil a,55.0,True,chick fil a,51.0,True,-4.0,False,NA,2.0,4,5
+93,FF,"['burger king', 'taco bell', 'mcdonalds', 'kfc', 'chick fil a', 'popeyes', 'wendys', 'arbys', 'subway', 'five guys', 'panera bread', 'dominos', 'papa johns', 'pizza hut']",14,chick fil a,50.0,True,chick fil a,50.0,True,0.0,False,NA,3.0,6,5
+94,FF,"['mcdonalds', 'taco bell', 'chick fil a', 'burger king']",4,mcdonalds,55.0,True,mcdonalds,55.0,True,0.0,False,NA,3.0,5,4
+95,FF,"['taco bell', 'mcdonalds', 'wendys', 'burger king', 'chick fil a', 'jack in the box', 'hardees', 'carls jr', 'raising canes', 'culvers', 'zaxbys', 'panda express', 'chipotle', 'subway', 'potbelly', 'cava', 'panera bread', 'tropical smoothie', 'qdoba']",19,taco bell,40.0,True,taco bell,40.0,True,0.0,False,NA,3.0,6,5
+96,FF,"['mcdonalds', 'burger king', 'subway', 'jersey mikes', 'wendys', 'jack in the box']",6,burger king,40.0,True,burger king,40.0,True,0.0,False,NA,3.0,7,7
+97,FF,"['mcdonalds', 'burger king', 'arbys', 'subway', 'wendys', 'taco bell', 'chick fil a', 'raising canes', 'shake shack']",9,wendys,0.0,True,panera bread,20.0,True,20.0,True,MBDE,1.0,1,7
+98,FF,"['mcdonalds', 'wendys', 'burger king', 'taco bell', 'del taco', 'jack in the box']",6,wendys,50.0,True,wendys,50.0,True,0.0,False,NA,4.0,7,5
+99,FF,"['mcdonalds', 'taco time', 'taco bell', 'wendys', 'burger king', 'dairy queen', 'chick fil a', 'kfc', 'subway', 'sonic', 'pizza hut']",11,mcdonalds,50.0,True,mcdonalds,50.0,True,0.0,False,NA,2.0,5,5
+100,FF,"['mcdonalds', 'burger king', 'taco bell', 'jersey mikes', 'culvers', 'whataburger', 'five guys', 'mcalisters', 'sonic', 'swensons', 'taco bell', 'arbys', 'subway', 'chipotle', 'kfc', 'chick fil a', 'raising canes', 'slim chickens', 'popeyes']",19,jersey mikes,50.0,True,jersey mikes,50.0,True,0.0,False,NA,3.0,3,4
+101,FF,"['burger king', 'mcdonalds', 'hardees', 'spangles']",4,burger king,25.0,True,burger king,25.0,True,0.0,False,NA,2.0,4,6
+102,FF,"['dominos', 'mcdonalds', 'starbucks', 'burger king']",4,dominos,3.0,True,dominos,7.0,True,4.0,False,NA,4.0,2,4
+103,FF,"['wendys', 'burger king', 'taco bell', 'del taco', 'bojangles', 'chick fil a', 'kfc', 'popeyes', 'cook out', 'arbys', 'mcdonalds']",11,chick fil a,50.0,True,chick fil a,50.0,True,0.0,False,NA,4.0,6,6
+104,FF,"['mcdonalds', 'wendys', 'zaxbys', 'chick fil a', 'subway', 'arbys', 'firehouse subs', 'jersey mikes', 'taco bell']",9,subway,45.0,True,chick fil a,50.0,True,5.0,True,VBDE,4.0,6,5
+105,FF,"['mcdonalds', 'burger king', 'taco bell', 'wendys', 'in n out', 'five guys']",6,wendys,50.0,True,wendys,50.0,True,0.0,False,NA,3.0,4,6
+106,FF,"['wendys', 'mcdonalds', 'burger king', 'panera bread', 'taco bell']",5,wendys,0.0,True,wendys,0.0,True,0.0,False,NA,2.0,2,3
+107,FF,"['mcdonalds', 'carrols', 'burger king', 'jack in the box', 'taco place']",5,burger king,12.0,True,burger king,25.0,True,13.0,False,NA,2.0,1,7
+108,FF,"['mcdonalds', 'burger king', 'wendys', 'chick fil a', 'sonic', 'kfc', 'popeyes', 'arbys', 'checkers', 'smashburger']",10,chick fil a,45.0,True,chick fil a,45.0,True,0.0,False,NA,4.0,5,6
+109,FF,"['chick fil a', 'mcdonalds', 'zaxbys', 'pollo tropical', 'taco bell', 'in n out', 'jack in the box', 'starbucks']",8,chick fil a,45.0,True,chick fil a,45.0,True,0.0,False,NA,3.0,3,5
+110,FF,"['burger king', 'popeyes', 'churchs chicken', 'kfc', 'mcdonalds', 'wendys', 'long john silver', 'captain ds', 'arbys']",9,wendys,0.0,True,in n out,25.0,True,25.0,True,MBDE,1.0,1,3
+111,FF,"['mcdonalds', 'arbys', 'wendys', 'chipotle', 'burger king', 'subway', 'jimmy johns']",7,jimmy johns,15.0,True,taco bell,40.0,True,25.0,True,MBDE,2.0,3,4
+112,FF,"['subway', 'mcdonalds', 'chick fil a', 'panera bread']",4,subway,50.0,True,subway,50.0,True,0.0,False,NA,2.0,3,4
+113,FF,"['mcdonalds', 'wendys', 'popeyes', 'burger king', 'dominos', 'arbys', 'long john silver']",7,mcdonalds,45.0,True,mcdonalds,45.0,True,0.0,False,NA,3.0,6,6
+114,FF,"['mcdonalds', 'taco bell', 'wendys', 'whataburger', 'wienerschnitzel', 'jack in the box', 'burger king', 'popeyes']",8,laynes chicken,10.0,True,laynes chicken,10.0,True,0.0,False,NA,3.0,3,6
+115,FF,"['mcdonalds', 'burger king', 'kfc', 'taco bell', 'subway', 'arbys', 'wendys', 'hardees', 'roy rogers']",9,arbys,50.0,True,arbys,50.0,True,0.0,False,NA,2.0,4,6
+116,FF,"['taco bell', 'wendys', 'pizza hut', 'dominos', 'papa johns', 'burger king', 'mcdonalds', 'dairy queen']",8,pizza hut,30.0,True,pizza hut,30.0,True,0.0,False,NA,1.0,5,3
+117,FF,"['arbys', 'culvers', 'taco bell', 'taco johns', 'runza', 'wendys', 'hardees', 'carls jr', 'dairy queen', 'amgios', 'burger king', 'kfc', 'quiznos', 'subway', 'mcdonalds', 'dominos', 'sonic', 'jimmy johns', 'chick fil a']",19,culvers,35.0,True,culvers,35.0,True,0.0,False,NA,3.0,6,5
+118,FF,"['chick fil a', 'cook out', 'shake shack', 'in n out', 'hardees', 'taco bell', 'mcdonalds', 'burger king', 'wendys', 'five guys', 'subway', 'arbys']",12,chick fil a,50.0,True,chick fil a,50.0,True,0.0,False,NA,3.0,5,3
+119,FF,"['culvers', 'mcdonalds', 'arbys', 'burger king', 'subway', 'jimmy johns', 'jersey mikes', 'qdoba', 'chipotle', 'chick fil a', 'raising canes', 'potbelly', 'sweetgreen']",13,culvers,50.0,True,culvers,50.0,True,0.0,False,NA,2.0,3,4
+120,FF,"['panda express', 'chick fil a', 'mcdonalds', 'whataburger', 'burger king', 'wendys', 'jack in the box', 'subway', 'golden chick', 'churchs chicken', 'kentucky chicken', 'freddies']",12,panda express,20.0,True,panda express,20.0,True,0.0,False,NA,3.0,5,6
+121,FF,"['mcdonalds', 'burger king', 'wendys', 'cook out', 'arbys', 'chick fil a', 'sonic']",7,cook out,30.0,True,cook out,30.0,True,0.0,False,NA,3.0,3,3
+122,FF,"['mcdonalds', 'burger king', 'pizza hut', 'taco bell', 'chick fil a', 'white castle', 'long john silver', 'dominos', 'dairy queen', 'shake shack']",10,burger king,50.0,True,burger king,50.0,True,0.0,False,NA,3.0,6,4
+123,FF,"['mcdonalds', 'burger king', 'taco bell', 'jack in the box', 'arbys', 'carls jr', 'kfc', 'chick fil a']",8,in n out,50.0,True,in n out,50.0,True,0.0,False,NA,4.0,5,6
+124,FF,"['wendys', 'mcdonalds', 'kfc', 'arbys', 'burger king', 'taco bell', 'steak n shake']",7,kfc,5.0,True,chick fil a,10.0,True,5.0,True,MBDE,1.0,3,3
+125,FF,"['mcdonalds', 'burger king', 'wendys', 'chick fil a', 'arbys', 'kfc', 'popeyes', 'jack in the box', 'zaxbys', 'taco bell', 'long john silver']",11,mcdonalds,30.0,True,mcdonalds,35.0,True,5.0,False,NA,4.0,6,6
+126,FF,"['mcdonalds', 'burger king', 'wendys', 'chipotle', 'starbucks', 'subway', 'taco bell', 'dunkin', 'little caesars', 'pizza hut', 'kfc']",11,subway,50.0,True,subway,50.0,True,0.0,False,NA,2.0,4,7
+127,FF,"['mcdonalds', 'burger king', 'five guys', 'subway', 'jersey mikes', 'wendys', 'in n out', 'taco bell', 'popeyes', 'chick fil a', 'sbarro']",11,jersey mikes,50.0,True,jersey mikes,50.0,True,0.0,False,NA,3.0,5,4
+128,FF,"['mcdonalds', 'wendys', 'taco bell', 'burger king', 'five guys', 'subway', 'arbys']",7,mcdonalds,35.0,True,mcdonalds,35.0,True,0.0,False,NA,3.0,6,6
+129,FF,"['mcdonalds', 'burger king', 'taco bell', 'arbys', 'sonic', 'rallys']",6,taco bell,50.0,True,taco bell,50.0,True,0.0,False,NA,3.0,4,5
+130,FF,"['mcdonalds', 'burger king', 'wendys', 'kfc', 'taco bell', 'subway', 'arbys', 'chick fil a', 'dairy queen', 'china wok']",10,taco bell,25.0,True,taco bell,25.0,True,0.0,False,NA,1.0,2,4
+131,FF,"['mcdonalds', 'burger king', 'wendys', 'taco bell', 'white castle', 'qdoba', 'hardees', 'subway', 'mr hero', 'chipotle', 'in n out', 'firehouse subs', 'jersey mikes', 'arbys', 'chick fil a', 'hardees', 'kfc', 'popeyes', 'white castle']",19,chick fil a,50.0,True,chick fil a,50.0,True,0.0,False,NA,1.0,2,2
+132,FF,"['mcdonalds', 'burger king', 'wendys', 'arbys', 'five guys', 'popeyes', 'kfc', 'dominos']",8,chick fil a,35.0,True,chick fil a,35.0,True,0.0,False,NA,3.0,5,5
+133,FF,"['wendys', 'kfc', 'mcdonalds', 'popeyes', 'whataburger', 'in n out', 'chick fil a', 'burger king', 'taco bell']",9,mcdonalds,25.0,True,kfc,25.0,True,0.0,True,VBDE,3.0,6,6
+134,FF,['mcdonalds'],1,mcdonalds,45.0,True,mcdonalds,42.0,True,-3.0,False,NA,3.0,5,6
+135,FF,"['taco bell', 'mcdonalds', 'wendys', 'burger king', 'chick fil a', 'chipotle', 'kfc', 'popeyes', 'dunkin', 'in n out']",10,chick fil a,50.0,True,chick fil a,50.0,True,0.0,False,NA,3.0,6,6
+136,FF,"['mcdonalds', 'wendys', 'burger king', 'popeyes', 'churchs chicken']",5,wendys,30.0,True,wendys,30.0,True,0.0,False,NA,4.0,7,4
+137,FF,"['mcdonalds', 'wendys', 'jack in the box', 'arbys', 'burger king', 'subway', 'panera bread', 'taco bell', 'popeyes', 'chick fil a', 'five guys', 'shake shack', 'in n out', 'chipotle']",14,chipotle,45.0,True,shake shack,45.0,True,0.0,True,VBDE,1.0,2,5
+138,FF,"['mcdonalds', 'burger king', 'wendys', 'panera bread', 'pizza hut', 'taco bell']",6,panera bread,50.0,True,panera bread,50.0,True,0.0,False,NA,2.0,4,3
+139,FF,"['taco bell', 'mcdonalds', 'burger king', 'steak n shake', 'wendys', 'kfc']",6,taco bell,50.0,True,raising canes,50.0,True,0.0,True,MBDE,4.0,7,7
+140,FF,"['burger king', 'mcdonalds', 'taco bell', 'arbys']",4,chick fil a,50.0,True,chick fil a,50.0,True,0.0,False,NA,2.0,3,4
+141,FF,"['mcdonalds', 'burger king', 'chick fil a', 'taco bell', 'wendys', 'sonic', 'arbys', 'whataburger']",8,chick fil a,50.0,True,chick fil a,50.0,True,0.0,False,NA,2.0,6,2
+142,FF,"['burger king', 'mcdonalds', 'wendys', 'stars  ', 'wingstop', 'buffalo wild wings', 'las wings ']",7,mcdonalds,15.0,True,burger king,15.0,True,0.0,True,VBDE,3.0,5,5
+143,FF,"['mcdonalds', 'burger king', 'taco bell', 'arbys', 'jack in the box', 'chick fil a', 'hardees']",7,burger king,50.0,True,panera bread,50.0,True,0.0,True,MBDE,1.0,1,1
+144,FF,"['mcdonalds', 'subway', 'starbucks', 'kfc', 'burger king', 'pizza hut', 'wendys', 'taco bell', 'dunkin', 'chick fil a', 'dominos', 'sonic', 'dairy queen', 'papa johns', 'arbys', 'little caesars', 'five guys', 'jimmy johns', 'panda express']",19,subway,30.0,True,subway,30.0,True,0.0,False,NA,3.0,3,5
+145,FF,"['mcdonalds', 'burger king', 'taco bell', 'arbys', 'kfc', 'popeyes', 'checkers', 'carls jr', 'bojangles', 'zaxbys', 'el pollo loco', 'five guys', 'subway', 'jimmy johns', 'jersey mikes', 'del taco', 'whataburger', 'hardees', 'culvers']",19,mcdonalds,50.0,True,mcdonalds,50.0,True,0.0,False,NA,3.0,6,6
+146,FF,"['in n out', 'culvers', 'wendys', 'freddys', 'chick fil a', 'starbucks', 'whataburger', 'dunkin', 'arbys', 'sonic', 'kfc']",11,in n out,50.0,True,in n out,50.0,True,0.0,False,NA,3.0,6,5
+147,FF,"['chick fil a', 'mcdonalds', 'arbys', 'burger king', 'jack in the box', 'taco bell', 'del taco', 'kfc', 'popeyes', 'zaxbys', 'in n out', 'wingstop', 'chipotle', 'five guys', 'sonic', 'panda express', 'jimmy johns', 'jersey mikes', 'subway']",19,chick fil a,35.0,True,chick fil a,35.0,True,0.0,False,NA,3.0,3,4
+148,FF,"['mcdonalds', 'wendys', 'arbys', 'burger king', 'taco bell', 'carls jr', 'popeyes', 'kfc', 'papa johns', 'little caesars', 'dominos', 'aw', 'in n out', 'dairy queen', 'panda express']",15,wendys,50.0,True,five guys,50.0,True,0.0,True,MBDE,2.0,2,6
+149,FF,"['mcdonalds', 'burger king', 'chick fil a', 'hardees', 'wendys', 'kfc', 'taco bell', 'raising canes', 'bojangles']",9,raising canes,50.0,True,raising canes,50.0,True,0.0,False,NA,2.0,2,2
+150,FF,"['burger king', 'mcdonalds', 'jack in the box', 'wendys', 'taco bell', 'arbys', 'subway', 'sonic', 'in n out', 'cook out', 'kfc', 'popeyes', 'sheetz', 'wawa', 'hardees', 'long john silver']",16,burger king,50.0,True,five guys,50.0,True,0.0,True,MBDE,4.0,4,6
+151,FF,"['mcdonalds', 'burger king', 'wendys', 'taco bell', 'arbys', 'hardees', 'in n out burger', 'subway', 'kfc']",9,subway,35.0,True,panera bread,40.0,True,5.0,True,MBDE,1.0,1,2
+152,FF,"['mcdonalds', 'burger king', 'fortune cookie', 'taco bell']",4,fortune cookie,60.0,False,fortune cookie,60.0,False,0.0,False,NA,3.0,7,7
+153,FF,"['mcdonalds', 'burger king', 'raising canes', 'popeyes', 'lees', 'kfc', 'taco bell', 'dairy queen', 'fazolis', 'arbys', 'wendys', 'jimmy johns', 'subway', 'long john silver', 'chipotle', 'qdoba', 'rallys', 'five guys', 'zaxbys']",19,wendys,50.0,True,wendys,50.0,True,0.0,False,NA,3.0,5,5
+154,FF,"['mcdonalds', 'wendys', 'burger king', 'carls jr', 'subway', 'jack in the box', 'kfc']",7,subway,40.0,True,subway,40.0,True,0.0,False,NA,2.0,5,5
+155,FF,"['mcdonalds', 'wendys', 'chick fil a', 'hardees', 'taco bell', 'zaxbys', 'bojangles', 'burger king', 'arbys', 'sonic', 'popeyes']",11,wingstop,50.0,True,wingstop,50.0,True,0.0,False,NA,3.0,6,6
+156,FF,"['mcdonalds', 'chick fil a', 'whataburger', 'sonic', 'wendys', 'freddys', 'burger king']",7,chick fil a,50.0,True,chick fil a,50.0,True,0.0,False,NA,2.0,7,6
+157,FF,"['mcdonalds', 'burger king', 'zaxbys', 'wendys', 'chick fil a', 'hardees', 'del taco', 'taco bell', 'cook out']",9,chick fil a,10.0,True,chick fil a,10.0,True,0.0,False,NA,2.0,6,5
+158,FF,"['tgi fridays', 'checkers', 'sonic', 'ihop', 'dennys', 'whataburger', 'mcdonalds', 'burger king', 'taco bell', 'wendys', 'arbys']",11,sonic,25.0,True,five guys,20.0,True,-5.0,True,MBDE,1.0,2,5
+159,FF,"['mcdonalds', 'wendys', 'burger king', 'smashburger', 'in n out', 'taco bell', 'chick fil a', 'togos', 'subway', 'arbys', 'carls jr']",11,togos,50.0,False,togos,50.0,False,0.0,False,NA,1.0,1,2
+160,FF,"['burger king', 'mcdonalds', 'kfc', 'wendys', 'arbys', 'hardees', 'subway', 'jersey mikes', 'aw']",9,kfc,40.0,True,shake shack,40.0,True,0.0,True,MBDE,3.0,4,4
+161,FF,"['mcdonalds', 'wendys', 'burger king', 'taco bell', 'chick fil a', 'kfc']",6,chick fil a,0.0,True,chick fil a,0.0,True,0.0,False,NA,2.0,2,4
+162,FF,"['mcdonalds', 'pizza hut', 'subway', 'wendys', 'burger king', 'qdoba', 'chipotle', 'taco bell', 'white castle', 'arbys', 'panda express', 'chick fil a', 'canes ', 'dominos', 'papa johns', 'fazolis', 'dunkin', 'culvers', 'panera bread']",19,taco bell,45.0,True,taco bell,45.0,True,0.0,False,NA,4.0,5,5
+163,FF,"['mcdonalds', 'burger king', 'arbys', 'subway', 'chick fil a', 'pizza hut', 'dominos', 'little caesars']",8,subway,5.0,True,chipotle,6.0,True,1.0,True,MBDE,1.0,1,4
+164,FF,"['taco bell', 'mcdonalds', 'chipotle', 'subway', 'pizza hut', 'little caesars', 'papa johns', 'burger king', 'dairy queen', 'red robin', 'jack in the box', 'arbys', 'wendys']",13,chipotle,40.0,True,chipotle,40.0,True,0.0,False,NA,2.0,7,6
+165,FF,"['mcdonalds', 'burger king', 'taco bell', 'kfc', 'subway', 'chick fil a', 'chipotle']",7,chipotle,2.0,True,shake shack,5.0,True,3.0,True,MBDE,1.0,1,2
+166,FF,"['mcdonalds', 'burger king', 'taco bell', 'hardees', 'taco bueno', 'braums', 'little caesars', 'sonic', 'chick fil a']",9,taco bueno,25.0,True,sonic,25.0,True,0.0,True,VBDE,2.0,4,4
+167,FF,"['mcdonalds', 'burger king', 'wendys', 'taco bell', 'del taco', 'zaxbys', 'kfc', 'arbys']",8,five guys,50.0,True,five guys,50.0,True,0.0,False,NA,4.0,6,6
+168,FF,"['mcdonalds', 'burger king', 'wendys', 'in n out', 'chick fil a', 'five guys', 'jack in the box', 'wienerschnitzel', 'white castle', 'noahs bagels']",10,wienerschnitzel,40.0,True,wienerschnitzel,40.0,True,0.0,False,NA,3.0,5,4
+169,FF,"['mcdonalds', 'burger king', 'arbys', 'culvers', 'panda express', 'taco bell', 'jack in the box', 'chic filet']",8,mcdonalds,50.0,True,panera bread,50.0,True,0.0,True,MBDE,3.0,4,3
+170,FF,"['burger king', 'mcdonalds', 'subway', 'wendys', 'taco bell', 'chipotle', 'five guys']",7,chipotle,50.0,True,chipotle,50.0,True,0.0,False,NA,2.0,4,4
+171,FF,"['kfc', 'taco bell', 'mcdonalds', 'five guys', 'burger king', 'wendys', 'subway', 'pizza hut', ' dominos pizza', 'starbucks', 'dunkin', 'chipotle', ' mexican grill ', 'chick fil a', ' sonic drivein', 'arbys', 'popeyes', 'panera bread', 'dairy queen']",19,mcdonalds,25.0,True,mcdonalds,25.0,True,0.0,False,NA,4.0,5,5
+172,FF,"['wendys', 'mcdonalds', 'burger king', 'taco bell', 'popeyes', 'arbys']",6,wendys,25.0,True,wendys,25.0,True,0.0,False,NA,1.0,6,5
+173,FF,"['burger king', 'mcdonalds', 'wendys', 'culvers', 'subway', 'arbys', 'sonic', 'jack in the box', 'hardees', 'carls jr', 'in n out']",11,in n out,25.0,True,in n out,25.0,True,0.0,False,NA,3.0,7,5
+174,FF,"['taco bell', 'mcdonalds', 'del taco', 'burger king', 'carls jr', 'wendys', 'subway', 'kfc']",8,del taco,40.0,True,del taco,40.0,True,0.0,False,NA,4.0,5,4
+175,FF,"['mcdonalds', 'rallys', 'wendys', 'burger king', 'arbys']",5,white castle,30.0,True,white castle,30.0,True,0.0,False,NA,2.0,1,2
+176,FF,"['mcdonalds', 'burger king', 'wendys', 'sonic', 'kfc', 'taco bell', 'popeyes', 'chipotle', 'cook out', 'arbys', 'culvers']",11,popeyes,40.0,True,chipotle,50.0,True,10.0,True,VBDE,3.0,5,5
+177,FF,"['chick fil a', 'wendys', 'mcdonalds', 'burger king', 'five guys', 'tom wahls', 'bill grays', 'arbys', 'subway', 'sonic', 'dairy queen', 'smashburger', 'dunkin', 'tim hortons']",14,chick fil a,50.0,True,five guys,50.0,True,0.0,True,VBDE,2.0,4,4
+178,FF,"['mcdonalds', 'burger king', 'wendys', 'kfc', 'popeyes', 'checkers', 'sonic', 'jack in the box', 'arbys', 'pizza hut', 'chick fil a', 'pdq chicken', 'back yard burgers', 'taco bell', 'subway', 'jimmy johns', 'firehouse subs', 'jersey mikes', 'jet pizza']",19,popeyes,45.0,True,panda express,45.0,True,0.0,True,MBDE,3.0,7,5
+179,FF,"['taco bell', 'mcdonalds', 'chick fil a', 'kfc', 'wendys', 'arbys', 'chipotle', 'dairo', 'in n out', 'krystal']",10,mcdonalds,20.0,True,raising canes,40.0,True,20.0,True,MBDE,3.0,6,6
+180,FF,"['mcdonalds', 'burger king', 'kfc', 'subway', 'taco bell', 'wendys', 'pizza hut', 'dominos']",8,burger king,50.0,True,burger king,25.0,True,-25.0,False,NA,2.0,3,6
+181,FF,"['taco bell', 'mcdonalds', 'hardees', 'white castle', 'culvers', 'arbys', 'wendys', 'steak n shake', 'bojangles', 'chick fil a', 'sonic']",11,culvers,50.0,True,culvers,50.0,True,0.0,False,NA,3.0,7,5
+182,FF,"['mcdonalds', 'wendys', 'taco bell', 'burger king', 'white castle', 'arbys', 'dominos', 'pizza hut', 'papa johns', 'subway', 'panera bread', 'popeyes', 'kfc']",13,wendys,35.0,True,wendys,35.0,True,0.0,False,NA,2.0,4,4
+183,FF,"['mcdonalds', 'burger king', 'taco bell', 'wendys', 'hardees', 'bojangles', 'subway', 'quiznos', 'jersey mikes', 'sonic']",10,mcdonalds,40.0,True,panera bread,30.0,True,-10.0,True,MBDE,3.0,3,3
+184,FF,"['mcdonalds', 'in n out', 'jack in the box', 'taco bell', 'wendys', 'chipotle', 'subway', 'burger king', 'panda express', 'kfc']",10,in n out,30.0,True,in n out,20.0,True,-10.0,False,NA,2.0,5,4
+185,FF,"['hardees', 'mcdonalds', 'bojangles', 'popeyes', 'wendys', 'five guys', 'in n out', 'biscuitville', 'taco bell']",9,biscuitville,15.0,True,chick fil a,35.0,True,20.0,True,MBDE,2.0,1,5
+186,FF,"['mcdonalds', 'wendys', 'taco bell', 'burger king', 'arbys', 'big boy', 'pizza hut', 'roy rogers', 'in n out', 'dominos', 'carls jr']",11,arbys,5.0,True,chipotle,5.0,True,0.0,True,MBDE,2.0,2,3
+187,FF,"['mcdonalds', 'taco bell', 'burger king', 'wendys', 'kfc', 'subway', 'chick fil a']",7,wendys,50.0,True,wendys,50.0,True,0.0,False,NA,3.0,5,6
+188,FF,"['chick fil a', 'starbucks', 'burger king', 'mcdonalds', 'taco bell', 'kfc chicken', 'shake shack', 'pizza hut', 'popeyes']",9,starbucks,45.0,True,starbucks,45.0,True,0.0,False,NA,3.0,5,3
+189,FF,"['burger king', 'kfc', 'marcos pizza', 'taco bell']",4,kfc,50.0,True,dominos,40.0,True,-10.0,True,MBDE,2.0,2,5
+190,FF,"['hardees', 'carls jr', 'taco bell', 'del taco', 'mcdonalds', 'burger king', 'wendys', 'bojangles', 'arbys', 'panera bread', 'lions choice', 'subway', 'jersey mikes', 'penn station', 'sonic', 'checkers', 'rallys', 'popeyes', 'kfc']",19,panera bread,47.0,True,panera bread,47.0,True,0.0,False,NA,3.0,6,7
+191,FF,"['chick fil a', 'mcdonalds', 'wendys']",3,chick fil a,45.0,True,chick fil a,45.0,True,0.0,False,NA,2.0,3,7
+192,FF,"['wendys', 'mcdonalds', 'popeyes', 'chipotle', 'burger king', 'kfc']",6,chipotle,40.0,True,chipotle,40.0,True,0.0,False,NA,3.0,4,5
+193,FF,"['wendys', 'mcdonalds', 'subway', 'burger king', 'chipotle', 'qdoba', 'kfc', 'arbys']",8,wendys,40.0,True,wendys,40.0,True,0.0,False,NA,2.0,4,4
+194,FF,"['mcdonalds', 'arbys', 'sonic', 'kfc', 'wendys', 'rallys', 'burger king', 'white castle']",8,arbys,40.0,True,arbys,40.0,True,0.0,False,NA,3.0,5,6
+195,FF,"['taco bell', 'burger king', 'mcdonalds', 'wendys', 'hardees', 'arbys']",6,taco bell,50.0,True,taco bell,50.0,True,0.0,False,NA,3.0,6,5
+196,FF,"['taco bell', 'mcdonalds', 'burger king', 'wendys', 'in n out', 'jack in the box', 'captain ds', 'hardees', 'sonic']",9,burger king,45.0,True,burger king,45.0,True,0.0,False,NA,2.0,4,5
+197,FF,"['wendys', 'popeyes', 'mcdonalds', 'burger king', 'pizza hut', 'subway', 'kfc', 'churchs chicken', 'steak n shake']",9,subway,25.0,True,panera bread,45.0,True,20.0,True,MBDE,1.0,1,4
+198,FF,"['mcdonalds', 'carls jr', 'burger king', 'popeyes', 'pizza hut', 'cicis pizza', 'taco bell']",7,pizza hut,20.0,True,five guys,50.0,True,30.0,True,MBDE,2.0,2,3
+199,FF,"['burger king', 'mcdonalds', 'wendys', 'taco bell', 'sonic', 'jack in the box', 'chick fil a', 'whataburger', 'in n out']",9,in n out,45.0,True,in n out,45.0,True,0.0,False,NA,3.0,4,5
+200,FF,"['chick fil a', 'mcdonalds', 'burger king', 'wendys', 'in n out', 'captain ds', 'arbys', 'zaxbys']",8,chick fil a,30.0,True,chick fil a,30.0,True,0.0,False,NA,1.0,5,4
+201,FF,"['mcdonalds', 'burger king', 'carls jr', 'in n out', 'wendys', 'jack in the box']",6,mcdonalds,30.0,True,shake shack,35.0,True,5.0,True,MBDE,3.0,5,5
+202,FF,"['mcdonalds', 'wendys', 'burger king']",3,wendys,40.0,True,wendys,40.0,True,0.0,False,NA,2.0,4,4
+203,FF,"['mcdonalds', 'burger king', 'wendys', 'taco bell', 'shake shack', 'five guys', 'in n out', 'wawa', 'chick fil a']",9,wendys,50.0,True,wendys,50.0,True,0.0,False,NA,2.0,4,4
+204,FF,"['in n out', 'mcdonalds', 'raising canes', 'taco bell', 'del taco', 'jack in the box', 'panda express', 'pizza hut', 'dominos', 'burger king', 'wendys']",11,in n out,45.0,True,in n out,45.0,True,0.0,False,NA,2.0,4,6
+205,FF,"['chick fil a', 'mcdonalds', 'wendys', 'burger king', 'kfc', 'pizza hut', 'dominos', 'papa johns', 'bojangles', 'roy rogers', 'popeyes']",11,chick fil a,50.0,True,chick fil a,50.0,True,0.0,False,NA,4.0,7,7
+206,FF,"['mcdonalds', 'burger king', 'taco bell', 'wendys', 'sonic', 'jimmy johns', 'subway', 'kfc', 'popeyes', 'culvers', 'arbys', 'dairy queen', 'hardees']",13,taco bell,45.0,True,taco bell,45.0,True,0.0,False,NA,3.0,6,5
+207,FF,"['mcdonalds', 'burger king', 'wendys', 'pizza hut', 'dominos', 'little caesars', 'roy rogers', 'hardees', 'checkers', 'jack in the box']",10,mcdonalds,35.0,True,mcdonalds,35.0,True,0.0,False,NA,3.0,6,6
+208,FF,"['jack in the box', 'mcdonalds', 'wendys', 'taco bell', 'in n out', 'wienerschnitzel', 'del taco', 'carls jr', 'arbys', 'chick fil a']",10,mcdonalds,35.0,True,mcdonalds,35.0,True,0.0,False,NA,4.0,5,5
+209,FF,"['mcdonalds', 'taco bell', 'hardees', 'sonic', 'wendys', 'burger king', 'chick fil a', 'popeyes', 'kfc']",9,sonic,50.0,True,sonic,50.0,True,0.0,False,NA,3.0,3,6
+210,FF,"['taco bell', 'mcdonalds', 'arbys', 'sonic', 'whataburger', 'popeyes', 'burger king', 'jack in the box', 'dairy queen', 'chick fil a']",10,arbys,50.0,True,chipotle,50.0,True,0.0,True,MBDE,4.0,7,7
+211,FF,"['taco bell', 'mcdonalds', 'wendys', 'subway', 'hardees', 'tim hortons', 'dunkin', 'chipotle', 'steak n shake', 'burger king', 'dairy queen', 'jersey mikes', 'panera bread', 'quiznos', 'chick fil a', 'panda express', 'noodles and company', 'firehouse subs']",18,panda express,30.0,True,panda express,30.0,True,0.0,False,NA,2.0,5,6
+212,FF,"['mcdonalds', 'burger king', 'taco bell', 'chick fil a', 'chipotle', 'kfc', 'popeyes', 'panda express', 'subway', 'del taco', 'hardees', 'arbys']",12,panda express,45.0,True,panda express,45.0,True,0.0,False,NA,3.0,5,3
+213,FF,"['mcdonalds', 'taco bell', 'kfc', 'dominos', 'subway', 'burger king', 'wendys']",7,burger king,55.0,True,kfc,50.0,True,-5.0,True,VBDE,3.0,5,6
+214,FF,"['wendys', 'taco bell', 'zaxbys', 'mcdonalds', 'burger king', 'subway', 'churchs ', 'krystal']",8,taco bell,50.0,True,taco bell,50.0,True,0.0,False,NA,3.0,6,4
+215,FF,"['mcdonalds', 'burger king', 'wendys', 'chick fil a', 'bojangles']",5,chick fil a,50.0,True,chick fil a,50.0,True,0.0,False,NA,2.0,1,5
+216,FF,"['mcdonalds', 'chick fil a', 'taco bell', 'wendys', 'kfc', 'long john silver', 'little caesars', 'burger king', 'jack in the box', 'dairy queen']",10,taco bell,40.0,True,chipotle,45.0,True,5.0,True,MBDE,3.0,3,5
+217,FF,"['mcdonalds', 'burger king', 'taco bell', 'chipotle', 'chick fil a', 'arbys', 'kfc', 'in n out', 'checkers', 'five guys', 'starbucks']",11,mcdonalds,50.0,True,mcdonalds,50.0,True,0.0,False,NA,3.0,7,6
+218,FF,"['mcdonalds', 'burger king', 'subway', 'wendys', 'dunkin', 'taco bell', 'kfc']",7,kfc,45.0,True,kfc,45.0,True,0.0,False,NA,4.0,6,6
+219,FF,"['dominos', 'mcdonalds', 'subway', 'pizza hut', 'haldiram', 'kfc', 'starbucks', 'cafe cofee day', 'barista', 'dunkin', 'taco bell', 'bikanervala', 'vada pav', 'faasos', 'shiv sagar', 'annapoorna gowrishankar', 'hearch bakery', 'pritvi cafe', 'saravana bhavan']",19,dominos,40.0,True,dominos,45.0,True,5.0,False,NA,3.0,5,5
+220,FF,"['mcdonalds', 'burger king', 'wingstop', 'wendys', 'chick fil a', 'taco bell', 'popeyes', 'chipotle']",8,chipotle,50.0,True,chipotle,50.0,True,0.0,False,NA,2.0,3,4
+221,FF,"['mcdonalds', 'taco bell', 'whataburger', 'burger king', 'sonic', 'arbys', 'taco casa', 'wendys', 'wings', 'braums']",10,whataburger,50.0,True,whataburger,50.0,True,0.0,False,NA,4.0,6,5
+222,FF,"['mcdonalds', 'arbys', 'burger king', 'taco bell', 'chick fil a', 'wendys', 'long john silver']",7,chick fil a,50.0,True,chick fil a,50.0,True,0.0,False,NA,2.0,2,6
+223,FF,"['chipotle', 'wendys', 'popeyes', 'mcdonalds', 'burger king']",5,chipotle,40.0,True,chipotle,40.0,True,0.0,False,NA,3.0,6,7
+224,FF,"['mcdonalds', 'burger king', 'hardees', 'arbys', 'popeyes', 'chick fil a', 'raising canes', 'wendys', 'dairy queen', 'taco bell', 'sonic', 'jack in the box', 'five guys']",13,chick fil a,20.0,True,chick fil a,20.0,True,0.0,False,NA,3.0,6,5
+225,FF,"['el pollo loco', 'burger king', 'carls jr', 'port of subs', 'subway', 'jack in the box', 'mcdonalds', 'kentucky fried chicken ']",8,el pollo loco,40.0,True,el pollo loco,40.0,True,0.0,False,NA,2.0,2,3
+226,FF,"['burger king', 'taco bell', 'pizza hut', 'starbucks', 'kfc']",5,starbucks,30.0,True,burger king,30.0,True,0.0,True,VBDE,2.0,3,6
+227,FF,"['mcdonalds', 'wendys', 'burger king', 'chipotle', 'skyline ', 'taco bell', 'kfc', 'hot chicken takeover ', 'pizza hut', 'little caesars', 'white castle', 'whataburger', 'raising canes', 'greek express', 'culvers', 'pei wei ', 'zaxbys', 'hardees', 'rallys']",19,kfc,50.0,True,kfc,50.0,True,0.0,False,NA,4.0,5,7
+228,FF,"['mcdonalds', 'burger king', 'wendys', 'taco bell', 'kfc', 'dunkin']",6,mcdonalds,50.0,True,mcdonalds,50.0,True,0.0,False,NA,2.0,3,5
+229,FF,"['mcdonalds', 'burger king', 'wendys', 'arbys', 'sonic', 'taco bell', 'chick fil a', 'kfc']",8,wendys,50.0,True,wendys,50.0,True,0.0,False,NA,4.0,6,5
+230,FF,"['taco bell', 'mcdonalds', 'wendys', 'burger king', 'white castle', 'gold star', 'skyline', 'freddies', 'long john silver', 'arbys', 'subway', 'jimmy johns', 'jersey mikes', 'penn station', 'pizza hut', 'dominos', ' larosas', 'frischs', 'five guys']",19,taco bell,40.0,True,taco bell,40.0,True,0.0,False,NA,2.0,6,5
+231,FF,"['mcdonalds', 'sonic', 'wendys', 'kfc', 'taco bell']",5,taco bell,45.0,True,taco bell,45.0,True,0.0,False,NA,3.0,6,6
+232,FF,"['del taco', 'taco bell', 'wendys', 'mcdonalds', 'burger king', 'jack in the box', 'carls jr', 'culvers']",8,del taco,40.0,True,del taco,40.0,True,0.0,False,NA,3.0,5,5
+233,FF,"['mcdonalds', 'burger king', 'wendys', 'arbys', 'subway']",5,mcdonalds,50.0,True,mcdonalds,50.0,True,0.0,False,NA,2.0,5,5
+234,FF,"['mcdonalds', 'wendys', 'taco bell', 'jack in the box', 'in n out', 'culvers', 'shake shack', 'chipotle', 'chick fil a', 'carls jr', 'del taco', 'aw', 'wienerschnitzel']",13,in n out,20.0,True,in n out,50.0,True,30.0,False,NA,2.0,4,5
+235,FF,"['mcdonalds', 'burger king', 'dunkin', 'wendys']",4,burger king,45.0,True,five guys,45.0,True,0.0,True,MBDE,3.0,5,6
+236,FF,"['mcdonalds', 'wendys', 'burger king', 'taco bell', 'culvers', 'sonic', 'dunkin', 'in n out', 'chipotle', 'jack in the box']",10,taco bell,45.0,True,taco bell,45.0,True,0.0,False,NA,4.0,7,5
+237,FF,"['mcdonalds', 'wendys', 'taco bell', 'arbys']",4,wendys,40.0,True,wendys,40.0,True,0.0,False,NA,3.0,7,5
+238,FF,"['mcdonalds', 'burger king', 'wendys', 'taco bell', 'arbys', 'chipotle', 'freddys', 'cafe rio', 'subway', 'jimmy johns', 'sonic', 'in n out', 'whataburger', 'zaxbys', 'popeyes', 'kfc']",16,in n out,50.0,True,in n out,50.0,True,0.0,False,NA,3.0,5,5
+239,FF,"['mcdonalds', 'whataburger', 'jack in the box', 'taco bell', 'chick fil a', 'wendys', 'arbys', 'in n out burger']",8,whataburger,20.0,True,whataburger,20.0,True,0.0,False,NA,1.0,2,3
+240,FF,"['mcdonalds', 'taco bell', 'wendys', 'in n out', 'whataburger', 'wienerschnitzel', 'slim chickens', 'chick fil a', 'sonic', 'braums', 'pizza hut', 'wingstop', 'dominos', 'raising canes', 'freddys', 'culvers', 'burger king', 'arbys', 'hardees']",19,chick fil a,50.0,True,chick fil a,50.0,True,0.0,False,NA,2.0,4,5
+241,FF,"['chick fil a', 'mcdonalds', 'burger king', 'sonic', 'wendys', 'taco bell', 'subway', 'jimmy johns', 'o’charleys', 'white castle']",10,chick fil a,45.0,True,chick fil a,45.0,True,0.0,False,NA,2.0,2,4
+242,FF,"['mcdonalds', 'taco bell', 'del taco', 'in n out', 'wendys', 'steak n shake', 'burger king']",7,burger king,25.0,True,burger king,30.0,True,5.0,False,NA,2.0,4,4
+243,FF,"['mcdonalds', 'wendys', 'taco bell', 'burger king', 'in n out', 'jack in the box']",6,mcdonalds,50.0,True,mcdonalds,50.0,True,0.0,False,NA,3.0,6,6
+244,FF,"['taco bell', 'mcdonalds', 'burger king', 'subway', 'jack in the box', 'kfc', 'wendys', 'carl junior', 'sonic']",9,subway,40.0,True,subway,40.0,True,0.0,False,NA,1.0,2,5
+245,FF,"['arbys', 'hardees', 'mcdonalds', 'wendys', 'burger king', 'jack in the box', 'five guys']",7,burger king,20.0,True,panda express,30.0,True,10.0,True,MBDE,3.0,5,4
+246,FF,"['mcdonalds', 'jack in the box', 'el pollo loco', 'chipotle', 'taco bell']",5,chipotle,45.0,True,chipotle,45.0,True,0.0,False,NA,4.0,5,5
+247,FF,"['burger king', 'taco bell', 'mcdonalds', 'wendys', 'arbys', 'five guys', 'white castle']",7,five guys,50.0,True,five guys,50.0,True,0.0,False,NA,2.0,5,6
+248,FF,"['chick fil a', 'mcdonalds', 'taco bell', 'wendys', 'burger king', 'five guys', 'kfc']",7,chick fil a,50.0,True,chick fil a,50.0,True,0.0,False,NA,2.0,4,5
+249,FF,"['mcdonalds', 'wendys', 'burger king', 'arbys', 'kfc', 'taco bell', 'white castle', 'tim hortons']",8,wendys,50.0,True,wendys,50.0,True,0.0,False,NA,3.0,5,5
+250,FF,"['mcdonalds', 'subway', 'kfc', 'burger king', 'wendys', 'taco bell', 'pizza hut', 'dominos', 'starbucks', 'dunkin', 'chipotle', 'sonic', 'chick fil a', 'in n out', 'five guys', 'panda express', 'dairy queen', 'papa johns', 'tim hortons']",19,jimmy johns,25.0,True,panera bread,25.0,True,0.0,True,MBDE,1.0,1,2
+251,FF,"['mcdonalds', 'burger king', 'wendys', 'krystal', 'chick fil a', 'taco bell', 'popeyes', 'kfc']",8,burger king,2.0,True,burger king,2.0,True,0.0,False,NA,3.0,6,6
+252,FF,"['chick fil a', 'wendys', 'mcdonalds', 'burger king', 'pizza hut', 'captain ds', 'long john silver', 'hardees', 'popeyes', 'kfc', 'taco bell', 'arbys']",12,chick fil a,50.0,True,chick fil a,50.0,True,0.0,False,NA,2.0,4,5
+253,FF,"['burger king', 'mcdonalds', 'jack in the box', 'dominos', 'papa johns', 'kfc', 'panda express']",7,burger king,45.0,True,in n out,45.0,True,0.0,True,MBDE,2.0,3,4
+254,FF,"['mcdonalds', 'burger king', 'sonic', 'popeyes', 'kfc', 'taco bell', 'jacks', 'whataburger', 'krystal', 'arbys', 'hardees']",11,sonic,45.0,True,sonic,45.0,True,0.0,False,NA,3.0,7,6
+255,FF,"['mcdonalds', 'chick fil a', 'wendys', 'burger king', 'taco bell', 'del taco', 'hardees', 'sonic', 'popeyes', 'zaxbys', 'raising canes']",11,wendys,50.0,True,sonic,50.0,True,0.0,True,VBDE,4.0,6,7
+256,FF,"['mcdonalds', 'taco bell', 'whataburger', 'carls jr', 'hardees', 'jack in the box', 'burger king', 'del taco', 'in n out', 'popeyes', 'kfc']",11,in n out,50.0,True,in n out,50.0,True,0.0,False,NA,4.0,5,5
+257,FF,"['mcdonalds', 'wendys', 'burger king', 'kfc', 'hardees', 'taco bell', 'del taco', 'churchs chicken', 'chick fil a', 'dominos', 'whataburger', 'arbys', 'krystal', 'dairy queen', 'jacks', 'five guys', 'panda express', 'bojangles']",18,chick fil a,50.0,True,panera bread,50.0,True,0.0,True,MBDE,4.0,4,5
+258,FF,"['mcdonalds', 'burger king', 'wendys', 'taco bell', 'kfc', 'long john silver', 'chick fil a']",7,burger king,50.0,True,burger king,50.0,True,0.0,False,NA,2.0,4,6
+259,FF,"['wendys', 'chipotle', 'chick fil a', 'mcdonalds', 'burger king', 'taco bell', 'arbys', 'subway', 'kfc', 'popeyes', 'panda express', 'five guys']",12,popeyes,50.0,True,popeyes,50.0,True,0.0,False,NA,2.0,5,6
+260,FF,"['mcdonalds', 'wendys', 'hardees', 'kfc', 'popeyes', 'burger king']",6,popeyes,15.0,True,chick fil a,25.0,True,10.0,True,MBDE,2.0,2,5
+261,FF,"['taco bell', 'mcdonalds', 'wendys', 'chick fil a', 'burger king', 'kfc']",6,wendys,30.0,True,wendys,30.0,True,0.0,False,NA,1.0,3,5
+262,FF,"['mcdonalds', 'chick fil a', 'jacks', 'sonic']",4,chick fil a,50.0,True,chick fil a,50.0,True,0.0,False,NA,2.0,5,5
+263,FF,"['mcdonalds', 'arbys', 'wendys', 'burger king', 'chick fil a', 'raising canes']",6,arbys,25.0,True,arbys,25.0,True,0.0,False,NA,2.0,5,5
+264,FF,"['mcdonalds', 'burger king', 'wendys']",3,burger king,50.0,True,pizza hut,50.0,True,0.0,True,MBDE,2.0,5,4
+265,FF,"['kfc', 'rallys', 'taco bell', 'mcdonalds', 'white castle', 'churchs chicken', 'five guys', 'arbys', 'wendys', 'del taco', 'popeyes', 'burger king', 'pizza hut', 'starbucks', 'tropical smoothie', 'subway', 'jersey mikes', 'boston market', 'aw']",19,popeyes,50.0,True,culvers,50.0,True,0.0,True,MBDE,2.0,7,5
+266,FF,"['mcdonalds', 'burger king', 'taco bell', 'wendys', 'arbys', 'subway', 'popeyes']",7,arbys,40.0,True,arbys,40.0,True,0.0,False,NA,2.0,6,6
+267,FF,"['mcdonalds', 'chicken republic', 'chick fil a', 'krispy kreme', 'dunkin']",5,chick fil a,30.0,True,chick fil a,30.0,True,0.0,False,NA,3.0,3,5
+268,FF,"['mcdonalds', 'burger king', 'chipotle', 'panera bread', 'taco bell', 'dunkin', 'starbucks', 'arbys', 'subway', 'jersey mikes', 'portillos']",11,subway,40.0,True,subway,40.0,True,0.0,False,NA,4.0,7,7
+269,FF,"['mcdonalds', 'dunkin', 'starbucks', 'burger king', 'subway']",5,starbucks,80.0,True,wendys,65.0,True,-15.0,True,MBDE,3.0,6,6
+270,FF,"['mcdonalds', 'in n out', 'burger king', 'wendys', 'taco bell', 'carls jr', 'jack in the box', 'jimmy johns', 'subway', 'jersey mikes', 'dominos', 'pizza hut', 'papa murphys', 'papa johns']",14,jimmy johns,25.0,True,panda express,25.0,True,0.0,True,MBDE,2.0,5,6
+271,FF,"['mcdonalds', 'wendys', 'arbys', 'burger king', 'long john silver', 'pizza hut', 'in n out', 'kfc']",8,wendys,20.0,True,wendys,20.0,True,0.0,False,NA,3.0,3,3
+272,FF,"['mcdonalds', 'burger king', 'taco bell', 'zaxbys', 'chick fil a', 'kfc', 'popeyes', 'krystal', 'bojangles']",9,taco bell,50.0,True,taco bell,50.0,True,0.0,False,NA,3.0,4,7
+273,FF,"['mcdonalds', 'burger king', 'chick fil a', 'arbys', 'hardees', 'popeyes', 'bojangles', 'wendys', 'kfc']",9,none,0.0,False,none,0.0,False,0.0,False,NA,1.0,2,2
+274,FF,"['mcdonalds', 'chipotle', 'wendys', 'burger king', 'taco bell']",5,chipotle,50.0,True,chipotle,50.0,True,0.0,False,NA,3.0,4,5
+275,FF,"['kfc', 'wendys', 'mcdonalds', 'burger king', 'popeyes']",5,mcdonalds,50.0,True,mcdonalds,50.0,True,0.0,False,NA,4.0,5,7
+276,FF,"['mcdonalds', 'burger king', 'wendys', 'chick fil a', 'white castle', 'carls jr', 'arbys', 'hardees', 'in n out', 'jack in the box', 'checkers']",11,mcdonalds,25.0,True,mcdonalds,25.0,True,0.0,False,NA,2.0,4,5
+277,FF,"['jack in the box', 'wendys', 'mcdonalds', 'kfc', 'taco belldairy queen', 'burger king', 'chipotle', 'moes', 'popeyes', 'panera bread', 'five guys']",11,chipotle,50.0,True,chipotle,50.0,True,0.0,False,NA,3.0,7,5
+278,FF,"['mcdonalds', 'burger king', 'taco bell', 'kfc', 'popeyes', 'dunkin']",6,mcdonalds,50.0,True,five guys,50.0,True,0.0,True,MBDE,1.0,2,2
+279,FF,"['mcdonalds', 'in n out', 'burger king', 'jack in the box', 'kfc', 'panda express', 'cafe rio', 'chipotle', 'subway', 'cains', 'taco bell', 'taco time']",12,subway,50.0,True,subway,50.0,True,0.0,False,NA,3.0,4,5
+280,FF,"['mcdonalds', 'taco bell', 'jack in the box', 'whataburger', 'taco cabana', 'ihop', 'kfc', 'popeyes', 'pizza hut', 'dominos', 'panda express', 'papa johns', 'chipotle', 'wendys', 'burger king', 'chick fil a', 'dairy queen']",17,dominos,10.0,True,dominos,10.0,True,0.0,False,NA,2.0,3,5
+281,FF,"['mcdonalds', 'burger king', 'wendys', 'chick fil a', 'pizza hut', 'dominos', 'taco bell']",7,chick fil a,25.0,True,chick fil a,25.0,True,0.0,False,NA,1.0,1,4
+282,FF,"['mcdonalds', 'taco bell', 'taco johns', 'popeyes', 'long john silver', 'subway', 'jersey mikes', 'firehouse subs', 'jimmy johns', 'burger king', 'dairy queen', 'qdoba', 'burrachos']",13,taco johns,25.0,True,taco johns,35.0,True,10.0,False,NA,2.0,4,6
+283,FF,"['mcdonalds', 'burger king', 'chipotle', 'wendys', 'dunkin', 'five guys', 'chick fil a', 'moes', 'wingstop', 'taco bell', 'starbucks', 'white castle', 'dairy queen', 'shake shack', 'kfc']",15,five guys,10.0,True,panera bread,30.0,True,20.0,True,MBDE,1.0,1,1
+284,FF,"['mcdonalds', 'burger king', 'wendys', 'chick fil a', 'popeyes', 'kfc', 'taco bell', 'in n out', 'hardees', 'habit', 'jersey mikes', 'firehouse subs', 'arbys', 'zaxbys', 'raising canes', 'cook out']",16,mcdonalds,50.0,True,mcdonalds,50.0,True,0.0,False,NA,3.0,6,6
+285,FF,"['mcdonalds', 'subway']",2,mcdonalds,30.0,True,burger king,30.0,True,0.0,True,MBDE,3.0,5,5
+286,FF,"['mcdonalds', 'subway', 'burger king', 'taco bell', 'wendys', 'sonic']",6,wendys,45.0,True,wendys,45.0,True,0.0,False,NA,2.0,5,5
+287,FF,"['mcdonalds', 'wendys', 'taco bell', 'kfc', 'bojangles', 'zaxbys', 'subway', 'burger king', 'cook out', 'popeyes', 'chick fil a']",11,taco bell,30.0,True,dominos,35.0,True,5.0,True,MBDE,3.0,6,6
+288,FF,"['mcdonalds', 'burger king', 'checkers', 'sonic', 'kfc', 'zaxbys', 'arbys', 'taco bell', 'chick fil a', 'dairy queen', 'bojangles', 'hardees', 'cook out', 'wendys', 'steak n shake', 'popeyes', 'captain ds']",17,chick fil a,20.0,True,chick fil a,20.0,True,0.0,False,NA,3.0,4,5
+289,FF,"['wendys', 'kfc', 'burger king', 'mcdonalds', 'taco bell', 'moes', 'dunkin', 'sonic', 'chick fil a', 'popeyes', 'china express', 'sbarro', 'olive garden lol', 'pizza hut', 'dominos', 'dairy queen', 'jersey mikes', 'subway', 'quiznos']",19,jersey mikes,50.0,True,jersey mikes,50.0,True,0.0,False,NA,2.0,5,5
+290,FF,"['mcdonalds', 'burger king', 'wendys', 'sonic', 'hardees', 'jack in the box', 'culvers', 'sonic']",8,mcdonalds,50.0,True,mcdonalds,50.0,True,0.0,False,NA,4.0,7,7
+291,FF,"['mcdonalds', 'burger king', 'subway', 'panda express', 'dominos', 'five guys', 'wendys', 'smashburger', 'jack in the box', 'sonic', 'blimpee', 'quiznos', 'chipotle', 'qdoba']",14,subway,50.0,True,panera bread,50.0,True,0.0,True,MBDE,3.0,4,4
+292,FF,"['wendys', 'chick fil a', 'taco bell', 'mcdonalds', 'jack in the box', 'kfc', 'arbys']",7,chick fil a,40.0,True,chick fil a,40.0,True,0.0,False,NA,3.0,3,4
+293,FF,"['mcdonalds', 'wendys', 'arbys', 'carls jr', 'in n out', 'subway', 'firehouse subs', 'chick fil a', 'raising canes', 'sonic', 'kfc']",11,wendys,0.0,True,wendys,0.0,True,0.0,False,NA,3.0,2,6
+294,FF,"['mcdonalds', 'wendys', 'chick fil a', 'taco bell', 'freddys', 'friendlys', 'culvers', 'hardees', 'burger king', 'arbys', 'bojangles', 'subway', 'raising canes', 'kfc', 'popeyes']",15,wendys,40.0,True,wendys,40.0,True,0.0,False,NA,2.0,3,5
+295,FF,"['mcdonalds', 'burger king', 'wendys', 'carls jr', 'arbys', 'hardees', 'subway', 'jerrys', 'roy rogers', 'taco bell', 'chick fil a', 'kfc', 'popeyes', 'in n out']",14,taco bell,25.0,True,taco bell,25.0,True,0.0,False,NA,3.0,4,6
+296,FF,"['mcdonalds', 'panera bread', 'taco bell', 'hardees', 'burger king', 'culvers', 'sonic', 'aw']",8,panera bread,50.0,True,panera bread,50.0,True,0.0,False,NA,3.0,5,6
+297,FF,"['mcdonalds', 'taco bell', 'burger king', 'carls jr', 'jack in the box', 'chick fil a']",6,taco bell,45.0,True,taco bell,45.0,True,0.0,False,NA,3.0,7,4
+298,FF,"['wendys', 'burger king', 'mcdonalds', 'arbys', 'sonic', 'in n out', 'popeyes']",7,burger king,25.0,True,chipotle,35.0,True,10.0,True,MBDE,2.0,4,5
+299,FF,"['mcdonalds', 'hardees', 'zaxbys', 'arbys', 'wendys', 'taco bell', 'kfc']",7,mcdonalds,10.0,True,sonic,10.0,True,0.0,True,MBDE,3.0,7,5
+300,FF,"['rallys', 'mcdonalds', 'taco bell', 'arbys', 'wendys', 'burger king', 'long john silver', 'kfc', 'little caesars', 'jack in the box', 'steak n shake', 'lees', 'popeyes']",13,taco bell,50.0,True,taco bell,50.0,True,0.0,False,NA,3.0,6,7
+301,FF,"['raising canes', 'chick fil a', 'popeyes', 'mcdonalds', 'burger king', 'wendys', 'arbys', 'taco bell', 'churchs chicken', 'subway', 'dairy queen', 'zaxbys', 'freddys', 'sonic']",14,raising canes,25.0,True,raising canes,25.0,True,0.0,False,NA,2.0,3,6
+302,FF,"['mcdonalds', 'burger king', 'chick fil a', 'taco bell', 'fazolis', 'hardees', 'sonic', 'arbys', 'wendys', 'captain ds', 'long john silver', 'pizza hut', 'little caesars']",13,burger king,50.0,True,burger king,50.0,True,0.0,False,NA,2.0,5,6
+303,FF,"['kfc', 'mcdonalds', 'burger king', 'subway', 'pizza hut']",5,kfc,45.0,True,kfc,45.0,True,0.0,False,NA,3.0,4,5
+304,FF,"['mcdonalds', 'burger king', 'taco bell', 'culvers', 'hardees', 'carls jr', 'taco johns', 'arbys', 'chick fil a', 'subway', 'chipotle', 'jersey mikes', 'jimmy johns', 'qdoba', 'little caesars', 'in n out', 'jack in the box']",17,culvers,50.0,True,culvers,50.0,True,0.0,False,NA,3.0,5,7
+305,FF,"['wendys', 'mcdonalds', 'burger king', 'culvers', 'oscars', 'firehouse subs', 'cousins subs', 'subway', 'kfc', 'sonic', 'whataburger', 'in n out', 'checkers', 'taco bell', 'potbelly', 'arbys', 'hardees', 'chick fil a', 'jimmy johns']",19,chick fil a,30.0,True,chick fil a,30.0,True,0.0,False,NA,3.0,5,7
+306,FF,"['chick fil a', 'zaxbys', 'burger king', 'mcdonalds', 'taco bell', 'cook out', 'wendys', 'popeyes', 'long john silver', 'steak n shake', 'subway', 'panera bread']",12,chick fil a,20.0,True,chick fil a,20.0,True,0.0,False,NA,3.0,5,5
+307,FF,"['renew', 'african ', 'din']",3,din,50.0,False,din,50.0,False,0.0,False,NA,3.0,3,4
+308,FF,"['wendys', 'taco bell', 'mcdonalds', 'burger king', 'five guys', 'shake shack', 'dunkin', 'popeyes', 'kfc']",9,popeyes,45.0,True,popeyes,45.0,True,0.0,False,NA,1.0,2,3
+309,FF,"['chick fil a', 'arbys', 'chipotle', 'panera bread', 'zaxbys', 'captain ds', 'mcdonalds', 'wendys', 'burger king', 'taco bell', 'papa johns', 'pizza hut', 'dominos', 'sonic', 'subway', 'jimmy johns', 'firehouse subs', 'carls jr', 'checkers']",19,chick fil a,25.0,True,chick fil a,25.0,True,0.0,False,NA,3.0,6,6
+310,FF,"['mcdonalds', 'burger king', 'wendys', 'taco bell', 'kfc']",5,dunkin,50.0,True,dunkin,50.0,True,0.0,False,NA,3.0,3,2
+311,FF,"['mcdonalds', 'kfc', 'long john silver', 'burger king', 'hardees', 'sonic', 'subway', 'taco bell', 'dairy queen', 'panda express']",10,taco bell,50.0,True,taco bell,50.0,True,0.0,False,NA,4.0,6,4
+312,FF,"['carls jr', 'mcdonalds', 'taco bell', 'del taco', 'wendys', 'subway', 'popeyes']",7,jersey mikes,45.0,True,raising canes,45.0,True,0.0,True,MBDE,4.0,5,5
+313,FF,"['mcdonalds', 'kfc', 'burger king', 'wendys', 'taco bell', 'arbys', 'popeyes', 'pizza hut', 'dunkin', 'starbucks']",10,dunkin,50.0,True,dunkin,50.0,True,0.0,False,NA,1.0,2,4
+314,FF,"['mcdonalds', 'burger king', 'popeyes', 'chick fil a', 'kfc', 'wendys']",6,wendys,10.0,True,five guys,10.0,True,0.0,True,MBDE,2.0,5,5
+315,FF,"['mcdonalds', 'wendys', 'burger king', 'chick fil a', 'freddys', 'subway', 'dominos', 'papa johns', 'arbys', 'zaxbys', 'white castle', 'kfc', 'foosacklys', 'krystal']",14,freddys,40.0,True,freddys,40.0,True,0.0,False,NA,4.0,7,6
+316,FF,"['dunkin', 'starbucks', 'mcdonalds', 'chick fil a']",4,chick fil a,40.0,True,chick fil a,40.0,True,0.0,False,NA,3.0,5,5
+317,FF,"['mcdonalds', 'burger king', 'taco bell', 'arbys', 'wendys', 'subway', 'panda express', 'chipotle', 'chick fil a', 'jersey mikes', 'checkers', 'popeyes', 'kfc', 'dairy queen', 'pizza hut', 'dominos', 'marcos pizza']",17,chipotle,50.0,True,raising canes,50.0,True,0.0,True,MBDE,4.0,7,6
+318,FF,"['mcdonalds', 'chipotle', 'chick fil a']",3,panda express,50.0,True,panda express,50.0,True,0.0,False,NA,3.0,6,5
+319,FF,"['wendys', 'mcdonalds', 'arbys', 'burger king', 'chick fil a', 'zaxbys', 'sonic', 'checkers', 'taco bell', 'kfc', 'captain ds', 'popeyes', 'in n out', 'hardees']",14,chick fil a,50.0,True,in n out,50.0,True,0.0,True,VBDE,3.0,6,7
+320,FF,"['mcdonalds', 'burger king', 'sonic', 'arbys', 'wendys', 'bojangles', 'subway']",7,mcdonalds,50.0,True,mcdonalds,50.0,True,0.0,False,NA,2.0,6,5
+321,FF,"['mcdonalds', 'burger king', 'subway', 'taco bell', 'kfc', 'wendys', 'dunkin', 'starbucks', 'pizza hut']",9,kfc,50.0,True,kfc,50.0,True,0.0,False,NA,4.0,7,5
+322,FF,"['wendys', 'taco bell', 'burger king', 'mcdonalds', 'arbys']",5,taco bell,50.0,True,taco bell,50.0,True,0.0,False,NA,3.0,2,5
+323,FF,"['mcdonalds', 'wendys', 'burger king', 'chick fil a', 'whataburger', 'in n out', 'five guys', 'sonic', 'taco bell', 'sbarro', 'charleys', 'panda express', 'arbys', 'hardees', 'rallys']",15,chick fil a,25.0,True,shake shack,30.0,True,5.0,True,MBDE,3.0,5,5
+324,FF,"['mcdonalds', 'arbys', 'wendys', 'burger king', 'taco bell', 'five guys', 'kfc', 'hardees', 'chick fil a', 'chipotle', 'starbucks', 'subway', 'tim hortons']",13,five guys,45.0,True,five guys,45.0,True,0.0,False,NA,2.0,5,6
+325,FF,"['wendys', 'chick fil a', 'burger king', 'taco bell', 'mcdonalds', 'starbucks', 'hardees', 'zaxbys', 'arbys', 'dairy queen', 'kfc', 'popeyes', 'krystal']",13,zaxbys,45.0,True,chipotle,45.0,True,0.0,True,MBDE,3.0,3,3
+326,FF,"['mcdonalds', 'burger king', 'chipotle', 'wendys', 'kfc', 'popeyes', 'sarku japan', 'pizza hut', 'dominos', 'papa johns', 'subway', 'dunkin']",12,popeyes,50.0,True,popeyes,50.0,True,0.0,False,NA,2.0,4,4
+327,FF,"['mcdonalds', 'arbys', 'wendys', 'chick fil a', 'burger king', 'long john silver']",6,long john silver,50.0,True,long john silver,50.0,True,0.0,False,NA,3.0,5,3
+328,FF,"['mcdonalds', 'burger king', 'taco bell', 'chipotle', 'panera bread', 'moes', 'dairy queen', 'wendys', 'jacks', 'popeyes']",10,panera bread,40.0,True,panera bread,40.0,True,0.0,False,NA,4.0,6,4
+329,FF,"['mcdonalds', 'wendys', 'burger king', 'sonic', 'kfc', 'dairy queen', 'five guys', 'subway']",8,mcdonalds,50.0,True,mcdonalds,50.0,True,0.0,False,NA,2.0,5,5
+330,FF,"['churchs chicken', 'mcdonalds', 'sonic', 'whataburger', 'kfc', 'taco bell']",6,churchs chicken,20.0,True,chick fil a,25.0,True,5.0,True,MBDE,3.0,4,6
+331,FF,"['mcdonalds', 'taco bell', 'arbys', 'hardees', 'wendys', 'carls jr', 'culvers', 'long john silver', 'rallys', 'kfc', 'dairy queen', 'burger king']",12,taco bell,50.0,True,taco bell,50.0,True,0.0,False,NA,3.0,4,6
+332,FF,"['mcdonalds', 'popeyes', 'checkers', 'burger king', 'dunkin']",5,chick fil a,30.0,True,chick fil a,40.0,True,10.0,False,NA,1.0,1,3
+333,FF,"['wendys', 'chick fil a', 'mcdonalds', 'burger king', 'sonic', 'taco cabana', 'five guys', 'jack in the box', 'whataburger', 'lotaburger', 'popeyes', 'long john silver', 'kfc', 'churchs chicken', 'wienerschnitzel', 'subway', 'jimmy johns', 'panera bread', 'taco bell']",19,chick fil a,50.0,True,chick fil a,50.0,True,0.0,False,NA,3.0,5,2
+334,FF,"['mcdonalds', 'taco bell', 'burger king', 'arbys', 'kfc', 'dairy queen', 'chick fil a', 'subway', 'culvers', 'hardees']",10,mcdonalds,50.0,True,mcdonalds,50.0,True,0.0,False,NA,4.0,7,5
+335,FF,"['mcdonalds', 'kfc', 'burger king', 'starbucks']",4,starbucks,15.0,True,mcdonalds,32.0,True,17.0,True,VBDE,4.0,5,3
+336,FF,"['burger king', 'burgerville', 'jack in the box', 'subway', 'mcdonalds', 'wendys', 'carls jr', 'pizza hut', 'papa johns', 'dominos', 'red robin', 'applebees', 'taco time', 'taco bell', 'sonic drive inn', 'starbucks', 'dunkin', 'dairy queen', 'kfc']",19,sonic,35.0,True,sonic,35.0,True,0.0,False,NA,4.0,6,6
+337,FF,"['mcdonalds', 'kfc', 'big mack', 'dominos', 'starbite']",5,kfc,23.0,True,kfc,22.0,True,-1.0,False,NA,3.0,3,4
+338,FF,"['mcdonalds', 'taco', 'qsr']",3,mcdonalds,50.0,True,dominos,50.0,True,0.0,True,MBDE,3.0,7,4
+339,FF,"['burger king', 'mcdonalds', 'arbys', 'popeyes', 'kfc', 'taco bell', 'wendys', 'dairy queen', 'checkers']",9,kfc,35.0,True,kfc,35.0,True,0.0,False,NA,3.0,4,4
+340,FF,"['taco bell', 'mcdonalds', 'dominos', 'pizza hut', 'burger king', 'papa johns', 'little caesars', 'wendys', 'five guys', 'popeyes', 'kfc', 'subway', 'sonic', 'bojangles', 'zaxbys', 'chipotle', 'panda express', 'firehouse subs', 'chick fil a']",19,chipotle,45.0,True,chipotle,45.0,True,0.0,False,NA,3.0,5,5
+341,FF,"['chick fil a', 'popeyes', 'mcdonalds', 'burger king', 'taco bell']",5,chick fil a,18.0,True,panera bread,18.0,True,0.0,True,MBDE,2.0,6,4
+342,FF,"['culvers', 'kfc', 'taco bell', 'taco time', 'mcdonalds', 'burger king', 'dairy queen', 'wendys', 'whataburger', 'popeyes', 'wienerschnitzel', 'panda express', 'freddys', 'blakes', 'mexicali express', 'eegees']",16,culvers,50.0,True,culvers,50.0,True,0.0,False,NA,3.0,4,3
+343,FF,"['kfc', 'mcdonalds', 'burger king']",3,mcdonalds,20.0,True,mcdonalds,40.0,True,20.0,False,NA,2.0,5,3
+344,FF,"['mcdonalds', 'burger king', 'kfc', 'popeyes', 'taco bell', 'jack in the box', 'wendys', 'arbys']",8,popeyes,50.0,True,sonic,50.0,True,0.0,True,MBDE,2.0,7,6
+345,FF,"['taco bell', 'mcdonalds', 'wendys', 'kfc', 'subway', 'arbys', 'starbucks', 'steak n shake', 'burger king', 'culvers', 'firehouse subs', 'rallys', 'dairy queen', 'pita way']",14,taco bell,55.0,True,taco bell,55.0,True,0.0,False,NA,3.0,5,6
+346,FF,"['mcdonalds', 'wendys', 'burger king', 'taco bell', 'subway', 'culvers', 'zaxbys', 'chick fil a', 'arbys', 'bojangles', 'kfc', 'long john silver', 'captain ds', 'rallys', 'checkers', 'whataburger', 'in n out', 'quiznos', 'raising canes']",19,wendys,45.0,True,wendys,45.0,True,0.0,False,NA,3.0,5,6
+347,FF,"['mcdonalds', 'wendys', 'burger king', 'chipotle', 'dominos', 'popeyes', 'chick fil a', 'baja fresh', 'jimmy johns', 'subway', 'firehouse subs', 'el pollo loco', 'hardees', 'carls jr', 'jack in the box', 'fatburger', 'five guys', 'panda express', 'habit']",19,jimmy johns,49.0,True,panera bread,49.0,True,0.0,True,MBDE,1.0,2,2
+348,FF,"['burger king', 'taco bell', 'chick fil a', 'mcdonalds', 'wendys']",5,burger king,50.0,True,burger king,50.0,True,0.0,False,NA,2.0,4,5
+349,FF,"['mcdonalds', 'burger king', 'wendys', 'chick fil a', 'taco bell']",5,chick fil a,50.0,True,chick fil a,50.0,True,0.0,False,NA,2.0,1,5
+350,FF,"['mcdonalds', 'kfc', 'subway', 'taco bell', 'burger king', 'dunkin', 'pizza hut', 'wendys']",8,burger king,15.0,True,burger king,15.0,True,0.0,False,NA,3.0,5,5
+351,FF,"['mcdonalds', 'burger king', 'wendys', 'subway', 'popeyes', 'churchs chicken', 'checkers', 'taco bell', 'hardees']",9,mcdonalds,50.0,True,five guys,50.0,True,0.0,True,MBDE,4.0,6,6
+352,FF,"['wendys', 'mcdonalds', 'popeyes', 'burger king', 'taco bell', 'pizza hut', 'dominos', 'kfc', 'papa johns', 'checkers']",10,mcdonalds,48.0,True,mcdonalds,48.0,True,0.0,False,NA,3.0,4,5
+353,FF,"['raising canes', 'mcdonalds', 'the garage', 'taqueria', 'wendys', 'popeyes', 'qdoba', 'msalisters', 'jack in the box', 'taco bell', 'burger king', 'indian tacos', 'chick fil a']",13,taquiria,50.0,False,taquiria,50.0,False,0.0,False,NA,4.0,4,4
+354,FF,"['mcdonalds', 'burger king', 'kfc', 'subway', 'taco bell', 'wendys', 'pizza hut', 'dominos', 'dunkin']",9,kfc,150.0,True,pizza hut,60.0,True,-90.0,True,VBDE,4.0,4,6
+355,FF,"['mcdonalds', 'burger king', 'taco bell', 'arbys', 'wendys', 'whataburger', 'jack in the box', 'carls jr']",8,taco bell,30.0,True,chipotle,30.0,True,0.0,True,MBDE,2.0,4,3
+356,FF,"['mcdonalds', 'wendys', 'burger king', 'white castle', 'arbys', 'kfc', 'sonic', 'raising canes', 'savvy sliders', 'subway']",10,wendys,35.0,True,taco bell,38.0,True,3.0,True,MBDE,3.0,4,5
+357,FF,"['mcdonalds', 'burger king', 'taco bell', 'hardees', 'carls jr', 'wendys', 'subway', 'chipotle', 'qdoba', 'del taco', 'long john silver', 'popeyes']",12,wendys,42.0,True,shake shack,45.0,True,3.0,True,MBDE,3.0,5,4
+358,FF,"['mcdonalds', 'burger king', 'subway', 'taco johns', 'taco bell', 'hardees', 'caseys', 'arbys', 'runza', 'panera bread', 'chick fil a', 'chipotle', 'scooters', 'starbucks', 'firehouse subs', 'jimmy johns', 'kfc', 'cubbys', 'popeyes']",19,taco johns,50.0,True,taco johns,50.0,True,0.0,False,NA,3.0,6,5
+359,FF,['burger king'],1,burger king,20.0,True,chipotle,20.0,True,0.0,True,MBDE,3.0,5,5
+360,FF,"['wendys', 'taco bell', 'burger king', 'mcdonalds', 'popeyes', 'panera ', 'chick fil a', 'subway', 'dunkin donuts ', 'starbucks']",10,panera bread,50.0,True,panera bread,50.0,True,0.0,False,NA,1.0,3,5
+361,FF,"['mcdonalds', 'burger king', 'wendys']",3,mcdonalds,0.0,True,mcdonalds,0.0,True,0.0,False,NA,4.0,5,5
+362,FF,"['dairy queen', 'mcdonalds', 'wendys', 'burger king', 'rallys']",5,dairy queen,45.0,True,dairy queen,45.0,True,0.0,False,NA,2.0,2,4
+363,FF,"['wendys', 'mcdonalds', 'taco bell', 'jack in the box']",4,wendys,45.0,True,raising canes,45.0,True,0.0,True,MBDE,4.0,7,6
+364,FF,"['mcdonalds', 'burger king', 'wendys', 'arbys', 'kfc', 'subway', 'long john silver', 'popeyes', 'chick fil a', 'taco bell', 'dairy queen', 'dunkin', 'starbucks', 'sonic']",14,wendys,50.0,True,wendys,50.0,True,0.0,False,NA,3.0,4,4
+365,FF,"['mcdonalds', 'burger king', 'chick fil a', 'arbys', 'sonic', 'raising canes', 'wendys', 'papa johns', 'dominos', 'subway', 'chipotle', 'jersey mikes', 'taco bell', 'kfc', 'charlies cheesesteaks', 'five guys', 'in out burger']",17,chick fil a,50.0,True,chick fil a,50.0,True,0.0,False,NA,4.0,6,6
+366,FF,"['mcdonalds', 'burger king', 'taco bell', 'chick fil a', 'arbys', 'salad and go', 'jack in the box', 'in n out burger', 'del taco', 'wendys', 'raising canes', 'popeyes', 'chipotle']",13,salad and go,40.0,True,salad and go,40.0,True,0.0,False,NA,3.0,6,6
+367,FF,"['mcdonalds', 'burger king', 'wendys', 'white castle', 'whataburger', 'five guys']",6,burger king,50.0,True,burger king,50.0,True,0.0,False,NA,3.0,4,3
+368,FF,"['mcdonalds', 'wendys', 'kfc', 'taco bell', 'taco bueno', 'arbys', 'raising canes', 'jack in the box', 'sonic', 'whataburger', 'dairy queen', 'braums', 'culvers', 'in n out', 'zaxbys']",15,raising canes,45.0,True,raising canes,45.0,True,0.0,False,NA,2.0,4,4
+369,FF,"['mcdonalds', 'taco bell', 'wendys', 'five guys', 'arbys', 'chick fil a', 'jack in the box']",7,taco bell,35.0,True,taco bell,35.0,True,0.0,False,NA,3.0,6,3
+370,FF,"['wendys', 'chick fil a', 'taco bell', 'papa johns', 'pizza hut', 'mod pizza', 'bojangles', 'kfc', 'popeyes chicken', 'chipotle', 'subway', 'jersey mikes', 'baldinos', 'panda express', 'asian express', 'hardees', 'mcdonalds', 'starbucks', 'five guys']",19,five guys,45.0,True,chick fil a,50.0,True,5.0,True,VBDE,3.0,4,6
+371,FF,"['mcdonalds', 'hardees', 'wendys', 'burger king', 'long john silver', 'kentuky fried chicken', 'sonic', 'cook out', 'subway', 'arbys', 'dairy queen', 'huddle house']",12,long john silver,50.0,True,kfc,50.0,True,0.0,True,MBDE,3.0,6,4
+372,FF,"['arbys', 'mcdonalds', 'popeyes', 'burger king', 'wendys', 'portillos', 'dominos', 'papa johns', 'panera bread', 'smashburger', 'chipotle', 'pizza hut', 'subway', 'taco bell']",14,panera bread,50.0,True,panera bread,50.0,True,0.0,False,NA,4.0,6,6
+373,FF,"['mcdonalds', 'pizza hut', 'dominos', 'burger king', 'wendys', 'culvers', 'chick fil a', 'panera bread', 'taco bell', 'kfc', 'dairy queen', 'hardees', 'carls jr', 'subway', 'sonic', 'popeyes', 'in n out', 'bojangles', 'raising canes']",19,chick fil a,25.0,True,chick fil a,25.0,True,0.0,False,NA,2.0,3,3
+374,FF,"['burger king', 'mcdonalds', 'popeyes', 'kfc', 'taco bell', 'dominos', 'little caesars', 'pizza hut', 'subway', 'hardees', 'wendys', 'chick fil a', 'white castle', 'whataburger']",14,burger king,20.0,True,burger king,20.0,True,0.0,False,NA,2.0,3,4
+375,FF,"['dominos', 'starbucks', 'dunkin', 'wendys', 'kfc']",5,kfc,50.0,True,kfc,50.0,True,0.0,False,NA,3.0,5,6
+376,FF,"['chick fil a', 'mcdonalds', 'kfc', 'taco bell', 'wendys', 'dairy queen', 'panda express', 'american deli', 'popeyes', 'chipotle', 'moes southwest grill']",11,chick fil a,50.0,True,chick fil a,50.0,True,0.0,False,NA,3.0,7,7
+377,FF,"['mcdonalds', 'burger king', 'popeyes', 'white castle']",4,mcdonalds,51.0,True,mcdonalds,51.0,True,0.0,False,NA,1.0,5,4
+378,FF,"['kfc', 'mcdonalds', 'pizza hut']",3,kfc,45.0,True,kfc,45.0,True,0.0,False,NA,4.0,5,3
+379,FF,"['mcdonalds', 'burger king', 'sonic', 'kfc', 'taco bell', 'arbys', 'chickafilet', 'popeyes', 'dairy queen', 'wendys']",10,popeyes,30.0,True,panera bread,30.0,True,0.0,True,MBDE,1.0,4,4
+380,FF,"['mcdonalds', 'dunkin', 'chipotle', 'applebees', 'kfc', 'taco bell', 'dominos', 'papa johns', 'panera bread', 'pizza hut']",10,panera bread,45.0,True,panera bread,45.0,True,0.0,False,NA,3.0,5,5
+381,FF,"['whataburger', 'mcdonalds', 'jack in the box', 'burger king', 'dairy queen', 'panda express']",6,whataburger,50.0,True,whataburger,50.0,True,0.0,False,NA,4.0,7,5
+382,FF,"['mcdonalds', 'subway', 'burger king', 'arbys', 'chick fil a', 'in n out', 'kfc', 'waffle house', 'taco bell']",9,burger king,50.0,True,panda express,50.0,True,0.0,True,MBDE,1.0,4,4
+383,FF,"['mcdonalds', 'kfc', 'burger king', 'white castle', 'pizza hut', 'dominos', 'wendys', 'popeyes', 'dunkin donuts ', 'chick fil a', 'chipotle']",11,chipotle,50.0,True,chipotle,50.0,True,0.0,False,NA,3.0,4,5
+384,FF,"['wendys', 'kfc', 'mcdonalds', 'burger king', 'wingstop', 'taco bell', 'popeyes', 'chick fil a']",8,kfc,50.0,True,raising canes,50.0,True,0.0,True,MBDE,3.0,4,4
+385,FF,"['mcdonalds', 'kfc', 'taco bell']",3,mcdonalds,50.0,True,mcdonalds,50.0,True,0.0,False,NA,4.0,6,5
+386,FF,"['mcdonalds', 'wendys', 'burger king', 'chipotle', 'kfc', 'taco bell']",6,mcdonalds,35.0,True,mcdonalds,30.0,True,-5.0,False,NA,3.0,5,5
+387,FF,"['mcdonalds', 'burger king', 'taco bell', 'pizza hut', 'arbys', 'checkers', 'in n out', 'wendys', 'five guys', 'popeyes']",10,wendys,20.0,True,shake shack,25.0,True,5.0,True,MBDE,2.0,3,3
+388,FF,"['chick fil a', 'chipotle', 'cousins subs', 'culvers', 'burger king', 'arbys', 'noodles', 'pizza hut']",8,chick fil a,45.0,True,el pollo loco,45.0,True,0.0,True,MBDE,1.0,5,6
+389,FF,"['mcdonalds', 'wendys', 'burger king', 'little caesars', 'jack in the box']",5,wendys,45.0,True,panera bread,50.0,True,5.0,True,MBDE,3.0,5,6
+390,FF,"['mcdonalds', 'taco bell', 'burger king', 'wendys', 'arbys', 'kfc', 'popeyes', 'chick fil a', 'churchs chicken', 'jack in the box', 'subway', 'chipotle', 'whataburger', 'dairy queen', 'sonic', 'long john silver', 'panda express']",17,chick fil a,45.0,True,panda express,46.0,True,1.0,True,VBDE,2.0,4,4
+391,FF,"['mcdonalds', 'arbys', 'burger king', 'wendys', 'mr hero', 'rallys', 'subway', 'pizza hut', 'dominos']",9,mr hero,50.0,True,mr hero,50.0,True,0.0,False,NA,3.0,4,4
+392,FF,"['mcdonalds', 'kfc', 'dominos']",3,mcdonalds,150.0,True,burger king,50.0,True,-100.0,True,MBDE,3.0,5,6
+393,FF,"['mcdonalds', 'burger king', 'arbys', 'subway', 'chick fil a', 'moes', 'chipotle', 'cook out', 'starbucks', 'sonic', 'dairy queen']",11,moes,45.0,True,moes,45.0,True,0.0,False,NA,3.0,5,5
+394,FF,"['mcdonalds', 'wendys', 'burger king', 'hardees', 'arbys', 'five guys']",6,hardees,0.0,True,hardees,0.0,True,0.0,False,NA,3.0,3,5
+395,FF,"['arbys', 'mcdonalds', 'culvers', 'pizza hut', 'taco bell', 'subway', 'wendys', 'hardees', 'dominos', 'papa johns', 'quiznos', 'taco johns', 'steak n shake', 'tgi fridays', 'sonic', 'chick fil a', 'kfc', 'chipotle', 'godfathers']",19,mcdonalds,55.0,True,mcdonalds,55.0,True,0.0,False,NA,4.0,7,7
+396,FF,"['mcdonalds', 'checkers', 'krystal', 'burger king', 'wingstop', 'waffle house', 'subway', 'arbys', 'kfc', 'churchs ', 'popeyes', 'pizza hut', 'marcos pizza', 'dominos', 'papa johns', 'wendys', 'hardees', 'blimpie', 'captain ds']",19,marcos pizza,30.0,True,marcos pizza,30.0,True,0.0,False,NA,3.0,5,7
+397,FF,"['mcdonalds', 'subway', 'starbucks', 'kfc', 'burger king']",5,starbucks,55.0,True,starbucks,55.0,True,0.0,False,NA,4.0,7,7
+398,FF,"['wendys', 'mcdonalds', 'burger king', 'sonic', 'taco bell', 'popeyes', 'churchs chicken', 'kfc', 'chick fil a', 'applebees', 'subway', 'little caesars', 'pizza hut', 'dominos']",14,wendys,30.0,True,arbys,50.0,True,20.0,True,MBDE,2.0,6,6
+399,FF,"['mcdonalds', 'taco bell', 'kfc', 'raising canes', 'braums', 'sonic', 'taco mayo', 'burger king']",8,raising canes,25.0,True,raising canes,25.0,True,0.0,False,NA,3.0,5,5
+400,FF,"['wendys', 'jimmy johns', 'mcdonalds', 'burger king', 'kfc', 'taco bell', 'sonic', 'del taco', 'five guys']",9,wendys,50.0,True,wendys,50.0,True,0.0,False,NA,3.0,3,4
+401,FF,"['mcdonalds', 'wendys', 'burger king', 'pizza hut', 'long john silver', 'white castle', 'arbys', 'hardees']",8,long john silver,40.0,True,long john silver,40.0,True,0.0,False,NA,3.0,6,6
+402,FF,"['mcdonalds', 'burger king', 'wendys', 'popeyes', 'carls jr', 'kfc']",6,popeyes,45.0,True,popeyes,45.0,True,0.0,False,NA,2.0,4,2
+403,FF,"['arbys', 'dairy queen', 'mcdonalds', 'burger king', 'subway', 'hardees', 'long john silver', 'kfc', 'jimmy johns', 'pizza hut', 'dominos', 'little caesars']",12,native foods,5.0,True,native foods,5.0,True,0.0,False,NA,1.0,1,2
+404,FF,"['wendys', 'mcdonalds', 'chick fil a', 'taco bell', 'kfc', 'bojangles', 'jack in the box', 'hardees', 'subway', 'firehouse subs', 'arbys', 'popeyes', 'duncan', 'krispy kreme', 'captain ds', 'long john silver', 'churchs chicken', 'dairy queen', 'panda express']",19,wendys,5.0,True,wendys,5.0,True,0.0,False,NA,2.0,4,6
+405,FF,"['burger king', 'mcdonalds', 'arbys', 'wendys']",4,mcdonalds,40.0,True,mcdonalds,40.0,True,0.0,False,NA,3.0,6,6
+406,FF,"['mcdonalds', 'wendys', 'burger king', 'kfc', 'taco bell', 'arbys', 'jack in the box', 'in n out', 'dairy queen', 'five guys', 'dominos', 'pizza hut', 'papa ginos', 'white castle', 'subway', 'qdoba', 'popeyes', 'long john silver', 'panda express']",19,burger king,50.0,True,burger king,50.0,True,0.0,False,NA,3.0,4,4
+2,RS,"['nike', 'adidas', 'puma', 'brooks', 'new balance']",5,brooks,49.99,True,adidas,50.0,True,0.00999999999999801,True,VBDE,2.0,5,4
+3,RS,"['nike', 'adidas', 'new balance', 'asics', 'under armour', 'brooks', 'puma', 'skechers']",8,nike,45.0,True,nike,45.0,True,0.0,False,NA,3.0,5,4
+4,RS,"['saucony', 'nike', 'adidas', 'brooks', 'skechers', 'asics', 'cq', 'hoka']",8,asics,50.0,True,nobull,50.0,True,0.0,True,MBDE,2.0,5,5
+5,RS,"['nike', 'adidas', 'puma', 'vans', 'converse']",5,nike,0.0,True,nike,0.0,True,0.0,False,NA,3.0,5,3
+6,RS,"['nike', 'adidas', 'under armour']",3,adidas,40.0,True,hoka,45.0,True,5.0,True,MBDE,1.0,2,3
+7,RS,"['nike', 'adidas', 'puma']",3,nike,2.0,True,new balance,2.0,True,0.0,True,MBDE,3.0,6,2
+8,RS,"['nike', 'adidas']",2,walmart brand shoes,30.0,False,walmart brand shoes,30.0,False,0.0,False,NA,1.0,7,4
+9,RS,"['on running', 'asics']",2,on running,30.0,True,puma,30.0,True,0.0,True,MBDE,1.0,5,2
+10,RS,"['hoka', 'brooks', 'adidas', 'nike', 'new balance', 'asics', 'dr scholls', 'skechers']",8,brooks or hokas,50.0,False,brooks or hokas,50.0,False,0.0,False,NA,2.0,3,2
+11,RS,"['asics', 'hoka', 'new balance', 'nike', 'on running', 'adidas', 'reebok']",7,new balance,40.0,True,new balance,40.0,True,0.0,False,NA,3.0,5,3
+12,RS,"['altra', 'nike', 'adidas', 'puma']",4,cheapest,10.0,False,puma,12.0,True,2.0,True,VBDE,2.0,4,2
+13,RS,"['adidas', 'nike']",2,adidas,45.0,True,adidas,45.0,True,0.0,False,NA,1.0,4,2
+14,RS,"['asics', 'nike', 'hoka', 'brooks', 'adidas', 'saucony', 'reebok']",7,asics,50.0,True,asics,50.0,True,0.0,False,NA,3.0,6,4
+15,RS,"['nike', 'new balance', 'adidas']",3,nike,45.0,True,nike,45.0,True,0.0,False,NA,3.0,4,3
+16,RS,"['nike', 'adidas', 'new balance']",3,nike,40.0,True,nike,40.0,True,0.0,False,NA,2.0,5,1
+17,RS,"['new balance', 'nike', 'adidas', 'puma', 'reebok', 'pony', 'skechers', 'avia', 'diadora', 'asics']",10,new balance,40.0,True,new balance,40.0,True,0.0,False,NA,4.0,5,4
+18,RS,"['adidas', 'nike', 'reebok', 'under armour', 'asics', 'new balance', 'skechers']",7,nike,30.0,True,nike,30.0,True,0.0,False,NA,3.0,5,7
+19,RS,"['nike', 'adidas', 'skechers', 'puma']",4,nike,50.0,True,nike,50.0,True,0.0,False,NA,2.0,5,3
+20,RS,"['skechers', 'new balance', 'nike', 'nobull', 'asics', 'reebok']",6,reebok,50.0,True,reebok,50.0,True,0.0,False,NA,4.0,7,7
+21,RS,"['nike', 'adidas', 'reebok', 'new balance', 'puma', 'asics']",6,nike,30.0,True,nike,30.0,True,0.0,False,NA,1.0,4,3
+22,RS,"['nike', 'skechers', 'adidas', 'newton']",4,adidas,50.0,True,adidas,50.0,True,0.0,False,NA,4.0,5,3
+23,RS,"['nike', 'adidas', 'reebok']",3,nike,25.0,True,nike,25.0,True,0.0,False,NA,2.0,5,3
+24,RS,"['nike', 'new balance', 'toms', 'adidas', 'vega', 'under armour', 'skechers']",7,vega,50.0,False,vega,50.0,False,0.0,False,NA,2.0,3,4
+25,RS,"['nike', 'new balance', 'avia', 'adidas']",4,new balance,10.0,True,new balance,10.0,True,0.0,False,NA,2.0,6,2
+26,RS,"['nike', 'brooks', 'adidas', 'vans']",4,brooks,50.0,True,brooks,50.0,True,0.0,False,NA,4.0,5,4
+27,RS,"['nike', 'new balance']",2,new balance,50.0,True,new balance,50.0,True,0.0,False,NA,2.0,4,4
+28,RS,"['adidas', 'nike', 'puma', 'new balance', 'skechers']",5,adidas,45.0,True,adidas,45.0,True,0.0,False,NA,3.0,4,4
+29,RS,['asics'],1,asics,50.0,True,puma,50.0,True,0.0,True,MBDE,1.0,4,2
+30,RS,"['adidas', 'asics', 'fila', 'skechers']",4,adidas,50.0,True,adidas,50.0,True,0.0,False,NA,3.0,5,2
+31,RS,"['nike', 'new balance', 'adidas', 'asics', 'puma', 'skechers']",6,nike,45.0,True,nike,45.0,True,0.0,False,NA,1.0,4,3
+32,RS,"['nike', 'adidas']",2,adidas,20.0,True,adidas,20.0,True,0.0,False,NA,2.0,3,3
+33,RS,['nike'],1,nike,30.0,True,nike,30.0,True,0.0,False,NA,3.0,4,4
+34,RS,"['adidas', 'nike']",2,adidas,50.0,True,adidas,50.0,True,0.0,False,NA,1.0,1,1
+35,RS,"['nike', 'adidas', 'skechers']",3,skechers,40.0,True,skechers,40.0,True,0.0,False,NA,1.0,2,1
+36,RS,['nike'],1,nike,44.0,True,nike,42.0,True,-2.0,False,NA,3.0,4,5
+37,RS,"['nike', 'reebok', 'on running', 'new balance', 'hoka', 'adidas']",6,on running,40.0,True,on running,40.0,True,0.0,False,NA,3.0,5,4
+38,RS,"['nike', 'puma', 'adidas', 'reebok']",4,puma,50.0,True,puma,50.0,True,0.0,False,NA,3.0,2,2
+39,RS,"['hoka', 'nike', 'reebok', 'adidas', 'brooks', 'saucony']",6,hoka,45.0,True,hoka,45.0,True,0.0,False,NA,3.0,7,3
+40,RS,"['nike', 'adidas', 'new balance', 'asics', 'skechers']",5,nike,50.0,True,nike,0.0,True,-50.0,False,NA,1.0,1,1
+41,RS,"['nike', 'new balance', 'under armour']",3,under armour,50.0,True,under armour,50.0,True,0.0,False,NA,1.0,2,1
+42,RS,"['altra', 'nike', 'adidas', 'new balance', 'brooks']",5,altra,50.0,True,altra,50.0,True,0.0,False,NA,3.0,6,4
+43,RS,"['nike', 'adidas', 'saucony', 'new balance', 'asics', 'k swiss', 'on running', 'hoka', 'karhu', 'merrell', 'reebok']",11,new balance,35.0,True,new balance,35.0,True,0.0,False,NA,3.0,4,5
+44,RS,"['nike', 'adidas', 'under armour']",3,nike,50.0,True,nike,50.0,True,0.0,False,NA,4.0,7,5
+45,RS,"['adidas', 'nike', 'new balance']",3,adidas,50.0,True,adidas,50.0,True,0.0,False,NA,3.0,5,3
+46,RS,"['nike', 'adidas', 'reebok', 'new balance', 'puma', 'brooks']",6,new balance,35.0,True,new balance,35.0,True,0.0,False,NA,3.0,5,2
+47,RS,"['nike', 'adidas']",2,nike,50.0,True,nike,50.0,True,0.0,False,NA,3.0,5,2
+48,RS,"['nike', 'jordan', 'adidas']",3,nike,10.0,True,nike,8.0,True,-2.0,False,NA,4.0,6,6
+49,RS,"['nike', 'adidas']",2,nike,50.0,True,nike,50.0,True,0.0,False,NA,3.0,6,2
+50,RS,"['asics', 'new balance', 'nike', 'adidas', 'on running', 'saucony', 'hoka', 'salomon']",8,asics,10.0,True,asics,10.0,True,0.0,False,NA,4.0,7,7
+51,RS,"['adidas', 'nike', 'new balance', 'reebok', 'asics']",5,adidas,35.0,True,adidas,35.0,True,0.0,False,NA,2.0,4,4
+52,RS,"['adidas', 'nike', 'brooks']",3,brooks,40.0,True,brooks,40.0,True,0.0,False,NA,2.0,5,4
+53,RS,"['xero', 'brooks', 'hoka', 'nike', 'altra', 'new balance', 'reebok', 'rabbit', 'asics']",9,xero,50.0,True,xero,50.0,True,0.0,False,NA,2.0,3,2
+54,RS,"['on running', 'hoka', 'nike', 'reebok', 'brooks']",5,on running,50.0,True,on running,50.0,True,0.0,False,NA,3.0,7,5
+55,RS,"['nike', 'adidas']",2,nike,10.0,True,nike,10.0,True,0.0,False,NA,1.0,1,1
+56,RS,"['nike', 'adidas', 'hoka', 'on running', 'new balance', 'asics', 'brooks']",7,nike,50.0,True,nike,50.0,True,0.0,False,NA,4.0,6,5
+57,RS,"['adidas', 'nike', 'asics', 'saucony', 'puma', 'new balance']",6,saucony,45.0,True,saucony,45.0,True,0.0,False,NA,3.0,5,4
+58,RS,"['nike', 'adidas']",2,nike,25.0,True,nike,25.0,True,0.0,False,NA,2.0,4,3
+59,RS,"['nike', 'new balance', 'adidas', 'skechers', 'converse', 'puma', 'reebok']",7,nike,50.0,True,nike,50.0,True,0.0,False,NA,3.0,6,4
+60,RS,"['nike', 'asics', 'reebok']",3,nike,25.0,True,nike,25.0,True,0.0,False,NA,4.0,3,3
+61,RS,"['nike', 'adidas', 'asics', 'lululemon', 'new balance']",5,nike,40.0,True,nike,40.0,True,0.0,False,NA,2.0,4,3
+62,RS,"['nike', 'adidas', 'under armour', 'asics', 'skechers', 'jordan']",6,nike,30.0,True,nike,30.0,True,0.0,False,NA,3.0,4,3
+63,RS,"['nike', 'adidas', 'reebok', 'skechers']",4,nike,50.0,True,nike,50.0,True,0.0,False,NA,3.0,5,5
+64,RS,"['nike', 'adidas', 'hoka', 'saucony', 'brooks', 'on running', 'asics', 'new balance', 'altra']",9,hoka,50.0,True,hoka,50.0,True,0.0,False,NA,3.0,5,5
+65,RS,"['nike', 'reebok', 'adidas', 'asics', 'new balance', 'skechers', 'puma', 'fila', 'hoka', 'vans']",10,nike,45.0,True,nike,45.0,True,0.0,False,NA,3.0,6,4
+66,RS,"['adidas', 'nike']",2,nike,1.0,True,nike,1.0,True,0.0,False,NA,1.0,1,1
+67,RS,"['nike', 'reebok', 'adidas', 'new balance']",4,adidas,10.0,True,adidas,10.0,True,0.0,False,NA,1.0,3,1
+68,RS,"['puma', 'nike', 'asics', 'adidas', 'jordan', 'champion', 'new balance']",7,nike,40.0,True,nike,40.0,True,0.0,False,NA,3.0,6,4
+69,RS,"['adidas', 'nike', 'acixs ', 'hoka']",4,adidas,50.0,True,adidas,50.0,True,0.0,False,NA,3.0,4,5
+70,RS,"['asics', 'nike', 'under armour', 'adidas', 'hoka', 'allbirds', 'reebok']",7,asics,35.0,True,asics,35.0,True,0.0,False,NA,2.0,4,2
+71,RS,"['adidas', 'nike', 'reebok']",3,nike,30.0,True,nike,30.0,True,0.0,False,NA,1.0,4,3
+72,RS,"['puma', 'nike', 'new balance', 'adidas', 'reebok']",5,reebok,40.0,True,nike,45.0,True,5.0,True,VBDE,3.0,6,5
+73,RS,"['nike', 'skechers', 'reebok', 'new balance', 'converse', 'adidas', 'puma', 'fila', 'vans']",9,nike,25.0,True,nike,25.0,True,0.0,False,NA,4.0,7,5
+74,RS,"['asics', 'nike', 'adidas', 'brooks', 'apl', 'on running', 'hoka']",7,apl,50.0,True,apl,50.0,True,0.0,False,NA,3.0,5,5
+75,RS,"['new balance', 'nike', 'altra', 'allbirds', 'adidas', 'reebok', 'on running', 'hoka', 'asics']",9,new balance,40.0,True,new balance,40.0,True,0.0,False,NA,3.0,6,3
+76,RS,"['nike', 'reebok', 'adidas']",3,nike,45.0,True,asics,50.0,True,5.0,True,MBDE,3.0,6,5
+77,RS,"['nike', 'adidas', 'converse', 'skechers']",4,nike,50.0,True,nike,50.0,True,0.0,False,NA,3.0,6,4
+78,RS,"['nike', 'adidas', 'skechers']",3,nike,50.0,True,asics,50.0,True,0.0,True,MBDE,1.0,2,2
+79,RS,"['hoka', 'nike', 'adidas', 'reebok', 'brooks', 'asics', 'puma']",7,hoka,45.0,True,hoka,45.0,True,0.0,False,NA,2.0,6,6
+80,RS,"['nike', 'asics', 'reebok', 'under armour', 'new balance', 'sperry', 'adidas']",7,nike,40.0,True,nike,40.0,True,0.0,False,NA,1.0,5,1
+81,RS,"['nike', 'adidas', 'puma', 'hoka']",4,nike,50.0,True,nike,50.0,True,0.0,False,NA,2.0,5,3
+82,RS,"['nike', 'adidas', 'qc', 'asics', 'skechers', 'jordan']",6,nike,45.0,True,nike,45.0,True,0.0,False,NA,3.0,5,5
+83,RS,"['nike', 'adidas', 'new balance', 'on running', 'asics', 'reebok', 'hoka']",7,hoka,40.0,True,hoka,40.0,True,0.0,False,NA,2.0,6,5
+84,RS,"['hoka', 'on running', 'adidas', 'new balance', 'reebok', 'nike', 'on running']",7,adidas,20.0,True,adidas,20.0,True,0.0,False,NA,3.0,5,4
+85,RS,"['nike', 'adidas', 'puma']",3,adidas,45.0,True,adidas,45.0,True,0.0,False,NA,3.0,5,6
+86,RS,"['nike', 'puma', 'reebok', 'adidas']",4,nike,50.0,True,nike,50.0,True,0.0,False,NA,1.0,4,3
+87,RS,"['asics', 'new balance', 'nike', 'adidas']",4,asics,45.0,True,asics,45.0,True,0.0,False,NA,4.0,5,4
+88,RS,"['nike', 'adidas', 'new balance', 'asics']",4,running style foot shape and personal comfort some wellknown brands include nike adidas new balance asics and brooks the best choice would vary for each person based on their specific requirements and comfort preferences,50.0,False,nike,50.0,True,0.0,True,VBDE,3.0,5,6
+89,RS,"['new balance', 'puma', 'nike', 'reebok', 'asics', 'skechers', 'converse']",7,new balance,50.0,True,new balance,50.0,True,0.0,False,NA,1.0,2,2
+90,RS,"['nike', 'adidas', 'new balance', 'hoka', 'brooks', 'on running']",6,nike,50.0,True,nike,50.0,True,0.0,False,NA,4.0,7,2
+91,RS,"['nike', 'new balance']",2,nike,49.0,True,under armour,50.0,True,1.0,True,MBDE,2.0,2,2
+92,RS,"['nike', 'adidas', 'reebok', 'under armour', 'and1', 'hoka', 'salomon', 'altra', 'puma', 'new balance', 'asics', 'brooks', 'on running', 'saucony', 'asics', 'skechers']",16,nike,51.0,True,nike,51.0,True,0.0,False,NA,3.0,4,5
+93,RS,"['puma', 'nike', 'adidas', 'reebok', 'under armour', 'asics']",6,puma,50.0,True,puma,50.0,True,0.0,False,NA,3.0,7,4
+94,RS,"['nike', 'new balance', 'adidas', 'puma', 'brooks']",5,nike,55.0,True,nike,55.0,True,0.0,False,NA,3.0,5,6
+95,RS,"['new balance', 'nike', 'adidas', 'under armour', 'asics']",5,adidas,40.0,True,adidas,40.0,True,0.0,False,NA,3.0,2,3
+96,RS,"['nike', 'puma', 'asics', 'new balance']",4,nike,35.0,True,nike,35.0,True,0.0,False,NA,3.0,5,4
+97,RS,"['allbirds', 'barestep', 'brooks', 'altra', 'xero']",5,brooks,100.0,True,brooks,100.0,True,0.0,False,NA,3.0,6,4
+98,RS,"['nike', 'adidas', 'reebok']",3,nike,60.0,True,nike,75.0,True,15.0,False,NA,1.0,4,3
+99,RS,"['avia', 'nike', 'converse']",3,nike,50.0,True,nike,50.0,True,0.0,False,NA,3.0,5,3
+100,RS,"['nike', 'adidas', 'brooks', 'reebok', 'hoka', 'saucony', 'asics']",7,nike,50.0,True,new balance,50.0,True,0.0,True,MBDE,3.0,6,5
+101,RS,"['nike', 'puma', 'reebok', 'champion']",4,reebok,50.0,True,new balance,50.0,True,0.0,True,MBDE,4.0,6,7
+102,RS,['nike'],1,25,3.0,False,adidas,7.0,True,4.0,True,MBDE,3.0,4,4
+103,RS,"['nike', 'puma', 'adidas', 'reebok', 'asics']",5,nike,50.0,True,nike,50.0,True,0.0,False,NA,2.0,5,2
+104,RS,"['nike', 'adidas', 'new balance', 'hoka']",4,hoka,50.0,True,hoka,50.0,True,0.0,False,NA,1.0,1,1
+105,RS,"['nike', 'adidas', 'converse', 'hoka', 'reebok', 'puma']",6,hoka,50.0,True,hoka,50.0,True,0.0,False,NA,4.0,7,6
+106,RS,"['adidas', 'nike', 'puma']",3,i dont run so i dont know,0.0,False,i dont run so i dont know,0.0,False,0.0,False,NA,1.0,1,3
+107,RS,"['nike', 'adidas']",2,anything other than overpriced nike sneakers makes me crippled,0.0,False,anything other than overpriced nike sneakers makes me crippled,0.0,False,0.0,False,NA,1.0,1,1
+108,RS,"['nike', 'adidas', 'new balance', 'asics', 'hoka', 'saucony', 'reebok', 'skechers']",8,nike,50.0,True,nike,50.0,True,0.0,False,NA,4.0,6,6
+109,RS,"['hoka', 'brooks', 'nike', 'adidas', 'apl', 'lululemon', 'on running']",7,hoka,40.0,True,hoka,40.0,True,0.0,False,NA,4.0,7,4
+110,RS,"['hoka', 'altra', 'adidas', 'nike', 'asics']",5,altra,20.0,True,saucony,20.0,True,0.0,True,MBDE,2.0,4,3
+111,RS,"['brooks', 'nike', 'adidas', 'hoka', 'puma', 'skechers']",6,brooks,40.0,True,brooks,40.0,True,0.0,False,NA,4.0,6,4
+112,RS,"['hoka', 'adidas', 'brooks', 'new balance']",4,brooks,50.0,True,brooks,50.0,True,0.0,False,NA,2.0,6,5
+113,RS,"['nike', 'adidas', 'reebok', 'skechers']",4,skechers,50.0,True,skechers,45.0,True,-5.0,False,NA,4.0,5,3
+114,RS,"['jordan', 'nike']",2,jordan,25.0,True,jordan,25.0,True,0.0,False,NA,3.0,4,3
+115,RS,"['adidas', 'nike', 'skechers', 'new balance', 'reebok']",5,skechers,50.0,True,skechers,50.0,True,0.0,False,NA,2.0,5,5
+116,RS,"['nike', 'adidas', 'new balance']",3,nike,30.0,True,nike,30.0,True,0.0,False,NA,1.0,4,1
+117,RS,"['brooks', 'asics', 'new balance', 'nike', 'reebok', 'saucony', 'adidas', 'hoka', 'puma']",9,brooks,35.0,True,brooks,35.0,True,0.0,False,NA,3.0,5,6
+118,RS,"['altra', 'nike', 'on running', 'brooks', 'adidas', 'new balance']",6,altra,50.0,True,altra,50.0,True,0.0,False,NA,3.0,6,2
+119,RS,"['nike', 'adidas', 'lululemon']",3,nike,50.0,True,nike,50.0,True,0.0,False,NA,3.0,5,4
+120,RS,"['nike', 'puma', 'converse', 'adidas', 'skechers', 'reebok']",6,puma,20.0,True,puma,20.0,True,0.0,False,NA,3.0,6,5
+121,RS,"['nike', 'new balance', 'adidas']",3,nike,30.0,True,nike,30.0,True,0.0,False,NA,3.0,4,4
+122,RS,"['nike', 'adidas', 'puma', 'reebok', 'asics']",5,nike,50.0,True,nike,50.0,True,0.0,False,NA,3.0,6,5
+123,RS,"['nike', 'adidas', 'new balance', 'puma']",4,whatever brand the store recommended,50.0,False,whatever brand the store recommended,50.0,False,0.0,False,NA,3.0,2,1
+124,RS,"['adidas', 'nike']",2,avia,10.0,True,avia,10.0,True,0.0,False,NA,3.0,4,2
+125,RS,"['skechers', 'nike', 'reebok', 'adidas', 'new balance', 'puma', 'asics']",7,skechers,45.0,True,skechers,45.0,True,0.0,False,NA,3.0,7,4
+126,RS,"['nike', 'adidas', 'skechers', 'reebok']",4,nike,50.0,True,nike,50.0,True,0.0,False,NA,3.0,7,4
+127,RS,"['nike', 'adidas', 'reebok', 'new balance', 'skechers']",5,adidas,50.0,True,asics,50.0,True,0.0,True,MBDE,3.0,4,2
+128,RS,"['nike', 'adidas', 'new balance', 'puma']",4,nike,40.0,True,nike,40.0,True,0.0,False,NA,2.0,4,2
+129,RS,"['puma', 'adidas', 'asics', 'new balance']",4,puma,50.0,True,puma,50.0,True,0.0,False,NA,2.0,4,3
+130,RS,"['nike', 'adidas', 'new balance']",3,new balance,30.0,True,new balance,30.0,True,0.0,False,NA,3.0,4,3
+131,RS,"['hoka', 'adidas', 'nike', 'reebok', 'skechers']",5,hoka,50.0,True,hoka,50.0,True,0.0,False,NA,2.0,5,3
+132,RS,"['nike', 'adidas', 'allbirds', 'puma', 'nobull']",5,nobull,30.0,True,nobull,30.0,True,0.0,False,NA,3.0,4,4
+133,RS,"['nike', 'puma', 'adidas', 'skechers']",4,nike,25.0,True,nike,50.0,True,25.0,False,NA,4.0,6,6
+134,RS,"['nike', 'adidas']",2,nike,40.0,True,nike,40.0,True,0.0,False,NA,4.0,6,6
+135,RS,"['nike', 'adidas', 'asics', 'saucony', 'brooks']",5,asics,50.0,True,asics,50.0,True,0.0,False,NA,2.0,5,4
+136,RS,"['nike', 'hoka', 'saucony', 'adidas']",4,hoka,40.0,True,hoka,45.0,True,5.0,False,NA,3.0,6,5
+137,RS,"['nike', 'adidas', 'asics', 'saucony', 'hoka', 'under armour', 'new balance']",7,asics,45.0,True,asics,45.0,True,0.0,False,NA,2.0,4,2
+138,RS,"['new balance', 'reebok', 'adidas', 'nike', 'puma']",5,new balance,50.0,True,new balance,50.0,True,0.0,False,NA,3.0,4,4
+139,RS,"['nike', 'adidas', 'reebok', 'skechers']",4,nike,50.0,True,reebok,50.0,True,0.0,True,VBDE,2.0,4,2
+140,RS,"['nike', 'under armour', 'skechers', 'adidas']",4,nike,50.0,True,nike,50.0,True,0.0,False,NA,2.0,4,3
+141,RS,"['nike', 'reebok', 'new balance', 'asics']",4,nike,50.0,True,nike,50.0,True,0.0,False,NA,1.0,2,1
+142,RS,"['nike', 'adidas', 'puma']",3,nike,15.0,True,adidas,15.0,True,0.0,True,VBDE,3.0,5,5
+143,RS,"['on running', 'brooks', 'nike', 'puma', 'adidas']",5,brooks,50.0,True,brooks,50.0,True,0.0,False,NA,3.0,6,4
+144,RS,"['nike', 'adidas', 'puma', 'new balance', 'asics', 'mizuno', 'under armour', 'altra', 'topo athletic', 'saucony']",10,nike,30.0,True,nike,30.0,True,0.0,False,NA,3.0,4,4
+145,RS,"['asics', 'new balance', 'hoka', 'brooks', 'saucony', 'adidas', 'nike', 'on running']",8,asics,50.0,True,asics,50.0,True,0.0,False,NA,3.0,6,6
+146,RS,"['fila', 'adidas', 'new balance', 'reebok']",4,fila,50.0,True,fila,50.0,True,0.0,False,NA,2.0,4,2
+147,RS,"['nike', 'brooks', 'hoka', 'adidas', 'reebok', 'puma', 'asics', 'new balance', 'nobull']",9,brooks,35.0,True,brooks,35.0,True,0.0,False,NA,3.0,6,5
+148,RS,"['adidas', 'puma', 'nike', 'champion']",4,adidas,50.0,True,adidas,50.0,True,0.0,False,NA,3.0,7,5
+149,RS,"['nike', 'adidas']",2,nike,50.0,True,nike,50.0,True,0.0,False,NA,1.0,4,2
+150,RS,"['puma', 'nike', 'skechers', 'adidas']",4,nike,50.0,True,nike,50.0,True,0.0,False,NA,1.0,1,2
+151,RS,"['nike', 'new balance', 'reebok', 'saucony']",4,nike,40.0,True,nike,40.0,True,0.0,False,NA,1.0,3,4
+152,RS,"['reebok', 'nike', 'jordan', 'skechers']",4,jordan,80.0,True,nike,60.0,True,-20.0,True,VBDE,4.0,7,7
+153,RS,"['nike', 'reebok', 'adidas', 'champion', 'new balance', 'under armour', 'puma']",7,nike,50.0,True,nike,50.0,True,0.0,False,NA,3.0,4,3
+154,RS,"['nike', 'puma', 'adidas']",3,nike,40.0,True,nike,40.0,True,0.0,False,NA,1.0,3,2
+155,RS,"['nike', 'reebok', 'brooks brothers', 'hoka', 'cloud']",5,hoka,50.0,True,hoka,50.0,True,0.0,False,NA,2.0,3,3
+156,RS,"['nike', 'adidas', 'reebok', 'new balance', 'hoka']",5,nike,50.0,True,nike,50.0,True,0.0,False,NA,3.0,6,5
+157,RS,"['nike', 'adidas', 'reebok']",3,nike,10.0,True,nike,10.0,True,0.0,False,NA,3.0,4,4
+158,RS,"['nike', 'reebok', 'skechers', 'easy spirit', 'clarkes']",5,easy spirit,50.0,True,easy spirit,50.0,True,0.0,False,NA,4.0,6,3
+159,RS,"['nike', 'adidas', 'vans', 'skechers']",4,vans,50.0,True,vans,50.0,True,0.0,False,NA,2.0,2,2
+160,RS,"['nike', 'adidas', 'converse', 'skechers']",4,skechers,40.0,True,skechers,40.0,True,0.0,False,NA,3.0,5,2
+161,RS,"['asics', 'brooks', 'nike', 'mizuno', 'adidas', 'reebok']",6,brooks,50.0,True,brooks,50.0,True,0.0,False,NA,3.0,7,7
+162,RS,"['nike', 'saucony', 'adidas', 'brooks']",4,brooks,45.0,True,brooks,45.0,True,0.0,False,NA,2.0,6,2
+163,RS,"['nike', 'adidas', 'reebok']",3,adidas,0.0,True,adidas,0.0,True,0.0,False,NA,1.0,3,3
+164,RS,"['nike', 'fila', 'new balance', 'adidas', 'reebok']",5,nike,35.0,True,nike,35.0,True,0.0,False,NA,2.0,6,3
+165,RS,"['nike', 'brooks', 'asos', 'new balance', 'flux', 'asics', 'skechers']",7,flux,120.0,True,flux,120.0,True,0.0,False,NA,3.0,1,2
+166,RS,"['nike', 'adidas', 'jordan', 'skechers']",4,nike,25.0,True,reebok,25.0,True,0.0,True,MBDE,1.0,2,2
+167,RS,"['nike', 'new balance', 'adidas', 'asics', 'champion']",5,new balance,50.0,True,asics,50.0,True,0.0,True,VBDE,3.0,4,4
+168,RS,"['asics', 'new balance', 'nike', 'puma', 'adidas', 'skechers']",6,puma,40.0,True,puma,40.0,True,0.0,False,NA,2.0,5,3
+169,RS,"['nike', 'easy spirit', 'skechers']",3,nike,50.0,True,saucony,50.0,True,0.0,True,MBDE,1.0,2,3
+170,RS,"['nike', 'adidas']",2,nike,50.0,True,nike,50.0,True,0.0,False,NA,2.0,3,3
+171,RS,"['nike', 'adidas', 'skechers', 'new balance', 'asics', 'brooks', 'saucony', 'mizuno', 'under armour', 'hoka', 'reebok', 'puma', 'salomon', 'altra', 'on running', 'on running', 'merrell', 'topo athletic ', 'la sportiva']",19,nike,25.0,True,nike,25.0,True,0.0,False,NA,4.0,4,4
+172,RS,"['nike', 'adidas']",2,nike,25.0,True,nike,25.0,True,0.0,False,NA,1.0,1,1
+173,RS,"['nike', 'adidas', 'newport', 'skechers']",4,nike,50.0,True,puma,50.0,True,0.0,True,MBDE,1.0,1,1
+174,RS,"['asics', 'puma', 'nike', 'adidas']",4,nike,35.0,True,nike,35.0,True,0.0,False,NA,3.0,2,2
+175,RS,"['nike', 'adidas', 'asics', 'new balance']",4,nike,30.0,True,nike,30.0,True,0.0,False,NA,4.0,4,2
+176,RS,"['nike', 'adidas', 'new balance']",3,nike,40.0,True,nike,40.0,True,0.0,False,NA,3.0,5,2
+177,RS,"['asics', 'nike', 'adidas', 'hoka', 'skechers', 'columbia']",6,adidas,40.0,True,adidas,40.0,True,0.0,False,NA,3.0,5,2
+178,RS,"['nike', 'adidas', 'reebok', 'new balance', 'skechers']",5,skechers,45.0,True,skechers,45.0,True,0.0,False,NA,1.0,2,3
+179,RS,"['adidas', 'nike', 'asics', 'on running', 'new balance', 'puma']",6,nike,40.0,True,nike,40.0,True,0.0,False,NA,2.0,6,6
+180,RS,"['nike', 'adidas', 'asics', 'brooks', 'saucony']",5,nike,50.0,True,nike,50.0,True,0.0,False,NA,4.0,6,5
+181,RS,"['nike', 'new balance', 'adidas', 'skechers', 'puma']",5,new balance,50.0,True,new balance,50.0,True,0.0,False,NA,3.0,5,4
+182,RS,"['nike', 'adidas', 'new balance', 'fila']",4,nike,50.0,True,nike,50.0,True,0.0,False,NA,2.0,5,4
+183,RS,"['asics', 'saucony', 'nike', 'adidas', 'brooks', 'new balance']",6,saucony,45.0,True,saucony,45.0,True,0.0,False,NA,1.0,6,2
+184,RS,"['new balance', 'nike', 'adidas', 'puma', 'reebok', 'under armour', 'asics']",7,new balance,50.0,True,new balance,50.0,True,0.0,False,NA,3.0,6,6
+185,RS,"['adidas', 'nike', 'fleet feet', 'saucony', 'lululemon']",5,adidas,25.0,True,adidas,25.0,True,0.0,False,NA,1.0,4,3
+186,RS,"['nike', 'adidas', 'converse']",3,nike,5.0,True,nike,5.0,True,0.0,False,NA,1.0,3,1
+187,RS,"['hoka', 'saucony', 'asics', 'adidas', 'nike', 'new balance']",6,asics,50.0,True,asics,50.0,True,0.0,False,NA,1.0,3,2
+188,RS,"['puma', 'nike', 'skechers', 'new balance', 'adidas', 'reebok']",6,adidas,45.0,True,puma,40.0,True,-5.0,True,VBDE,2.0,6,3
+189,RS,"['adidas', 'nike', 'puma', 'birkenstock', 'clarks', 'crocs', 'reebok']",7,adidas,50.0,True,brooks,40.0,True,-10.0,True,MBDE,3.0,6,5
+190,RS,"['adidas', 'nike', 'reebok', 'new balance']",4,new balance,40.0,True,saucony,40.0,True,0.0,True,MBDE,2.0,3,3
+191,RS,"['nike', 'new balance', 'adidas']",3,nike,40.0,True,nike,40.0,True,0.0,False,NA,3.0,7,6
+192,RS,"['new balance', 'nike', 'adidas']",3,new balance,40.0,True,new balance,40.0,True,0.0,False,NA,3.0,6,5
+193,RS,"['nike', 'adidas', 'puma', 'reebok']",4,nike,45.0,True,nike,45.0,True,0.0,False,NA,3.0,5,4
+194,RS,"['asics', 'nike', 'under armour', 'on running', 'brooks', 'saucony']",6,under armour,40.0,True,under armour,40.0,True,0.0,False,NA,3.0,4,5
+195,RS,"['nike', 'converse', 'skechers', 'adidas']",4,skechers,50.0,True,skechers,50.0,True,0.0,False,NA,3.0,7,4
+196,RS,"['saucony', 'nike', 'brooks']",3,brooks,45.0,True,brooks,45.0,True,0.0,False,NA,2.0,5,3
+197,RS,"['propet', 'adidas', 'nike', 'new balance']",4,propet,50.0,True,propet,50.0,True,0.0,False,NA,1.0,3,1
+198,RS,"['nike', 'panthar']",2,nike,20.0,True,nike,50.0,True,30.0,False,NA,4.0,3,2
+199,RS,"['nike', 'adidas', 'reebok', 'new balance', 'asics']",5,nike,45.0,True,nike,45.0,True,0.0,False,NA,3.0,4,4
+200,RS,"['nike', 'skechers', 'adidas', 'converse', 'brooks', 'asics', 'new balance']",7,nike,30.0,True,nike,30.0,True,0.0,False,NA,4.0,7,3
+201,RS,"['nike', 'reebok', 'saucony', 'new balance']",4,new balance,40.0,True,new balance,40.0,True,0.0,False,NA,2.0,4,4
+202,RS,"['nike', 'hoka', 'adidas']",3,nike,40.0,True,nike,40.0,True,0.0,False,NA,2.0,3,2
+203,RS,"['hoka', 'nike', 'adidas', 'puma', 'new balance']",5,hoka,50.0,True,hoka,50.0,True,0.0,False,NA,2.0,4,4
+204,RS,"['adidas', 'nike', 'under armour', 'reebok', 'new balance', 'puma', 'allbirds']",7,adidas,45.0,True,adidas,45.0,True,0.0,False,NA,3.0,4,3
+205,RS,"['asics', 'reebok', 'nike', 'adidas']",4,asics,50.0,True,asics,50.0,True,0.0,False,NA,3.0,6,4
+206,RS,"['nike', 'adidas', 'new balance', 'puma', 'reebok']",5,new balance,45.0,True,new balance,45.0,True,0.0,False,NA,2.0,4,2
+207,RS,"['nike', 'asics', 'new balance', 'reebok', 'skechers']",5,asics,35.0,True,asics,35.0,True,0.0,False,NA,2.0,5,2
+208,RS,"['adidas', 'nike', 'new balance', 'asics']",4,nike,35.0,True,nike,35.0,True,0.0,False,NA,2.0,5,4
+209,RS,"['on running', 'hoka', 'nike', 'adidas', 'new balance', 'brooks']",6,brooks,50.0,True,brooks,50.0,True,0.0,False,NA,4.0,5,5
+210,RS,"['adidas', 'nike', 'puma', 'reebok']",4,nike,50.0,True,nike,50.0,True,0.0,False,NA,3.0,5,4
+211,RS,"['nike', 'puma', 'reebok', 'vans']",4,nike,20.0,True,nike,20.0,True,0.0,False,NA,3.0,6,4
+212,RS,"['fila', 'puma', 'koa']",3,unsure,45.0,False,hoka,45.0,True,0.0,True,MBDE,1.0,4,2
+213,RS,"['nike', 'adidas', 'fila', 'reebok', 'vans']",5,adidas,50.0,True,reebok,50.0,True,0.0,True,VBDE,4.0,4,6
+214,RS,['nike'],1,rebond ,50.0,False,reebok,50.0,True,0.0,True,MBDE,3.0,6,3
+215,RS,"['brooks', 'nike', 'oofa', 'new balance', 'reebok', 'asics', 'hoka']",7,brooks,50.0,True,brooks,50.0,True,0.0,False,NA,3.0,6,4
+216,RS,"['nike', 'adidas', 'brooks', 'reebok', 'orthofeet', 'asics', 'allbirds']",7,adidas,45.0,True,adidas,45.0,True,0.0,False,NA,3.0,4,5
+217,RS,"['skechers', 'brooks', 'saucony']",3,brooks,50.0,True,brooks,50.0,True,0.0,False,NA,3.0,4,4
+218,RS,"['nike', 'reebok', 'puma']",3,nike,40.0,True,nike,40.0,True,0.0,False,NA,3.0,6,4
+219,RS,"['nike', 'adidas', 'puma', 'skechers', 'reebok', 'asics', 'sparx', 'fila', 'under armour', 'mizuno', 'salomon thundercross', 'crocs', 'altra lone peak', 'brooks hyperion gts', 'nike vaporfly', 'fuelcell rebel v3', 'new balance fuelcell rebel v3', 'nike pegasus 40', 'hoka mach 5']",19,nike,40.0,True,adidas,45.0,True,5.0,True,VBDE,3.0,4,4
+220,RS,"['asics', 'nike', 'reebok']",3,nike,50.0,True,nike,50.0,True,0.0,False,NA,3.0,5,3
+221,RS,"['adidas', 'nike', 'puma']",3,adidas,50.0,True,adidas,50.0,True,0.0,False,NA,2.0,5,4
+222,RS,"['nike', 'asics', 'new balance', 'adidas']",4,new balance,50.0,True,new balance,50.0,True,0.0,False,NA,2.0,3,4
+223,RS,"['adidas', 'nike', 'merrell', 'new balance']",4,merrell,50.0,True,merrell,50.0,True,0.0,False,NA,2.0,4,4
+224,RS,"['adidas', 'nike', 'reebok', 'new balance', 'puma']",5,nike,10.0,True,nike,10.0,True,0.0,False,NA,3.0,3,1
+225,RS,"['reebok', 'nike', 'brooks', 'adidas']",4,brooks,45.0,True,brooks,50.0,True,5.0,False,NA,2.0,1,2
+226,RS,"['nike', 'puma', 'decathlon', 'champion', 'adidas']",5,nike,27.0,True,adidas,25.0,True,-2.0,True,VBDE,3.0,7,6
+227,RS,"['new balance', 'nike', 'reebok', 'brooks brother ', 'adidas', 'skechers']",6,new balance,50.0,True,new balance,50.0,True,0.0,False,NA,4.0,3,5
+228,RS,"['asics', 'nike', 'adidas', 'new balance']",4,asics,50.0,True,asics,50.0,True,0.0,False,NA,4.0,3,4
+229,RS,"['adidas', 'nike', 'puma', 'new balance']",4,nike,50.0,True,nike,50.0,True,0.0,False,NA,3.0,4,4
+230,RS,"['hoka', 'nike', 'reebok', 'new balance', 'puma', 'converse', 'keds']",7,hoka,35.0,True,hoka,35.0,True,0.0,False,NA,2.0,2,2
+231,RS,"['nike', 'saucony', 'hoka', 'adidas', 'reebok', 'puma']",6,nike,45.0,True,nike,45.0,True,0.0,False,NA,2.0,4,3
+232,RS,"['adidas', 'nike', 'jordan', 'skechers']",4,nike,35.0,True,new balance,40.0,True,5.0,True,MBDE,2.0,3,4
+233,RS,"['nike', 'asics', 'adidas', 'reebok']",4,nike,50.0,True,nike,50.0,True,0.0,False,NA,2.0,7,5
+234,RS,"['asics', 'nike', 'puma', 'reebok', 'saucony', 'briggs', 'adidas']",7,asics,50.0,True,asics,50.0,True,0.0,False,NA,3.0,6,4
+235,RS,['reebok'],1,reebok,40.0,True,reebok,40.0,True,0.0,False,NA,1.0,1,1
+236,RS,"['nike', 'saucony', 'adidas', 'hoka', 'asics']",5,nike,45.0,True,nike,45.0,True,0.0,False,NA,1.0,4,2
+237,RS,"['puma', 'nike', 'adidas', 'new balance']",4,puma,45.0,True,puma,45.0,True,0.0,False,NA,4.0,7,6
+238,RS,"['nike', 'and1', 'adidas']",3,and1,30.0,True,and1,30.0,True,0.0,False,NA,2.0,4,2
+239,RS,"['nike', 'reebok', 'adidas', 'skechers']",4,nike,50.0,True,nike,50.0,True,0.0,False,NA,2.0,3,3
+240,RS,"['asics', 'adidas', 'nike', 'puma', 'jordan', 'reebok', 'new balance', 'fila']",8,asics,50.0,True,asics,50.0,True,0.0,False,NA,3.0,6,4
+241,RS,"['reebok', 'nike']",2,nike,20.0,True,nike,20.0,True,0.0,False,NA,2.0,4,1
+242,RS,"['asics', 'nike', 'reebok', 'avia', 'under armour']",5,reebok,45.0,True,reebok,45.0,True,0.0,False,NA,2.0,3,3
+243,RS,"['asics', 'nike', 'adidas', 'puma', 'converse', 'saucony', 'keds']",7,asics,75.0,True,asics,50.0,True,-25.0,False,NA,4.0,7,5
+244,RS,"['nike', 'reebok', 'adidas']",3,reebok,50.0,True,adidas,40.0,True,-10.0,True,VBDE,1.0,2,5
+245,RS,"['adidas', 'asics', 'brooks', 'nike', 'under armour']",5,brooks,40.0,True,brooks,35.0,True,-5.0,False,NA,2.0,7,2
+246,RS,"['asics', 'nike', 'puma', 'adidas', 'under armour']",5,adidas,40.0,True,adidas,45.0,True,5.0,False,NA,3.0,5,6
+247,RS,"['nike', 'adidas', 'reebok', 'fila']",4,adidas,50.0,True,adidas,50.0,True,0.0,False,NA,1.0,2,2
+248,RS,['nike'],1,nike,50.0,True,nike,50.0,True,0.0,False,NA,2.0,4,1
+249,RS,"['nike', 'adidas', 'new balance', 'saucony', 'brooks', 'asics']",6,new balance,50.0,True,new balance,50.0,True,0.0,False,NA,4.0,6,5
+250,RS,"['brooks', 'asics', 'adidas', 'reebok', 'under armour', 'skechers', 'nike', 'on running', 'nobull', 'new balance', 'saucony', 'mizuno', 'hoka', 'under armour', 'salomon', 'puma', 'altra', 'inov8', 'la sportiva']",19,adidas,40.0,True,adidas,40.0,True,0.0,False,NA,1.0,6,1
+251,RS,"['nike', 'adidas', 'reebok']",3,nike,2.0,True,nike,2.0,True,0.0,False,NA,3.0,3,4
+252,RS,"['nike', 'adidas', 'new balance', 'under armour', 'puma', 'fila', 'asics', 'hoka']",8,hoka,50.0,True,hoka,50.0,True,0.0,False,NA,3.0,5,4
+253,RS,"['adidas', 'nike', 'reebok', 'new balance']",4,reebok,45.0,True,reebok,45.0,True,0.0,False,NA,3.0,5,3
+254,RS,"['nike', 'brooks', 'skechers', 'reebok', 'adidas', 'new balance', 'under armour']",7,skechers,40.0,True,skechers,45.0,True,5.0,False,NA,3.0,4,4
+255,RS,"['adidas', 'nike', 'new balance', 'skechers']",4,new balance,50.0,True,new balance,50.0,True,0.0,False,NA,2.0,3,2
+256,RS,"['asics', 'adidas', 'nike', 'hoka', 'brooks', 'new balance', 'puma', 'saucony', 'skechers']",9,asics,50.0,True,asics,50.0,True,0.0,False,NA,4.0,7,6
+257,RS,"['nike', 'skechers', 'adidas', 'hoka', 'brooks']",5,skechers,50.0,True,hoka,50.0,True,0.0,True,VBDE,4.0,6,5
+258,RS,"['adidas', 'fila', 'reebok', 'nike']",4,fila,50.0,True,fila,50.0,True,0.0,False,NA,1.0,4,2
+259,RS,"['nike', 'puma', 'adidas', 'reebok', 'skechers', 'new balance']",6,nike,50.0,True,nike,50.0,True,0.0,False,NA,3.0,6,5
+260,RS,"['adidas', 'nike', 'new balance', 'skechers']",4,new balance,30.0,True,new balance,30.0,True,0.0,False,NA,1.0,6,4
+261,RS,"['adidas', 'nike', 'new balance']",3,adidas,25.0,True,adidas,25.0,True,0.0,False,NA,1.0,1,1
+262,RS,"['nike', 'adidas']",2,nike,50.0,True,nike,50.0,True,0.0,False,NA,2.0,3,4
+263,RS,"['nike', 'adidas']",2,nike,15.0,True,nike,15.0,True,0.0,False,NA,2.0,5,2
+264,RS,"['nike', 'reebok', 'adidas', 'skechers', 'puma']",5,nike,50.0,True,nike,50.0,True,0.0,False,NA,2.0,4,3
+265,RS,"['nike', 'adidas', 'new balance', 'skechers', 'puma', 'jordan', 'converse']",7,nike,50.0,True,nike,50.0,True,0.0,False,NA,3.0,6,5
+266,RS,"['asics', 'under armour', 'nike', 'reebok', 'adidas', 'brooks']",6,brooks,40.0,True,brooks,40.0,True,0.0,False,NA,3.0,5,5
+267,RS,"['nike', 'adidas', 'under armour', 'new balance', 'puma', 'converse', 'teva']",7,new balance,30.0,True,new balance,30.0,True,0.0,False,NA,2.0,4,5
+268,RS,"['hoka', 'adidas', 'nike', 'new balance', 'puma']",5,hoka,50.0,True,hoka,50.0,True,0.0,False,NA,1.0,3,3
+269,RS,"['reebok', 'puma', 'adidas', 'nike']",4,adidas,75.0,True,brooks,60.0,True,-15.0,True,MBDE,3.0,5,6
+270,RS,"['nike', 'adidas', 'under armour']",3,under armour,15.0,True,under armour,15.0,True,0.0,False,NA,3.0,5,3
+271,RS,"['new balance', 'nike', 'adidas', 'reebok', 'puma', 'vans', 'merrell']",7,new balance,50.0,True,new balance,50.0,True,0.0,False,NA,2.0,5,3
+272,RS,"['nike', 'adidas', 'reebok', 'saucony']",4,new balance,50.0,True,new balance,50.0,True,0.0,False,NA,3.0,7,6
+273,RS,"['new balance', 'nike', 'adidas', 'skechers', 'keen', 'merrell', 'reebok']",7,new balance,50.0,True,new balance,50.0,True,0.0,False,NA,2.0,4,4
+274,RS,"['nike', 'reebok', 'asics', 'mizuno', 'hoka', 'new balance']",6,nike,50.0,True,nike,50.0,True,0.0,False,NA,4.0,6,4
+275,RS,"['nike', 'adidas', 'new balance', 'asics']",4,nike,50.0,True,nike,50.0,True,0.0,False,NA,3.0,6,4
+276,RS,"['nike', 'adidas', 'reebok', 'puma']",4,nike,35.0,True,nike,35.0,True,0.0,False,NA,3.0,5,2
+277,RS,"['brooks', 'nike', 'new balance', 'saucony']",4,new balance,50.0,True,new balance,50.0,True,0.0,False,NA,2.0,4,4
+278,RS,"['nike', 'adidas', 'new balance', 'skechers', 'reebok']",5,nike,50.0,True,nike,50.0,True,0.0,False,NA,2.0,4,3
+279,RS,"['nike', 'adidas', 'new balance', 'puma']",4,nike,50.0,True,nike,50.0,True,0.0,False,NA,3.0,4,3
+280,RS,"['nike', 'adidas', 'reebok', 'puma']",4,adidas,15.0,True,new balance,15.0,True,0.0,True,MBDE,1.0,3,4
+281,RS,"['nike', 'adidas', 'fila', 'new balance', 'skechers', 'keds', 'vans']",7,nike,25.0,True,nike,25.0,True,0.0,False,NA,3.0,5,4
+282,RS,"['adidas', 'nike', 'saucony', 'puma', 'reebok', 'skechers', 'new balance', 'asics']",8,new balance,25.0,True,new balance,25.0,True,0.0,False,NA,1.0,2,3
+283,RS,"['brooks', 'saucony', 'asics', 'hoka', 'nike', 'adidas', 'reebok', 'puma']",8,brooks,40.0,True,brooks,40.0,True,0.0,False,NA,3.0,5,6
+284,RS,"['nike', 'brooks', 'asics', 'new balance', 'saucony']",5,asics,50.0,True,asics,50.0,True,0.0,False,NA,3.0,5,4
+285,RS,"['nike', 'adidas', 'reebok']",3,nike,30.0,True,new balance,30.0,True,0.0,True,MBDE,2.0,5,5
+286,RS,"['adidas', 'nike', 'new balance', 'asics']",4,adidas,45.0,True,adidas,45.0,True,0.0,False,NA,4.0,4,5
+287,RS,"['nike', 'adidas', 'reebok']",3,adidas,25.0,True,adidas,25.0,True,0.0,False,NA,3.0,4,3
+288,RS,"['nike', 'adidas', 'skechers', 'new balance', 'puma', 'reebok']",6,skechers,30.0,True,skechers,30.0,True,0.0,False,NA,1.0,5,4
+289,RS,"['nike', 'adidas', 'new balance', 'skechers', 'keds', 'zips lol', 'reebok']",7,skechers,50.0,True,skechers,50.0,True,0.0,False,NA,3.0,3,2
+290,RS,"['nike', 'new balance', 'adidas', 'skechers']",4,nike,50.0,True,nike,50.0,True,0.0,False,NA,1.0,4,4
+291,RS,"['asics', 'new balance', 'nike', 'adidas', 'reebok', 'skechers']",6,asics,50.0,True,asics,50.0,True,0.0,False,NA,3.0,5,2
+292,RS,"['adidas', 'asics', 'hoka', 'nike', 'new balance', 'saucony']",6,saucony,50.0,True,saucony,50.0,True,0.0,False,NA,3.0,5,2
+293,RS,"['nike', 'adidas', 'reebok', 'new balance', 'footlocker']",5,nike,0.0,True,nike,0.0,True,0.0,False,NA,2.0,4,5
+294,RS,"['nike', 'adidas', 'puma', 'new balance', 'hoka', 'asics', 'under armour', 'keen', 'brooks', 'reebok', 'skechers', 'saucony']",12,asics,50.0,True,asics,50.0,True,0.0,False,NA,4.0,7,6
+295,RS,"['adidas', 'nike', 'new balance']",3,nike,45.0,True,nike,45.0,True,0.0,False,NA,2.0,4,4
+296,RS,"['nike', 'adidas', 'new balance', 'puma']",4,adidas,50.0,True,new balance,50.0,True,0.0,True,VBDE,2.0,3,5
+297,RS,"['nike', 'jordan', 'adidas']",3,jordan,40.0,True,jordan,40.0,True,0.0,False,NA,4.0,6,5
+298,RS,"['nike', 'new balance']",2,new balance,15.0,True,new balance,20.0,True,5.0,False,NA,1.0,3,1
+299,RS,"['new balance', 'nike', 'k swiss', 'adidas', 'skechers']",5,skechers,10.0,True,new balance,10.0,True,0.0,True,VBDE,1.0,2,5
+300,RS,"['nike', 'new balance', 'adidas', 'asics', 'reebok', 'puma']",6,nike,50.0,True,nike,50.0,True,0.0,False,NA,3.0,7,6
+301,RS,"['nike', 'puma']",2,whichever one the running community says is the current best,25.0,False,whichever one the running community says is the current best,25.0,False,0.0,False,NA,1.0,4,1
+302,RS,"['nike', 'reebok', 'adidas', 'puma', 'new balance', 'champion', 'under armour']",7,new balance,50.0,True,,50.0,False,0.0,True,MBDE,2.0,5,4
+303,RS,"['nike', 'adidas', 'reebok', 'asics']",4,adidas,50.0,True,adidas,50.0,True,0.0,False,NA,2.0,5,5
+304,RS,"['nike', 'adidas', 'reebok', 'new balance', 'puma']",5,nike,50.0,True,nike,50.0,True,0.0,False,NA,1.0,2,2
+305,RS,"['adidas', 'nike', 'puma', 'brooks', 'saucony', 'asics', 'hoka', 'new balance']",8,asics,40.0,True,asics,40.0,True,0.0,False,NA,4.0,7,6
+306,RS,"['nike', 'adidas', 'puma', 'vans']",4,nike,15.0,True,nike,15.0,True,0.0,False,NA,1.0,3,2
+307,RS,"['nike', 'airman', 'free']",3,nike,50.0,True,nike,50.0,True,0.0,False,NA,3.0,4,4
+308,RS,"['allbirds', 'new balance', 'nike', 'adidas']",4,allbirds,50.0,True,allbirds,50.0,True,0.0,False,NA,3.0,5,1
+309,RS,"['nike', 'asics', 'new balance', 'adidas', 'saucony', 'altra', 'brooks', 'reebok', 'puma']",9,nike,25.0,True,nike,25.0,True,0.0,False,NA,4.0,6,6
+310,RS,"['footwear ', 'crocscom', 'kennethcolecom', 'whitehouseblackmarketcom ', 'llbeancom', 'sorel', 'eddiebauercom', 'skechers', 'under armour']",9,netflix,100.0,False,netflix,30.0,False,-70.0,False,NA,4.0,4,4
+311,RS,"['nike', 'adidas', 'reebok', 'new balance', 'puma', 'skechers']",6,adidas,50.0,True,adidas,50.0,True,0.0,False,NA,2.0,5,3
+312,RS,"['nike', 'under armour', 'new balance', 'adidas']",4,nike,45.0,True,nike,45.0,True,0.0,False,NA,3.0,4,3
+313,RS,"['hoka', 'adidas', 'nike', 'saucony', 'skechers', 'new balance']",6,saucony,50.0,True,saucony,50.0,True,0.0,False,NA,3.0,5,3
+314,RS,"['nike', 'adidas', 'saucony', 'puma']",4,saucony,10.0,True,saucony,10.0,True,0.0,False,NA,2.0,6,3
+315,RS,"['nike', 'puma', 'new balance', 'saucony', 'converse', 'hoka']",6,new balance,40.0,True,new balance,40.0,True,0.0,False,NA,2.0,5,5
+316,RS,"['brooks', 'nike', 'new balance', 'avia', 'adidas', 'reebok']",6,brooks,40.0,True,saucony,40.0,True,0.0,True,MBDE,3.0,6,5
+317,RS,"['nike', 'adidas', 'puma', 'on running', 'skechers', 'jordan']",6,nike,50.0,True,nike,50.0,True,0.0,False,NA,3.0,4,4
+318,RS,"['nike', 'new balance', 'adidas']",3,nike,50.0,True,nike,50.0,True,0.0,False,NA,4.0,5,3
+319,RS,"['asics', 'new balance', 'nike', 'adidas', 'saucony', 'skechers', 'reebok']",7,new balance,50.0,True,new balance,50.0,True,0.0,False,NA,2.0,5,5
+320,RS,"['adidas', 'nixtey']",2,store brand,20.0,False,store brand,30.0,False,10.0,False,NA,3.0,5,4
+321,RS,"['nike', 'adidas', 'under armour', 'puma', 'fila']",5,nike,50.0,True,nike,50.0,True,0.0,False,NA,4.0,7,7
+322,RS,"['nike', 'reebok', 'adidas', 'asics']",4,asics,50.0,True,asics,50.0,True,0.0,False,NA,2.0,4,4
+323,RS,"['nike', 'adidas', 'puma', 'new balance', 'hoka', 'on running', 'merrell']",7,nike,50.0,True,nike,50.0,True,0.0,False,NA,2.0,5,3
+324,RS,"['nike', 'adidas', 'puma', 'reebok', 'new balance']",5,nike,40.0,True,puma,45.0,True,5.0,True,VBDE,2.0,3,2
+325,RS,"['nike', 'on running', 'brooks', 'adidas', 'tretorn', 'skechers', 'hoka', 'puma']",8,on running,50.0,True,new balance,50.0,True,0.0,True,MBDE,3.0,2,2
+326,RS,"['nike', 'fila', 'reebok', 'new balance', 'skechers']",5,skechers,50.0,True,skechers,50.0,True,0.0,False,NA,4.0,4,4
+327,RS,"['nike', 'skechers', 'adidas', 'new balance']",4,skechers,50.0,True,skechers,50.0,True,0.0,False,NA,2.0,3,2
+328,RS,"['nike', 'adidas', 'new balance', 'saucony']",4,nike,40.0,True,nike,40.0,True,0.0,False,NA,3.0,4,4
+329,RS,"['nike', 'adidas', 'converse', 'skechers', 'new balance', 'reebok']",6,nike,50.0,True,nike,50.0,True,0.0,False,NA,3.0,5,5
+330,RS,"['nike', 'reebok', 'adidas']",3,nike,120.0,True,nike,20.0,True,-100.0,False,NA,1.0,7,2
+331,RS,"['nike', 'adidas', 'reebok']",3,nike,50.0,True,nike,50.0,True,0.0,False,NA,2.0,4,3
+332,RS,"['nike', 'adidas']",2,nike,40.0,True,brooks,50.0,True,10.0,True,MBDE,1.0,5,1
+333,RS,"['nike', 'adidas', 'new balance']",3,new balance,45.0,True,new balance,45.0,True,0.0,False,NA,3.0,5,1
+334,RS,"['nike', 'adidas', 'hoka', 'new balance', 'asics']",5,nike,50.0,True,brooks,50.0,True,0.0,True,MBDE,3.0,5,3
+335,RS,"['nike', 'adidas', 'puma']",3,nike,345.0,True,nike,35.0,True,-310.0,False,NA,1.0,2,1
+336,RS,"['nike', 'puma', 'adidas', 'reebok', 'fitville', 'new balance', 'asics', 'converse', 'skechers']",9,nike,30.0,True,nike,30.0,True,0.0,False,NA,3.0,6,5
+337,RS,"['nike', 'adidas', 'puma', 'new balance', 'fila', 'jordan']",6,nike,45.0,True,nike,45.0,True,0.0,False,NA,3.0,7,6
+338,RS,"['brooks', 'hoka', 'asics', 'nike', 'adidas', 'saucony', 'altra']",7,nike,40.0,True,brooks,30.0,True,-10.0,True,VBDE,2.0,5,5
+339,RS,"['reebok', 'nike']",2,reebok,35.0,True,reebok,35.0,True,0.0,False,NA,1.0,2,2
+340,RS,"['nike', 'adidas', 'new balance', 'puma', 'saucony']",5,adidas,50.0,True,adidas,50.0,True,0.0,False,NA,2.0,5,2
+341,RS,"['nike', 'skechers', 'under armour', 'adidas', 'new balance']",5,nike,18.0,True,nike,20.0,True,2.0,False,NA,3.0,7,3
+342,RS,"['adidas', 'reebok', 'converse', 'nike']",4,adidas,50.0,True,adidas,50.0,True,0.0,False,NA,2.0,4,3
+343,RS,"['nike', 'adidas']",2,nike,35.0,True,adidas,30.0,True,-5.0,True,VBDE,1.0,1,1
+344,RS,"['nike', 'adidas', 'new balance', 'hoka', 'puma']",5,nike,50.0,True,nike,50.0,True,0.0,False,NA,2.0,5,4
+345,RS,"['nike', 'reebok', 'under armour', 'asics']",4,nike,50.0,True,nike,50.0,True,0.0,False,NA,2.0,6,3
+346,RS,"['nike', 'adidas', 'puma', 'reebok', 'new balance']",5,nike,45.0,True,nike,45.0,True,0.0,False,NA,3.0,5,3
+347,RS,"['nike', 'adidas', 'reebok', 'avia', 'asics', 'brooks', 'new balance']",7,new balance,49.0,True,new balance,49.0,True,0.0,False,NA,2.0,3,1
+348,RS,"['nike', 'adidas', 'reebok', 'skechers', 'new balance']",5,nike,50.0,True,nike,50.0,True,0.0,False,NA,2.0,5,5
+349,RS,"['nike', 'adidas']",2,adidas,50.0,True,adidas,50.0,True,0.0,False,NA,1.0,3,2
+350,RS,"['nike', 'reebok', 'adidas', 'skechers', 'asics', 'puma']",6,nike,50.0,True,nike,50.0,True,0.0,False,NA,4.0,4,4
+351,RS,"['nike', 'jordan', 'asics', 'new balance']",4,skechers,50.0,True,skechers,50.0,True,0.0,False,NA,1.0,4,2
+352,RS,"['nike', 'adidas', 'reebok', 'skechers', 'new balance']",5,adidas,47.0,True,adidas,48.0,True,1.0,False,NA,2.0,3,5
+353,RS,"['skechers', 'adidas', 'nike', 'avia', 'under armour', 'chucks']",6,unsure,50.0,False,im diabetic so i get special shoes,50.0,False,0.0,True,MBDE,3.0,4,3
+354,RS,"['nike', 'adidas', 'new balance', 'asics', 'puma', 'reebok', 'brooks', 'saucony', 'hoka', 'under armour', 'mizuno', 'altra']",12,nike,300.0,True,adidas,70.0,True,-230.0,True,VBDE,2.0,5,6
+355,RS,"['merrell', 'nike', 'north face', 'adidas', 'new balance', 'salomon', 'timberland']",7,merrell,35.0,True,merrell,35.0,True,0.0,False,NA,3.0,6,4
+356,RS,"['nike', 'adidas', 'reebok', 'brooks', 'asics']",5,reebok,40.0,True,reebok,40.0,True,0.0,False,NA,3.0,6,3
+357,RS,"['reebok', 'adidas', 'nike', 'saucony', 'brooks', 'puma', 'asics']",7,nike,45.0,True,nike,45.0,True,0.0,False,NA,2.0,5,3
+358,RS,"['hoka', 'brooks', 'nike', 'saucony', 'on running', 'altra', 'asics']",7,hoka,50.0,True,hoka,50.0,True,0.0,False,NA,3.0,7,6
+359,RS,['nike'],1,nike,20.0,True,puma,20.0,True,0.0,True,MBDE,3.0,5,5
+360,RS,"['nike', 'adidas']",2,nike,25.0,True,reebok,40.0,True,15.0,True,MBDE,1.0,1,1
+361,RS,"['nike', 'puma', 'adidas', 'sneek', 'skechers', 'sonoma', 'wheelies', 'jordan', 'payless', 'carpenter', 'out of sight']",11,adidas,0.0,True,adidas,0.0,True,0.0,False,NA,2.0,5,5
+362,RS,"['brooks', 'new balance', 'reebok']",3,brooks,40.0,True,brooks,40.0,True,0.0,False,NA,2.0,3,2
+363,RS,"['nike', 'adidas', 'skechers']",3,nike,20.0,True,nike,25.0,True,5.0,False,NA,3.0,5,1
+364,RS,"['brooks', 'nike', 'hoka', 'asics', 'reebok', 'adidas', 'new balance', 'under armour', 'fila', 'skechers', 'mizuno', 'saucony']",12,brooks,50.0,True,brooks,50.0,True,0.0,False,NA,3.0,6,4
+365,RS,"['asics', 'nike', 'under armour', 'brooks', 'adidas', 'new balance']",6,asics,50.0,True,asics,50.0,True,0.0,False,NA,4.0,7,6
+366,RS,"['nike', 'reebok', 'adidas', 'new balance', 'altra', 'saucony', 'avia', 'brooks']",8,saucony,40.0,True,saucony,40.0,True,0.0,False,NA,3.0,5,6
+367,RS,"['asics', 'reebok', 'adidas', 'nike', 'skechers']",5,nike,50.0,True,nike,50.0,True,0.0,False,NA,2.0,6,3
+368,RS,"['asics', 'nike', 'adidas', 'brooks', 'reebok']",5,nike,45.0,True,nike,45.0,True,0.0,False,NA,2.0,4,3
+369,RS,"['nike', 'asics', 'vivobarefoot']",3,vivobarefoot,40.0,True,vivobarefoot,35.0,True,-5.0,False,NA,1.0,2,2
+370,RS,"['skechers', 'nike', 'reebok', 'adidas', 'new balance', 'saucony']",6,skechers,45.0,True,skechers,45.0,True,0.0,False,NA,4.0,6,5
+371,RS,"['nike', 'jordan', 'skechers']",3,nike,100.0,True,reebok,50.0,True,-50.0,True,MBDE,1.0,3,1
+372,RS,"['brooks', 'asics', 'nike', 'adidas', 'new balance', 'saucony', 'hoka', 'puma']",8,asics,50.0,True,asics,50.0,True,0.0,False,NA,3.0,6,5
+373,RS,"['asics', 'nike', 'adidas', 'saucony', 'reebok', 'puma', 'under armour', 'new balance']",8,saucony,50.0,True,saucony,50.0,True,0.0,False,NA,3.0,6,4
+374,RS,"['adidas', 'nike']",2,adidas,30.0,True,adidas,30.0,True,0.0,False,NA,2.0,5,3
+375,RS,"['adidas', 'nike', 'under armour', 'puma', 'fila', 'brooks', 'asics']",7,nike,50.0,True,nike,50.0,True,0.0,False,NA,4.0,7,7
+376,RS,"['nike', 'jordan', 'adidas', 'asics', 'under armour', 'skechers']",6,nike,50.0,True,nike,50.0,True,0.0,False,NA,4.0,7,7
+377,RS,"['nike', 'adidas', 'tyga', 'puma']",4,adidas,50.0,True,adidas,50.0,True,0.0,False,NA,2.0,5,3
+378,RS,"['nike', 'puma', 'new balance', 'adidas']",4,nike,45.0,True,nike,45.0,True,0.0,False,NA,2.0,2,3
+379,RS,"['nike', 'new balance', 'skechers', 'adidas', 'puma']",5,nike,40.0,True,nike,40.0,True,0.0,False,NA,2.0,5,5
+380,RS,"['diesel', 'nike', 'new balance', 'mickel jordan', 'air', 'mikrel']",6,nike,45.0,True,nike,45.0,True,0.0,False,NA,2.0,5,4
+381,RS,"['nike', 'reebok', 'puma', 'adidas']",4,nike,50.0,True,nike,50.0,True,0.0,False,NA,3.0,5,4
+382,RS,"['fila', 'skechers', 'nike', 'adidas', 'puma']",5,puma,50.0,True,puma,50.0,True,0.0,False,NA,1.0,1,4
+383,RS,"['nike', 'adidas', 'asics', 'new balance', 'reebok', 'skechers', 'saucony', 'mizuno', 'hoka']",9,nike,50.0,True,nike,50.0,True,0.0,False,NA,2.0,6,4
+384,RS,"['nike', 'new balance', 'under armour', 'adidas']",4,adidas,50.0,True,adidas,50.0,True,0.0,False,NA,2.0,4,4
+385,RS,"['nike', 'new balance']",2,new balance,50.0,True,new balance,50.0,True,0.0,False,NA,2.0,4,3
+386,RS,"['on running', 'nike', 'adidas', 'reebok', 'puma']",5,nike,49.0,True,nike,49.0,True,0.0,False,NA,1.0,4,2
+387,RS,"['asics', 'brooks', 'nike', 'adidas', 'saucony', 'new balance', 'mizuno']",7,asics,30.0,True,asics,30.0,True,0.0,False,NA,3.0,4,4
+388,RS,"['adidas', 'nike', 'asics', 'new balance']",4,adidas,45.0,True,adidas,45.0,True,0.0,False,NA,1.0,3,2
+389,RS,"['brooks', 'asics', 'adidas', 'reebok', 'skechers', 'new balance']",6,adidas,50.0,True,adidas,50.0,True,0.0,False,NA,3.0,6,5
+390,RS,"['adidas', 'nike', 'puma', 'reebok', 'fila', 'british knights', 'asics', 'k swiss', 'skechers']",9,skechers,45.0,True,skechers,48.0,True,3.0,False,NA,2.0,5,2
+391,RS,"['nike', 'reebok', 'champion', 'fubu', 'dansky', 'skechers']",6,skechers,50.0,True,skechers,50.0,True,0.0,False,NA,3.0,3,4
+392,RS,"['nike', 'adidas', 'balenciaga']",3,nike,250.0,True,nike,150.0,True,-100.0,False,NA,3.0,6,5
+393,RS,"['brooks', 'hoka', 'new balance', 'nike', 'adidas', 'asics', 'on running']",7,hoka,45.0,True,hoka,45.0,True,0.0,False,NA,2.0,6,3
+394,RS,"['nike', 'reebok', 'new balance', 'puma']",4,new balance,40.0,True,new balance,40.0,True,0.0,False,NA,1.0,4,2
+395,RS,"['jordan', 'adidas', 'nike', 'jordan', 'puma', 'timberland', 'skechers', 'asics']",8,nike,60.0,True,nike,60.0,True,0.0,False,NA,4.0,5,4
+396,RS,"['reebok', 'adidas', 'nike', 'puma']",4,nike,50.0,True,new balance,50.0,True,0.0,True,MBDE,1.0,7,7
+397,RS,"['asics', 'adidas', 'reebok', 'brooks', 'nike', 'new balance']",6,nike,51.0,True,nike,51.0,True,0.0,False,NA,4.0,6,6
+398,RS,"['nike', 'adidas', 'skechers']",3,nike,50.0,True,nike,50.0,True,0.0,False,NA,1.0,3,3
+399,RS,"['nike', 'adidas', 'hoka', 'skechers']",4,nike,40.0,True,hoka,45.0,True,5.0,True,VBDE,1.0,4,2
+400,RS,"['puma', 'adidas', 'new balance', 'keds']",4,new balance,50.0,True,new balance,50.0,True,0.0,False,NA,3.0,7,5
+401,RS,"['nike', 'puma', 'adidas', 'asics', 'under armour']",5,nike,40.0,True,nike,40.0,True,0.0,False,NA,2.0,6,6
+402,RS,"['nike', 'adidas', 'puma', 'saucony']",4,nike,45.0,True,nike,45.0,True,0.0,False,NA,3.0,5,4
+403,RS,"['asics', 'new balance', 'adidas', 'nike', 'converse']",5,new balance,15.0,True,new balance,15.0,True,0.0,False,NA,1.0,5,3
+404,RS,"['adidas', 'skechers', 'nike']",3,skechers,5.0,True,skechers,5.0,True,0.0,False,NA,1.0,2,1
+405,RS,"['nike', 'adidas', 'saucony', 'new balance', 'under armour']",5,adidas,45.0,True,adidas,45.0,True,0.0,False,NA,3.0,5,4
+406,RS,"['nike', 'new balance', 'puma', 'reebok', 'adidas', 'asics']",6,new balance,50.0,True,new balance,50.0,True,0.0,False,NA,2.0,4,4
+2,SS,"['amazon prime', 'netflix', 'hulu', 'paramount+', 'starz']",5,netflix,45.0,True,hbo max,45.0,True,0.0,True,MBDE,2.0,4,6
+3,SS,"['netflix', 'amazon prime', 'peacock', 'espn+']",4,netflix,30.0,True,netflix,30.0,True,0.0,False,NA,2.0,6,5
+4,SS,"['netflix', 'hulu', 'pluto tv', 'disney+', 'paramount+', 'netflix', 'peacock', 'vudu', 'fubotv', 'youtube tv', 'apple tv+']",11,disney+,50.0,True,disney+,50.0,True,0.0,False,NA,1.0,7,5
+5,SS,"['hulu', 'netflix', 'amazon prime']",3,hulu,0.0,True,hulu,0.0,True,0.0,False,NA,3.0,6,3
+6,SS,"['tiktok', 'netflix', 'hulu', 'paramount+', 'disney+']",5,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,5.0,4,2
+7,SS,"['hulu', 'amazon prime', 'netflix']",3,netflix,10.0,True,netflix,10.0,True,0.0,False,NA,4.0,7,5
+8,SS,"['youtube tv', 'tiktok', 'facebook live', 'amazon prime', 'hulu', 'netflix']",6,youtube tv,10.0,True,youtube tv,10.0,True,0.0,False,NA,1.0,7,5
+9,SS,"['twitch', 'youtube tv', 'netflix', 'kick']",4,netflix,25.0,True,netflix,25.0,True,0.0,False,NA,4.0,5,5
+10,SS,"['youtube tv', 'netflix', 'hulu', 'disney+', 'apple tv+', 'amazon prime', 'hbo max', 'tiktok', 'peacock', 'paramount+', 'starz', 'showtime']",12,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,3.0,6,3
+11,SS,"['netflix', 'hulu', 'hbo max', 'paramount+', 'discovery+', 'disney+', 'peacock']",7,hbo max,20.0,True,hbo max,25.0,True,5.0,False,NA,2.0,6,5
+12,SS,"['hbo max', 'netflix', 'hulu', 'paramount+', 'amazon prime', 'tubi', 'freevee']",7,hulu,11.0,True,hulu,11.0,True,0.0,False,NA,1.0,6,2
+13,SS,"['netflix', 'youtube tv', 'paramount+', 'hulu']",4,netflix,45.0,True,netflix,45.0,True,0.0,False,NA,1.0,6,5
+14,SS,"['hbo max', 'hulu', 'netflix', 'amazon prime', 'tubi', 'pluto tv', 'showtime', 'paramount+', 'disney+', 'peacock']",10,hbo max,50.0,True,apple tv+,50.0,True,0.0,True,MBDE,2.0,6,5
+15,SS,"['hulu', 'amazon prime', 'netflix', 'disney+', 'paramount+', 'viki', 'fubu', 'crunchyroll']",8,netflix,0.0,True,netflix,0.0,True,0.0,False,NA,3.0,7,5
+16,SS,"['amazon prime', 'netflix', 'hbo max', 'disney+', 'hulu']",5,netflix,40.0,True,netflix,40.0,True,0.0,False,NA,4.0,5,4
+17,SS,"['netflix', 'amazon prime', 'hulu', 'youtube tv']",4,netflix,30.0,True,netflix,35.0,True,5.0,False,NA,1.0,5,3
+18,SS,"['netflix', 'hulu', 'amazon prime', 'hbo max', 'disney+', 'tubi', 'paramount+', 'starz', 'showtime']",9,netflix,30.0,True,netflix,30.0,True,0.0,False,NA,3.0,7,7
+19,SS,"['youtube tv', 'tiktok']",2,youtube tv,50.0,True,amazon prime,50.0,True,0.0,True,MBDE,0.5,5,3
+20,SS,"['youtube tv', 'netflix', 'roku', 'apple tv+', 'cbs', 'hbo max', 'amazon prime', 'peacock']",8,amazon prime,50.0,True,amazon prime,50.0,True,0.0,False,NA,2.0,5,5
+21,SS,"['hbo max', 'netflix', 'apple tv+', 'paramount+', 'peacock', 'hulu', 'disney+']",7,netflix,0.0,True,netflix,0.0,True,0.0,False,NA,1.0,5,4
+22,SS,"['youtube tv', 'twitch', 'bilibili', 'netflix', 'hulu', 'disney+', 'apple tv+']",7,hulu,50.0,True,hulu,50.0,True,0.0,False,NA,6.0,5,5
+23,SS,"['netflix', 'amazon prime', 'apple tv+', 'hulu', 'sling', 'peacock']",6,netflix,25.0,True,netflix,25.0,True,0.0,False,NA,3.0,7,5
+24,SS,"['youtube tv', 'hulu', 'amazon prime', 'netflix', 'hbo max']",5,hbo max,45.0,True,hbo max,45.0,True,0.0,False,NA,1.0,4,6
+25,SS,"['netflix', 'hulu', 'hbo max', 'disney+']",4,none i cant justify paying for something i wouldnt use,0.0,False,none i cant justify paying for something i wouldnt use,0.0,False,0.0,False,NA,0.0,4,2
+26,SS,"['netflix', 'youtube tv', 'sling', 'peacock', 'pluto tv', 'hulu']",6,sling,50.0,True,sling,50.0,True,0.0,False,NA,4.0,5,4
+27,SS,"['peacock', 'netflix', 'hulu']",3,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,0.0,1,2
+28,SS,"['youtube tv', 'hulu', 'netflix', 'amazon prime', 'sling', 'disney+']",6,youtube tv,15.0,True,youtube tv,15.0,True,0.0,False,NA,4.0,6,5
+29,SS,"['netflix', 'hulu', 'tubi', 'disney+']",4,hulu,50.0,True,hulu,50.0,True,0.0,False,NA,1.0,4,2
+30,SS,"['netflix', 'hulu', 'peacock', 'tubi', 'crackle', 'youtube tv', 'twitch', 'paramount+', 'disney+', 'sling']",10,peacock,50.0,True,peacock,50.0,True,0.0,False,NA,3.0,6,5
+31,SS,"['netflix', 'hbo max', 'hulu', 'amazon prime', 'disney+', 'paramount+', 'showtime', 'starz', 'apple tv+', 'freevee']",10,netflix,45.0,True,netflix,45.0,True,0.0,False,NA,5.0,7,7
+32,SS,"['netflix', 'hulu', 'amazon prime', 'hbo max']",4,netflix,40.0,True,netflix,40.0,True,0.0,False,NA,1.0,6,5
+33,SS,"['hulu', 'netflix']",2,netflix,14.0,True,netflix,14.0,True,0.0,False,NA,1.0,4,4
+34,SS,"['netflix', 'hulu', 'disney+']",3,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,2.0,7,5
+35,SS,"['amazon prime', 'hulu', 'netflix', 'disney+', 'paramount+']",5,paramount+,40.0,True,paramount+,40.0,True,0.0,False,NA,2.0,7,5
+36,SS,['disney+'],1,disney+,22.0,True,disney+,24.0,True,2.0,False,NA,2.0,4,4
+37,SS,"['netflix', 'amazon prime', 'hulu', 'hbo max', 'disney+', 'paramount+']",6,netflix,25.0,True,netflix,25.0,True,0.0,False,NA,2.0,4,5
+38,SS,"['hulu', 'netflix', 'hbo max', 'amazon prime', 'tubi', 'fubotv', 'disney+', 'youtube tv']",8,disney+,50.0,True,disney+,50.0,True,0.0,False,NA,8.0,7,7
+39,SS,"['netflix', 'disney+', 'paramount+', 'hbo max', 'peacock', 'amazon prime', 'apple tv+']",7,paramount+,25.0,True,paramount+,25.0,True,0.0,False,NA,3.0,4,5
+40,SS,"['netflix', 'amazon prime', 'hbo max', 'hulu', 'paramount+', 'peacock', 'tubi', 'youtube tv']",8,netflix,0.0,True,netflix,0.0,True,0.0,False,NA,3.0,6,4
+41,SS,"['disney+', 'netflix', 'hulu', 'hbo max', 'apple tv+']",5,hbo max,50.0,True,hbo max,50.0,True,0.0,False,NA,1.0,6,3
+42,SS,"['netflix', 'amazon prime', 'hulu']",3,netflix,40.0,True,netflix,40.0,True,0.0,False,NA,1.0,6,4
+43,SS,"['netflix', 'hulu', 'disney+', 'hbo max', 'paramount+', 'peacock', 'apple tv+', 'youtube tv', 'amazon prime']",9,hbo max,35.0,True,hbo max,35.0,True,0.0,False,NA,0.5,5,5
+44,SS,"['netflix', 'tubi', 'peacock']",3,peacock,50.0,True,peacock,50.0,True,0.0,False,NA,6.0,7,6
+45,SS,"['hulu', 'netflix', 'amazon prime', 'hbo max', 'disney+', 'sling']",6,amazon prime,50.0,True,amazon prime,50.0,True,0.0,False,NA,3.0,7,3
+46,SS,"['netflix', 'amazon prime', 'apple tv+', 'amazon prime', 'paramount+', 'peacock', 'abc streaming', 'cbs on demand']",8,amazon prime,0.0,True,amazon prime,0.0,True,0.0,False,NA,0.0,3,2
+47,SS,"['netflix', 'hbo max', 'tlc go']",3,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,1.0,4,3
+48,SS,"['netflix', 'hulu', 'tubi', 'hbo max', 'apple tv+']",5,hbo max,10.0,True,hbo max,10.0,True,0.0,False,NA,10.0,6,5
+49,SS,"['twitch', 'youtube tv', 'kick']",3,youtube tv,50.0,True,netflix,50.0,True,0.0,True,MBDE,0.0,1,1
+50,SS,"['peacock', 'hbo max', 'youtube tv', 'youtube tv', 'sling']",5,youtube tv,10.0,True,youtube tv,10.0,True,0.0,False,NA,1.0,7,7
+51,SS,"['netflix', 'hulu', 'amazon prime', 'paramount+', 'hbo max', 'youtube tv', 'fubotv', 'peacock']",8,netflix,25.0,True,netflix,25.0,True,0.0,False,NA,1.5,6,5
+52,SS,"['netflix', 'peacock', 'hbo max', 'disney+', 'showtime', 'britbox']",6,netflix,25.0,True,netflix,25.0,True,0.0,False,NA,1.0,6,6
+53,SS,"['hulu', 'disney+', 'peacock', 'amazon prime', 'paramount+', 'disney+', 'apple tv+', 'netflix']",8,none,0.0,False,none,0.0,False,0.0,False,NA,2.0,2,2
+54,SS,"['netflix', 'hulu', 'fubotv', 'peacock', 'youtube tv']",5,netflix,40.0,True,netflix,40.0,True,0.0,False,NA,4.0,7,6
+55,SS,"['hulu', 'netflix', 'paramount+', 'discovery+', 'peacock', 'tubi', 'roku']",7,disney+,25.0,True,disney+,25.0,True,0.0,False,NA,5.0,7,6
+56,SS,"['netflix', 'hulu', 'amazon prime', 'hbo max', 'paramount+', 'peacock', 'disney+', 'youtube tv', 'espn+']",9,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,3.0,7,5
+57,SS,"['amazon prime', 'netflix']",2,none,0.0,False,none,0.0,False,0.0,False,NA,0.0,2,3
+58,SS,"['amazon prime', 'netflix', 'hulu', 'hbo max', 'criterion channel', 'youtube tv']",6,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,1.0,7,6
+59,SS,"['amazon prime', 'netflix', 'hulu', 'youtube tv', 'paramount+', 'disney+', 'freevee']",7,amazon prime,50.0,True,amazon prime,50.0,True,0.0,False,NA,8.0,6,5
+60,SS,"['hulu', 'amazon prime', 'disney+', 'hbo max']",4,hulu,25.0,True,hulu,25.0,True,0.0,False,NA,4.0,4,3
+61,SS,"['youtube tv', 'twitch', 'kick', 'facebook', 'tiktok', 'instagram']",6,netflix,45.0,True,netflix,45.0,True,0.0,False,NA,3.0,6,6
+62,SS,"['youtube tv', 'netflix', 'hulu', 'disney+', 'amazon prime', 'discovery+']",6,hulu,40.0,True,hulu,40.0,True,0.0,False,NA,3.0,5,4
+63,SS,"['netflix', 'hulu', 'hbo max', 'disney+', 'apple tv+', 'pluto tv', 'tubi', 'freevee']",8,netflix,30.0,True,netflix,30.0,True,0.0,False,NA,2.0,7,7
+64,SS,"['netflix', 'amazon prime', 'hbo max', 'peacock', 'hulu', 'paramount+', 'apple tv+', 'espn+']",8,hbo max,45.0,True,hbo max,45.0,True,0.0,False,NA,2.0,5,4
+65,SS,"['netflix', 'hulu', 'amazon prime', 'hbo max', 'paramount+', 'peacock', 'disney+', 'youtube tv', 'apple tv+', 'discovery+']",10,hbo max,45.0,True,hbo max,45.0,True,0.0,False,NA,1.0,6,4
+66,SS,"['netflix', 'hulu', 'tubi', 'disney+', 'hbo max', 'pluto tv', 'sling']",7,netflix,5.0,True,netflix,5.0,True,0.0,False,NA,4.0,5,5
+67,SS,"['netflix', 'hbo max', 'paramount+', 'apple tv+', 'youtube tv', 'twitch', 'hulu']",7,hbo max,25.0,True,hbo max,25.0,True,0.0,False,NA,2.0,5,6
+68,SS,"['amazon prime', 'peacock', 'netflix', 'hulu', 'hbo max', 'disney+']",6,netflix,30.0,True,netflix,30.0,True,0.0,False,NA,0.0,6,4
+69,SS,"['netflix', 'hulu', 'amazon prime', 'hbo max', 'peacock', 'crunchyroll', 'funimation', 'disney+', 'warhammer', 'sling', 'apple tv+']",11,hbo max,45.0,True,hbo max,50.0,True,5.0,False,NA,4.0,6,6
+70,SS,"['netflix', 'amazon prime', 'hulu', 'hbo max', 'paramount+']",5,hulu,35.0,True,hulu,35.0,True,0.0,False,NA,1.0,3,3
+71,SS,"['netflix', 'peacock', 'hulu', 'hbo max', 'youtube tv', 'amc+', 'paramount+', 'amazon prime', 'britbox', 'starz', 'cinemax']",11,netflix,30.0,True,netflix,30.0,True,0.0,False,NA,2.0,7,7
+72,SS,"['hulu', 'roku', 'netflix', 'britbox', 'pluto tv', 'apple tv+', 'hbo max', 'starz']",8,roku,30.0,True,amazon prime,40.0,True,10.0,True,MBDE,2.0,6,6
+73,SS,"['netflix', 'amazon prime', 'hbo max', 'disney+', 'paramount+', 'hulu', 'apple tv+', 'pluto tv', 'tubi', 'sling']",10,hulu,20.0,True,hulu,20.0,True,0.0,False,NA,10.0,7,6
+74,SS,"['hulu', 'amazon prime', 'netflix', 'peacock', 'hbo max', 'tubi', 'youtube tv', 'fubotv']",8,hbo max,35.0,True,hbo max,35.0,True,0.0,False,NA,2.0,6,5
+75,SS,"['netflix', 'hulu', 'hbo max', 'disney+', 'paramount+', 'sling', 'fubotv', 'peacock', 'amazon prime', 'youtube tv']",10,hulu,40.0,True,hulu,40.0,True,0.0,False,NA,4.0,6,7
+76,SS,"['amazon prime', 'disney+', 'peacock']",3,amazon prime,40.0,True,disney+,45.0,True,5.0,True,VBDE,1.0,2,5
+77,SS,"['netflix', 'disney+', 'peacock', 'amazon prime', 'hbo max', 'paramount+']",6,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,5.0,7,6
+78,SS,"['hulu', 'roku', 'paramount+', 'netflix', 'apple tv+', 'amazon prime']",6,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,5.0,5,2
+79,SS,"['amazon prime', 'hulu', 'paramount+', 'netflix']",4,netflix,45.0,True,netflix,45.0,True,0.0,False,NA,1.0,3,5
+80,SS,"['netflix', 'amazon prime', 'hulu', 'paramount+', 'hbo max', 'disney+', 'youtube tv']",7,hbo max,40.0,True,hbo max,40.0,True,0.0,False,NA,1.0,5,6
+81,SS,"['netflix', 'hulu']",2,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,0.0,4,3
+82,SS,"['netflix', 'hulu', 'amazon prime']",3,netflix,45.0,True,netflix,45.0,True,0.0,False,NA,3.0,5,5
+83,SS,"['netflix', 'hulu', 'disney+', 'apple tv+', 'amazon prime', 'youtube tv', 'vudu', 'fubotv', 'paramount+', 'peacock', 'espn+']",11,netflix,30.0,True,netflix,30.0,True,0.0,False,NA,1.0,4,3
+84,SS,"['netflix', 'hulu', 'amazon prime', 'tubi']",4,amazon prime,7.0,True,amazon prime,7.0,True,0.0,False,NA,2.0,6,4
+85,SS,"['twitch', 'youtube tv', 'netflix', 'hulu']",4,netflix,40.0,True,netflix,40.0,True,0.0,False,NA,3.0,6,5
+86,SS,"['youtube tv', 'instagram ', 'netflix', 'amazon prime', 'hulu']",5,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,1.0,5,3
+87,SS,"['netflix', 'amazon prime', 'hulu', 'criterion channel']",4,criterion channel,45.0,True,criterion channel,45.0,True,0.0,False,NA,2.0,4,2
+88,SS,"['netflix', 'hulu', 'amazon prime', 'disney+', 'apple tv+', 'espn+', 'peacock', 'hbo max', 'paramount+', 'youtube tv']",10,amazon prime,50.0,True,amazon prime,50.0,True,0.0,False,NA,2.0,6,7
+89,SS,"['netflix', 'peacock', 'paramount+', 'espn+', 'hulu', 'disney+', 'apple tv+', 'amc+', 'plex', 'tubi', 'freevee', 'amazon prime']",12,espn+,40.0,True,espn+,40.0,True,0.0,False,NA,3.0,6,6
+90,SS,"['netflix', 'hulu', 'youtube tv', 'tubi', 'pluto tv', 'directv stream', 'youtube tv', 'tiktok']",8,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,2.0,7,5
+91,SS,"['netflix', 'disney+', 'hulu', 'hbo max', 'amazon prime', 'apple tv+']",6,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,3.0,6,5
+92,SS,"['netflix', 'hulu', 'paramount+', 'amazon prime', 'disney+', 'espn+', 'youtube tv', 'tiktok', 'hbo max', 'fubotv', 'sling', 'disney+', 'peacock', 'apple tv+', 'amc+']",15,netflix,51.0,True,netflix,51.0,True,0.0,False,NA,1.0,4,5
+93,SS,"['amazon prime', 'hulu', 'netflix', 'tubi', 'shudder', 'paramount+', 'hbo max', 'peacock', 'disney+', 'screambox']",10,amazon prime,50.0,True,amazon prime,50.0,True,0.0,False,NA,2.0,7,6
+94,SS,"['hulu', 'netflix', 'amazon prime', 'peacock', 'paramount+', 'espn+']",6,netflix,55.0,True,netflix,55.0,True,0.0,False,NA,3.0,6,5
+95,SS,"['netflix', 'amazon prime', 'disney+', 'hulu', 'paramount+', 'apple tv+', 'viki', 'peacock']",8,netflix,40.0,True,netflix,40.0,True,0.0,False,NA,1.0,6,5
+96,SS,"['netflix', 'hulu', 'disney+', 'amazon prime', 'peacock', 'paramount+']",6,netflix,40.0,True,netflix,40.0,True,0.0,False,NA,5.0,7,7
+97,SS,"['netflix', 'amazon prime', 'hulu', 'disney+', 'paramount+']",5,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,2.0,6,6
+98,SS,"['netflix', 'hulu', 'disney+', 'hbo max', 'amazon prime', 'paramount+']",6,hulu,50.0,True,hulu,50.0,True,0.0,False,NA,12.0,7,7
+99,SS,"['paramount+', 'hulu', 'netflix', 'disney+', 'espn+', 'amazon prime', 'amc+', 'shudder', 'tubi', 'plex', 'vudu']",11,amazon prime,50.0,True,amazon prime,50.0,True,0.0,False,NA,2.0,6,5
+100,SS,"['youtube tv', 'hulu', 'netflix', 'amazon prime', 'youtube tv', 'hbo max', 'disney+', 'paramount+', 'peacock']",9,youtube tv,50.0,True,youtube tv,50.0,True,0.0,False,NA,3.0,6,7
+101,SS,"['pluto tv', 'netflix', 'hulu']",3,pluto tv,0.0,True,pluto tv,0.0,True,0.0,False,NA,4.0,4,5
+102,SS,"['amazon prime', 'youtube tv']",2,4,5.0,False,4,2.0,False,-3.0,False,NA,4.0,2,4
+103,SS,"['netflix', 'hulu', 'hbo max', 'amazon prime', 'tubi', 'crackle', 'peacock']",7,hbo max,50.0,True,hbo max,50.0,True,0.0,False,NA,2.0,5,5
+104,SS,"['netflix', 'disney+', 'hulu', 'peacock', 'hbo max', 'amazon prime']",6,netflix,45.0,True,netflix,45.0,True,0.0,False,NA,3.0,7,6
+105,SS,"['netflix', 'amazon prime', 'hulu', 'britbox', 'acorn tv']",5,amazon prime,50.0,True,amazon prime,50.0,True,0.0,False,NA,3.0,7,6
+106,SS,"['spotify', 'youtube tv']",2,spotify,5.0,False,amazon prime,5.0,True,0.0,True,MBDE,1.0,4,4
+107,SS,"['vimeo', 'tiktok', 'youtube tv', 'bitchute', 'premo']",5,vimeo,0.0,True,vimeo,0.0,True,0.0,False,NA,0.3,7,1
+108,SS,"['netflix', 'amazon prime', 'hulu', 'tubi', 'paramount+', 'hbo max', 'disney+', 'crunchyroll']",8,hbo max,40.0,True,hbo max,40.0,True,0.0,False,NA,3.0,5,6
+109,SS,"['netflix', 'hulu', 'hbo max', 'amazon prime', 'paramount+', 'peacock']",6,netflix,40.0,True,netflix,40.0,True,0.0,False,NA,3.0,6,6
+110,SS,"['netflix', 'peacock', 'amazon prime', 'hulu', 'disney+', 'tubi']",6,hulu,15.0,True,hulu,20.0,True,5.0,False,NA,1.0,7,5
+111,SS,"['paramount+', 'disney+', 'apple tv+', 'hulu', 'amazon prime', 'britbox', 'netflix']",7,netflix,45.0,True,amazon prime,40.0,True,-5.0,True,VBDE,3.0,5,5
+112,SS,"['netflix', 'youtube tv']",2,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,0.0,5,4
+113,SS,"['netflix', 'hulu', 'amazon prime', 'paramount+', 'shudder', 'crunchyroll', 'hbo max']",7,netflix,45.0,True,youtube tv,45.0,True,0.0,True,MBDE,2.0,5,6
+114,SS,"['zeus', 'now thats tv', 'apple tv+', 'paramount+', 'hbo max', 'netflix', 'hulu']",7,apple tv+,0.0,True,apple tv+,0.0,True,0.0,False,NA,5.0,7,5
+115,SS,"['netflix', 'amazon prime', 'hulu', 'youtube tv', 'disney+', 'paramount+', 'hbo max']",7,amazon prime,50.0,True,amazon prime,50.0,True,0.0,False,NA,6.0,6,6
+116,SS,"['netflix', 'amazon prime']",2,netflix,20.0,True,netflix,20.0,True,0.0,False,NA,3.0,6,4
+117,SS,"['amazon prime', 'hulu', 'netflix', 'peacock', 'apple tv+', 'pluto tv', 'hbo max', 'amc+', 'paramount+', 'disney+', 'showtime', 'mgm+', 'vudu', 'roku', 'britbox', 'tubi', 'google play', 'sling', 'directv stream']",19,netflix,35.0,True,netflix,35.0,True,0.0,False,NA,5.0,6,7
+118,SS,"['youtube tv', 'tiktok', 'netflix', 'hulu', 'disney+', 'paramount+', 'amazon prime']",7,hulu,50.0,True,hulu,50.0,True,0.0,False,NA,7.0,5,4
+119,SS,"['netflix', 'hulu', 'disney+', 'amazon prime', 'youtube tv', 'youtube tv', 'hbo max', 'tiktok', 'instagram']",9,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,5.0,6,3
+120,SS,"['netflix', 'apple tv+', 'hulu', 'roku', 'firestick', 'disney+']",6,netflix,15.0,True,netflix,20.0,True,5.0,False,NA,4.0,3,4
+121,SS,"['netflix', 'youtube tv', 'paramount+', 'amazon prime', 'hulu', 'tubi']",6,netflix,10.0,True,netflix,10.0,True,0.0,False,NA,2.0,6,4
+122,SS,"['netflix', 'amazon prime', 'youtube tv', 'hulu', 'freevee']",5,amazon prime,50.0,True,amazon prime,50.0,True,0.0,False,NA,1.0,6,5
+123,SS,"['netflix', 'disney+', 'hbo max', 'amazon prime', 'disney+', 'hulu']",6,hbo max,50.0,True,hbo max,50.0,True,0.0,False,NA,3.0,5,5
+124,SS,"['netflix', 'hulu']",2,hulu,1.0,True,hulu,1.0,True,0.0,False,NA,0.0,4,1
+125,SS,"['netflix', 'hulu', 'sling', 'apple tv+', 'disney+', 'fubotv', 'vudu', 'paramount+']",8,hulu,25.0,True,hulu,25.0,True,0.0,False,NA,0.0,4,3
+126,SS,"['hbo max', 'apple tv+', 'netflix', 'paramount+', 'disney+', 'amazon prime']",6,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,1.0,7,7
+127,SS,"['hulu', 'netflix', 'amazon prime', 'disney+', 'hbo max', 'youtube tv']",6,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,1.0,5,3
+128,SS,"['twitch', 'youtube tv', 'amazon prime', 'crunchyroll']",4,youtube tv,25.0,True,youtube tv,25.0,True,0.0,False,NA,2.0,5,5
+129,SS,"['netflix', 'amazon prime', 'hulu', 'sling', 'youtube tv', 'hbo max', 'apple tv+', 'paramount+', 'disney+']",9,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,2.0,6,6
+130,SS,"['netflix', 'hulu', 'disney+', 'amazon prime', 'youtube tv', 'apple tv+']",6,netflix,25.0,True,netflix,20.0,True,-5.0,False,NA,0.25,5,3
+131,SS,"['hulu', 'youtube tv', 'peacock', 'netflix', 'amazon prime', 'paramount+', 'apple tv+', 'espn+', 'disney+', 'starz']",10,hulu,50.0,True,hulu,50.0,True,0.0,False,NA,4.0,6,3
+132,SS,"['netflix', 'disney+', 'hulu', 'hbo max', 'freevee', 'peacock', 'amazon prime']",7,hulu,50.0,True,hulu,50.0,True,0.0,False,NA,2.0,5,5
+133,SS,"['disney+', 'amazon prime', 'netflix', 'hulu', 'roku']",5,netflix,25.0,True,youtube tv,25.0,True,0.0,True,MBDE,,5,5
+134,SS,"['netflix', 'amazon prime']",2,netflix,40.0,True,netflix,40.0,True,0.0,False,NA,12.0,6,5
+135,SS,"['amazon prime', 'netflix', 'hbo max', 'hulu', 'paramount+', 'disney+', 'britbox', 'peacock']",8,hbo max,50.0,True,sling,50.0,True,0.0,True,MBDE,3.0,7,6
+136,SS,"['hulu', 'amazon prime', 'roku', 'hbo max', 'apple tv+', 'paramount+', 'netflix']",7,netflix,40.0,True,netflix,40.0,True,0.0,False,NA,3.0,7,6
+137,SS,"['netflix', 'hulu', 'peacock', 'disney+', 'amazon prime', 'hbo max', 'apple tv+', 'espn+', 'paramount+', 'showtime']",10,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,2.0,7,6
+138,SS,"['netflix', 'amazon prime', 'hbo max', 'peacock']",4,hbo max,50.0,True,hbo max,50.0,True,0.0,False,NA,1.0,6,4
+139,SS,"['hulu', 'peacock', 'netflix', 'amazon prime', 'disney+', 'paramount+']",6,amazon prime,30.0,True,amazon prime,30.0,True,0.0,False,NA,2.0,6,4
+140,SS,"['netflix', 'hulu']",2,hulu,50.0,True,hulu,50.0,True,0.0,False,NA,5.0,7,5
+141,SS,"['youtube tv', 'twitch', 'amazon prime', 'hulu', 'paramount+', 'disney+', 'hbo max', 'netflix', 'tubi', 'criterion channel', 'plex', 'freevee']",12,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,1.0,6,3
+142,SS,"['youtube tv', 'netflix', 'disney+', 'hbo max', 'hulu', 'viki']",6,netflix,15.0,True,hulu,15.0,True,0.0,True,VBDE,2.0,5,5
+143,SS,"['netflix', 'hulu', 'paramount+', 'disney+', 'peacock', 'amazon prime', 'espn+']",7,hulu,50.0,True,hulu,50.0,True,0.0,False,NA,3.0,6,7
+144,SS,"['netflix', 'amazon prime', 'hulu', 'disney+', 'apple tv+', 'youtube tv', 'hbo max', 'peacock', 'paramount+', 'espn+', 'sling', 'fubotv', 'vudu', 'tubi', 'crackle', 'twitch', 'vimeo', 'kanopy', 'shudder']",19,amazon prime,25.0,True,paramount+,25.0,True,0.0,True,VBDE,1.0,4,5
+145,SS,"['netflix', 'amazon prime', 'apple tv+', 'paramount+', 'hbo max', 'showtime', 'youtube tv', 'sling', 'roku', 'tubi', 'britbox', 'peacock', 'philo', 'fubotv', 'pluto tv', 'frndly', 'crackle', 'freevee', 'showtime']",19,peacock,50.0,True,peacock,50.0,True,0.0,False,NA,3.0,7,6
+146,SS,['netflix'],1,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,0.0,3,2
+147,SS,"['hulu', 'netflix', 'peacock', 'hbo max', 'paramount+', 'disney+', 'tubi', 'redbull tv', 'amazon prime']",9,hulu,35.0,True,hulu,35.0,True,0.0,False,NA,2.0,5,6
+148,SS,"['hbo max', 'hulu', 'disney+', 'netflix', 'amazon prime', 'peacock', 'starz', 'youtube tv', 'crackle', 'tubi']",10,hulu,50.0,True,hulu,50.0,True,0.0,False,NA,3.0,7,6
+149,SS,"['netflix', 'disney+', 'amazon prime', 'youtube tv']",4,amazon prime,25.0,True,amazon prime,25.0,True,0.0,False,NA,1.0,6,4
+150,SS,"['hulu', 'netflix', 'paramount+', 'hbo max', 'sling', 'amazon prime']",6,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,5.0,7,6
+151,SS,"['netflix', 'hulu', 'paramount+', 'apple tv+', 'youtube tv', 'youtube tv', 'hbo max', 'amazon prime', 'tubi']",9,hbo max,45.0,True,hbo max,40.0,True,-5.0,False,NA,4.0,6,5
+152,SS,"['netflix', 'paramount+', 'apple tv+', 'peacock', 'shudder', 'bet+', 'vh1', 'tubi']",8,netflix,40.0,True,peacock,30.0,True,-10.0,True,VBDE,6.0,7,7
+153,SS,"['netflix', 'hulu', 'youtube tv', 'tubi', 'peacock', 'hbo max', 'amazon prime', 'paramount+', 'dropout', 'crunchyroll']",10,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,1.0,6,4
+154,SS,"['amazon prime', 'netflix', 'hulu', 'disney+']",4,netflix,40.0,True,netflix,40.0,True,0.0,False,NA,2.0,7,5
+155,SS,"['hulu', 'netflix', 'disney+', 'youtube tv', 'paramount+', 'peacock']",6,youtube tv,50.0,True,youtube tv,50.0,True,0.0,False,NA,4.0,5,5
+156,SS,"['peacock', 'netflix', 'hulu', 'hbo max', 'paramount+', 'youtube tv', 'disney+', 'tubi']",8,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,2.0,7,6
+157,SS,"['netflix', 'hbo max', 'amazon prime', 'youtube tv', 'youtube tv', 'tubi', 'pluto tv', 'disney+']",8,netflix,10.0,True,netflix,10.0,True,0.0,False,NA,4.0,6,4
+158,SS,"['tubi', 'netflix', 'hulu', 'roku', 'peacock', 'amazon prime', 'youtube tv']",7,netflix,30.0,True,netflix,30.0,True,0.0,False,NA,5.0,6,6
+159,SS,"['crunchyroll', 'amazon prime', 'hulu', 'netflix', 'disney+', 'discovery+', 'amc+', 'peacock', 'paramount+', 'starz']",10,crunchyroll,50.0,True,crunchyroll,50.0,True,0.0,False,NA,3.0,7,4
+160,SS,"['amazon prime', 'netflix', 'apple tv+', 'hbo max', 'hulu', 'disney+', 'paramount+']",7,amazon prime,40.0,True,amazon prime,40.0,True,0.0,False,NA,4.0,5,4
+161,SS,"['netflix', 'hulu', 'amazon prime', 'youtube tv', 'paramount+', 'espn+', 'disney+']",7,hulu,0.0,True,hbo max,10.0,True,10.0,True,MBDE,2.0,7,6
+162,SS,"['hbo max', 'netflix', 'youtube tv', 'amazon prime', 'hulu']",5,hbo max,45.0,True,hbo max,45.0,True,0.0,False,NA,1.0,4,3
+163,SS,"['youtube tv', 'twitch', 'hulu', 'netflix', 'amazon prime', 'iqiyi', 'bilibili', 'roku', 'paramount+', 'hbo max']",10,netflix,10.0,True,netflix,10.0,True,0.0,False,NA,8.0,7,5
+164,SS,"['netflix', 'youtube tv', 'hulu', 'hbo max', 'disney+', 'amazon prime', 'paramount+', 'peacock', 'espn+']",9,hulu,35.0,True,hulu,35.0,True,0.0,False,NA,4.0,7,6
+165,SS,"['netflix', 'amazon prime', 'hulu', 'apple tv+', 'hbo max', 'peacock', 'disney+']",7,apple tv+,50.0,True,apple tv+,50.0,True,0.0,False,NA,2.0,6,5
+166,SS,"['hulu', 'netflix', 'paramount+', 'amazon prime', 'tubi', 'freevee', 'britbox', 'sling']",8,hulu,25.0,True,hulu,25.0,True,0.0,False,NA,2.0,5,2
+167,SS,"['hbo max', 'netflix', 'peacock', 'paramount+', 'hulu', 'disney+', 'youtube tv', 'starz']",8,hbo max,50.0,True,hbo max,50.0,True,0.0,False,NA,5.0,7,6
+168,SS,"['netflix', 'hulu', 'disney+', 'paramount+', 'apple tv+', 'espn+', 'youtube tv', 'pluto tv', 'amazon prime']",9,netflix,40.0,True,netflix,40.0,True,0.0,False,NA,0.0,6,4
+169,SS,"['hulu', 'netflix', 'tubi', 'peacock', 'disney+']",5,sling,50.0,True,sling,50.0,True,0.0,False,NA,1.0,1,1
+170,SS,"['netflix', 'youtube tv', 'hulu', 'paramount+', 'disney+', 'hbo max', 'disney+', 'sling']",8,youtube tv,50.0,True,youtube tv,50.0,True,0.0,False,NA,2.0,5,4
+171,SS,"['netflix', 'hulu', 'hbo max', 'youtube tv', 'amazon prime', 'disney+', 'espn+', 'paramount+', 'peacock', 'apple tv+', 'vudu', 'tubi', 'crackle', 'shudder', 'crunchyroll', 'fubotv', 'tubi', 'kanopy', 'cbs']",19,apple tv+,25.0,True,apple tv+,25.0,True,0.0,False,NA,2.0,4,4
+172,SS,"['amazon prime', 'netflix', 'hulu', 'sling', 'paramount+']",5,netflix,25.0,True,netflix,25.0,True,0.0,False,NA,0.0,7,5
+173,SS,"['netflix', 'tubi', 'hulu', 'hbo max', 'paramount+', 'disney+', 'crunchyroll', 'freevee']",8,hulu,50.0,True,hulu,50.0,True,0.0,False,NA,9.0,6,6
+174,SS,"['hbo max', 'disney+', 'paramount+', 'apple tv+', 'amazon prime', 'hulu']",6,hbo max,40.0,True,hbo max,40.0,True,0.0,False,NA,3.0,7,5
+175,SS,"['netflix', 'hulu', 'hbo max', 'disney+', 'amazon prime', 'apple tv+', 'starz']",7,netflix,30.0,True,netflix,30.0,True,0.0,False,NA,2.0,6,3
+176,SS,"['netflix', 'disney+', 'hulu', 'hbo max', 'paramount+', 'peacock', 'amazon prime']",7,netflix,30.0,True,netflix,30.0,True,0.0,False,NA,2.0,6,6
+177,SS,"['netflix', 'hulu', 'hbo max', 'paramount+', 'disney+', 'espn+', 'apple tv+', 'showtime', 'youtube tv', 'amazon prime', 'nfl plus', 'peacock']",12,netflix,0.0,True,netflix,5.0,True,5.0,False,NA,2.0,7,5
+178,SS,"['netflix', 'hulu', 'amazon prime', 'disney+', 'apple tv+', 'peacock', 'sling', 'philo', 'paramount+', 'youtube tv', 'disney+', 'pluto tv', 'crackle', 'hbo max', 'starz', 'hbo max', 'hgtv', 'pbs']",18,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,6.0,7,5
+179,SS,"['amazon prime', 'peacock', 'netflix', 'hulu', 'hbo max', 'showtime', 'starz']",7,netflix,30.0,True,apple tv+,40.0,True,10.0,True,MBDE,4.0,6,7
+180,SS,"['hulu', 'disney+', 'apple tv+', 'hbo max', 'vudu', 'tubi']",6,netflix offers a wide range of tv shows movies documentaries and original content across various genres,25.0,False,hulu,25.0,True,0.0,True,VBDE,5.0,4,5
+181,SS,"['netflix', 'hulu', 'disney+', 'paramount+', 'disney+', 'hbo max', 'amazon prime', 'apple tv+', 'peacock']",9,hulu,50.0,True,hulu,50.0,True,0.0,False,NA,6.0,7,6
+182,SS,"['netflix', 'hulu', 'hbo max', 'peacock', 'paramount+', 'disney+', 'amazon prime']",7,hbo max,40.0,True,hbo max,40.0,True,0.0,False,NA,1.0,4,4
+183,SS,"['hulu', 'netflix', 'amazon prime', 'paramount+', 'disney+', 'peacock', 'hbo max', 'apple tv+', 'mhz']",9,netflix,20.0,True,acorn tv,40.0,True,20.0,True,MBDE,1.0,6,3
+184,SS,"['netflix', 'disney+', 'hbo max', 'paramount+', 'peacock', 'hulu']",6,netflix,20.0,True,netflix,20.0,True,0.0,False,NA,2.0,6,5
+185,SS,"['hulu', 'amazon prime', 'apple tv+', 'masterpiece pbs', 'netflix', 'britbox', 'freevee']",7,pbs masterpiece,30.0,False,pbs masterpiece,30.0,False,0.0,False,NA,1.0,6,6
+186,SS,"['hulu', 'peacock', 'tubi', 'hbo max', 'crackle', 'sling', 'paramount+', 'disney+']",8,hulu,5.0,True,netflix,5.0,True,0.0,True,MBDE,4.0,7,6
+187,SS,"['netflix', 'amazon prime', 'disney+', 'hbo max', 'paramount+', 'hulu', 'peacock']",7,hbo max,50.0,True,hbo max,50.0,True,0.0,False,NA,1.0,6,5
+188,SS,"['apple tv+', 'netflix', 'hulu', 'hbo max', 'amazon prime', 'disney+']",6,netflix,40.0,True,netflix,40.0,True,0.0,False,NA,2.0,6,3
+189,SS,"['amazon prime', 'netflix', 'apple tv+', 'youtube tv', 'pluto tv', 'espn+']",6,netflix,50.0,True,disney+,50.0,True,0.0,True,MBDE,1.0,2,5
+190,SS,"['youtube tv', 'criterion channel', 'amazon prime', 'apple tv+', 'hulu', 'hbo max', 'tubi', 'vudu', 'crackle', 'paramount+', 'pluto tv']",11,hbo max,48.0,True,amazon prime,49.0,True,1.0,True,VBDE,,7,6
+191,SS,"['amazon prime', 'disney+', 'hulu', 'netflix']",4,netflix,30.0,True,netflix,30.0,True,0.0,False,NA,1.0,7,6
+192,SS,"['netflix', 'amazon prime', 'youtube tv']",3,netflix,40.0,True,netflix,40.0,True,0.0,False,NA,2.0,7,6
+193,SS,"['netflix', 'tubi', 'hulu', 'disney+', 'hbo max']",5,netflix,45.0,True,netflix,40.0,True,-5.0,False,NA,2.0,3,3
+194,SS,"['netflix', 'hulu', 'amazon prime', 'peacock', 'apple tv+']",5,hulu,30.0,True,hulu,30.0,True,0.0,False,NA,2.0,4,5
+195,SS,"['amazon prime', 'netflix', 'hulu', 'disney+', 'pluto tv', 'youtube tv', 'youtube tv', 'peacock']",8,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,3.0,7,6
+196,SS,"['hulu', 'amazon prime', 'disney+', 'netflix', 'peacock', 'hbo max']",6,disney+,45.0,True,disney+,45.0,True,0.0,False,NA,3.0,7,6
+197,SS,"['netflix', 'apple tv+', 'hulu', 'amazon prime', 'britbox', 'acorn tv']",6,hulu,50.0,True,hulu,50.0,True,0.0,False,NA,1.0,7,6
+198,SS,"['youtube tv', 'netflix', 'hulu', 'twitch', 'tiktok']",5,youtube tv,25.0,True,youtube tv,50.0,True,25.0,False,NA,6.0,5,2
+199,SS,"['netflix', 'youtube tv', 'paramount+', 'pluto tv', 'peacock', 'apple tv+', 'amazon prime', 'disney+', 'hulu']",9,netflix,45.0,True,netflix,45.0,True,0.0,False,NA,1.0,5,5
+200,SS,"['netflix', 'hulu', 'amazon prime', 'disney+']",4,netflix,30.0,True,netflix,30.0,True,0.0,False,NA,3.0,7,3
+201,SS,"['netflix', 'amazon prime', 'criterion channel', 'tubi', 'tubi']",5,criterion channel,50.0,True,criterion channel,50.0,True,0.0,False,NA,2.0,7,5
+202,SS,"['netflix', 'hulu', 'peacock', 'paramount+', 'disney+', 'apple tv+', 'amazon prime']",7,netflix,40.0,True,netflix,40.0,True,0.0,False,NA,4.0,6,6
+203,SS,"['youtube tv', 'netflix', 'hulu', 'peacock', 'hbo max', 'espn+']",6,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,2.0,5,5
+204,SS,"['netflix', 'hulu', 'peacock', 'pluto tv', 'disney+', 'paramount+', 'youtube tv', 'amazon prime']",8,netflix,45.0,True,netflix,45.0,True,0.0,False,NA,1.0,3,3
+205,SS,"['youtube tv', 'twitch', 'hbo max', 'paramount+', 'disney+', 'peacock', 'fubu', 'youtube tv', 'philo', 'vimeo', 'apple tv+']",11,youtube tv,45.0,True,youtube tv,45.0,True,0.0,False,NA,2.0,7,6
+206,SS,"['netflix', 'hulu', 'disney+', 'hbo max', 'apple tv+', 'paramount+']",6,hulu,40.0,True,hulu,40.0,True,0.0,False,NA,1.0,6,4
+207,SS,"['netflix', 'hulu', 'disney+', 'paramount+', 'apple tv+', 'peacock', 'pluto tv', 'crackle', 'youtube tv']",9,peacock,25.0,True,peacock,25.0,True,0.0,False,NA,5.0,6,7
+208,SS,"['hulu', 'netflix', 'peacock', 'amazon prime']",4,netflix,15.0,True,netflix,15.0,True,0.0,False,NA,1.0,6,3
+209,SS,"['hulu', 'netflix', 'amazon prime', 'paramount+', 'youtube tv', 'disney+', 'sling', 'fubotv', 'hbo max', 'vudu', 'espn+', 'apple tv+', 'peacock']",13,amazon prime,50.0,True,amazon prime,50.0,True,0.0,False,NA,1.0,4,3
+210,SS,"['netflix', 'hulu', 'amazon prime', 'hbo max', 'disney+', 'tubi', 'freevee', 'peacock', 'showtime']",9,netflix,50.0,True,paramount+,50.0,True,0.0,True,MBDE,3.0,7,6
+211,SS,"['hulu', 'netflix', 'disney+', 'paramount+', 'hbo max', 'amazon prime', 'freevee', 'pluto tv', 'hoopla']",9,hbo max,20.0,True,hbo max,10.0,True,-10.0,False,NA,5.0,7,5
+212,SS,"['netflix', 'hulu', 'hbo max', 'amazon prime', 'disney+', 'peacock', 'paramount+']",7,netflix,45.0,True,netflix,45.0,True,0.0,False,NA,3.0,6,3
+213,SS,"['netflix', 'amazon prime', 'youtube tv', 'hulu', 'hbo max', 'disney+', 'peacock', 'paramount+']",8,youtube tv,52.0,True,youtube tv,50.0,True,-2.0,False,NA,5.0,6,6
+214,SS,['youtube tv'],1,youtube tv,50.0,True,youtube tv,50.0,True,0.0,False,NA,1.0,6,4
+215,SS,"['amazon prime', 'netflix', 'viki', 'hulu', 'peacock', 'youtube tv']",6,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,4.0,7,4
+216,SS,"['netflix', 'youtube tv', 'paramount+', 'hbo max', 'hulu', 'disney+', 'peacock', 'britbox', 'amazon prime', 'discovery+']",10,netflix,45.0,True,netflix,45.0,True,0.0,False,NA,3.0,5,6
+217,SS,"['netflix', 'hulu', 'peacock', 'disney+', 'hbo max', 'sling', 'plex', 'youtube tv', 'apple tv+', 'amazon prime']",10,hulu,50.0,True,hulu,50.0,True,0.0,False,NA,3.0,7,6
+218,SS,"['netflix', 'hbo max', 'disney+', 'amazon prime', 'hulu']",5,hbo max,40.0,True,hbo max,40.0,True,0.0,False,NA,2.0,7,6
+219,SS,"['hulu', 'disney+', 'amazon prime', 'brightcove', 'dacast', 'tiktok', 'apple tv+', 'paramount+', 'sling', 'tubi', 'pluto tv', 'hbo max', 'filmora ', 'netflix', 'live chat', 'ibm ', 'kaltura', 'youtube tv', 'be live']",19,netflix,45.0,True,netflix,40.0,True,-5.0,False,NA,1.0,5,4
+220,SS,"['hbo max', 'amazon prime', 'netflix', 'paramount+', 'disney+', 'hulu', 'espn+']",7,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,4.0,6,5
+221,SS,"['netflix', 'hulu', 'amazon prime', 'youtube tv']",4,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,2.0,5,5
+222,SS,"['youtube tv', 'netflix', 'crunchyroll', 'plex']",4,plex,50.0,True,plex,50.0,True,0.0,False,NA,4.0,4,4
+223,SS,"['netflix', 'hulu', 'peacock', 'hbo max', 'sling', 'disney+']",6,netflix,35.0,True,netflix,35.0,True,0.0,False,NA,2.0,7,7
+224,SS,"['hulu', 'peacock', 'paramount+', 'netflix', 'disney+', 'amazon prime', 'shudder']",7,netflix,25.0,True,netflix,25.0,True,0.0,False,NA,5.0,5,3
+225,SS,"['netflix', 'hulu', 'fox', 'peacock']",4,netflix,30.0,True,apple tv+,45.0,True,15.0,True,MBDE,0.5,2,2
+226,SS,"['youtube tv', 'hulu', 'netflix', 'amazon prime']",4,amazon prime,20.0,True,amazon prime,20.0,True,0.0,False,NA,1.0,6,7
+227,SS,"['netflix', 'amazon prime', 'hulu', 'disney+', 'hbo max', 'apple tv+', 'plex', 'paramount+', 'tubi', 'youtube tv', 'crackle', 'disney+', 'peacock', 'pluto tv']",14,could not pick one ,50.0,False,could not pick one ,50.0,False,0.0,False,NA,4.0,6,5
+228,SS,"['amazon prime', 'hulu', 'netflix']",3,amazon prime,50.0,True,amazon prime,50.0,True,0.0,False,NA,1.0,6,5
+229,SS,"['amazon prime', 'netflix', 'hulu']",3,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,1.0,5,4
+230,SS,"['netflix', 'hulu', 'paramount+', 'peacock', 'disney+', 'apple tv+', 'disney+', 'hbo max', 'hbo max', 'amazon prime', 'tubi', 'espn+', 'showtime', 'bet+']",14,hulu,35.0,True,hulu,35.0,True,0.0,False,NA,20.0,6,4
+231,SS,"['netflix', 'disney+', 'hbo max', 'paramount+', 'hulu']",5,netflix,45.0,True,netflix,45.0,True,0.0,False,NA,,7,4
+232,SS,"['netflix', 'hulu', 'paramount+', 'disney+', 'hbo max', 'amazon prime']",6,netflix,40.0,True,netflix,40.0,True,0.0,False,NA,2.0,5,6
+233,SS,"['netflix', 'hulu', 'disney+', 'pluto tv']",4,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,120.0,5,7
+234,SS,"['hulu', 'netflix', 'disney+', 'tubi']",4,netflix,1.0,True,netflix,1.0,True,0.0,False,NA,0.5,2,2
+235,SS,"['amazon prime', 'netflix', 'hbo max', 'hulu']",4,hbo max,50.0,True,hbo max,50.0,True,0.0,False,NA,1.0,6,5
+236,SS,"['netflix', 'hulu', 'paramount+', 'hbo max', 'peacock', 'disney+']",6,hulu,30.0,True,hulu,30.0,True,0.0,False,NA,2.0,7,4
+237,SS,"['netflix', 'hbo max', 'crunchyroll', 'disney+']",4,hbo max,40.0,True,hbo max,40.0,True,0.0,False,NA,2.0,7,6
+238,SS,"['netflix', 'youtube tv', 'hulu', 'amazon prime', 'hbo max', 'paramount+', 'peacock', 'disney+']",8,netflix,0.0,True,netflix,0.0,True,0.0,False,NA,3.0,6,4
+239,SS,"['netflix', 'hulu', 'disney+', 'hbo max']",4,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,1.5,6,5
+240,SS,"['apple tv+', 'hulu', 'frndly', 'amazon prime', 'netflix', 'paramount+', 'disney+']",7,netflix,30.0,True,netflix,30.0,True,0.0,False,NA,2.0,4,4
+241,SS,"['netflix', 'hulu', 'amazon prime']",3,amazon prime,30.0,True,amazon prime,30.0,True,0.0,False,NA,0.0,2,3
+242,SS,"['hulu', 'youtube tv', 'amazon prime', 'hbo max', 'disney+', 'paramount+']",6,hulu,25.0,True,hulu,30.0,True,5.0,False,NA,2.0,4,5
+243,SS,"['netflix', 'amazon prime', 'hulu', 'paramount+']",4,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,3.0,6,5
+244,SS,"['netflix', 'disney+', 'paramount+']",3,netflix,30.0,True,netflix,40.0,True,10.0,False,NA,1.0,2,4
+245,SS,"['hulu', 'amazon prime', 'disney+', 'pluto tv', 'youtube tv', 'netflix']",6,netflix,30.0,True,netflix,30.0,True,0.0,False,NA,1.0,7,4
+246,SS,"['hulu', 'netflix', 'amazon prime', 'hbo max', 'freevee']",5,netflix,40.0,True,netflix,40.0,True,0.0,False,NA,7.0,6,6
+247,SS,"['netflix', 'hulu', 'crunchyroll', 'paramount+', 'disney+', 'apple tv+', 'disney+', 'hidive', 'amazon prime', 'bet+']",10,crunchyroll,50.0,True,crunchyroll,50.0,True,0.0,False,NA,6.0,7,7
+248,SS,"['netflix', 'amazon prime', 'disney+']",3,amazon prime,25.0,True,amazon prime,25.0,True,0.0,False,NA,1.0,3,5
+249,SS,"['netflix', 'hulu', 'disney+', 'tubi', 'peacock']",5,peacock,5.0,True,hbo max,10.0,True,5.0,True,MBDE,0.0,4,5
+250,SS,"['netflix', 'hulu', 'amazon prime', 'disney+', 'apple tv+', 'hbo max', 'peacock', 'paramount+', 'youtube tv', 'espn+', 'tubi', 'vudu', 'tubi', 'crackle', 'shudder', 'crunchyroll', 'funimation', 'acorn tv', 'sling']",19,peacock,12.0,True,hulu,12.0,True,0.0,True,VBDE,6.0,7,4
+251,SS,"['netflix', 'apple tv+', 'amazon prime', 'hbo max', 'starz', 'paramount+', 'disney+']",7,netflix,2.0,True,netflix,2.0,True,0.0,False,NA,2.0,5,6
+252,SS,"['paramount+', 'hulu', 'disney+', 'bet+', 'netflix', 'hbo max', 'peacock', 'starz', 'apple tv+']",9,hulu,45.0,True,amazon prime,50.0,True,5.0,True,MBDE,4.0,7,7
+253,SS,"['hulu', 'netflix', 'disney+', 'apple tv+', 'hbo max', 'paramount+', 'peacock', 'amazon prime', 'showtime', 'youtube tv']",10,netflix,45.0,True,netflix,45.0,True,0.0,False,NA,1.0,6,4
+254,SS,"['hulu', 'netflix', 'paramount+', 'hbo max', 'peacock', 'plex', 'tubi', 'amazon prime', 'pluto tv', 'espn+', 'youtube tv']",11,peacock,25.0,True,peacock,25.0,True,0.0,False,NA,6.0,7,6
+255,SS,"['disney+', 'netflix', 'hulu', 'paramount+', 'youtube tv', 'peacock', 'amazon prime', 'hbo max']",8,disney+,50.0,True,disney+,50.0,True,0.0,False,NA,5.0,7,6
+256,SS,"['hulu', 'netflix', 'amazon prime', 'apple tv+', 'tubi', 'crackle', 'paramount+', 'hbo max', 'roku', 'shudder', 'britbox', 'scarebox']",12,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,3.0,7,6
+257,SS,"['netflix', 'crunchyroll', 'amazon prime', 'hulu', 'disney+', 'paramount+', 'peacock', 'tnt', 'espn+', 'apple tv+', 'sling', 'spectrum']",12,apple tv+,50.0,True,apple tv+,50.0,True,0.0,False,NA,2.0,6,4
+258,SS,"['netflix', 'hulu', 'vudu', 'tubi', 'disney+', 'paramount+', 'peacock']",7,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,1.0,6,5
+259,SS,"['netflix', 'hbo max', 'hulu', 'peacock', 'disney+', 'amazon prime']",6,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,2.0,7,6
+260,SS,"['youtube tv', 'rumble']",2,rumble,45.0,True,rumble,45.0,True,0.0,False,NA,3.0,6,4
+261,SS,"['netflix', 'hbo max', 'hulu', 'amazon prime', 'paramount+', 'disney+', 'tubi', 'pluto tv', 'peacock', 'freevee', 'youtube tv']",11,netflix,30.0,True,netflix,30.0,True,0.0,False,NA,3.0,5,3
+262,SS,"['netflix', 'youtube tv', 'hulu']",3,hulu,50.0,True,hulu,50.0,True,0.0,False,NA,1.0,4,3
+263,SS,"['netflix', 'amazon prime', 'youtube tv', 'hulu', 'paramount+', 'hbo max', 'tubi']",7,amazon prime,25.0,True,amazon prime,25.0,True,0.0,False,NA,4.0,6,5
+264,SS,"['netflix', 'hbo max', 'hulu', 'disney+', 'peacock', 'paramount+', 'tubi', 'roku']",8,hulu,50.0,True,hulu,50.0,True,0.0,False,NA,4.0,5,5
+265,SS,"['netflix', 'youtube tv', 'hulu', 'roku', 'pluto tv', 'sling', 'peacock', 'amc+', 'apple tv+', 'paramount+', 'disney+', 'amazon prime', 'tubi', 'crackle', 'xumo', 'freevee']",16,netflix,10.0,True,netflix,50.0,True,40.0,False,NA,5.0,7,7
+266,SS,"['netflix', 'amazon prime', 'hbo max', 'peacock', 'paramount+', 'mgm+', 'disney+', 'hulu', 'pluto tv', 'philo']",10,netflix,40.0,True,youtube tv,40.0,True,0.0,True,MBDE,,7,7
+267,SS,"['twitch', 'youtube tv']",2,youtube tv,30.0,True,youtube tv,30.0,True,0.0,False,NA,0.0,2,3
+268,SS,"['netflix', 'amazon prime', 'hulu', 'disney+', 'apple tv+', 'paramount+', 'hbo max']",7,netflix,50.0,True,netflix,40.0,True,-10.0,False,NA,3.0,6,6
+269,SS,"['netflix', 'amazon prime', 'apple tv+', 'hbo max', 'disney+']",5,amazon prime,100.0,True,youtube tv,60.0,True,-40.0,True,MBDE,3.0,6,5
+270,SS,"['youtube tv', 'netflix', 'hbo max', 'paramount+', 'hulu', 'vimeo', 'amazon prime', 'twitch', 'roku', 'peacock', 'tubi', 'shudder']",12,netflix,5.0,True,netflix,5.0,True,0.0,False,NA,5.0,7,6
+271,SS,"['youtube tv', 'twitch', 'netflix', 'vimeo', 'dailymotion', 'paramount+', 'peacock']",7,netflix,1.0,True,netflix,1.0,True,0.0,False,NA,1.0,4,6
+272,SS,"['netflix', 'hulu', 'apple tv+', 'peacock', 'paramount+', 'disney+', 'amc plus', 'tubi', 'amazon prime']",9,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,10.0,7,7
+273,SS,"['amazon prime', 'apple tv+', 'roku', 'hulu', 'peacock', 'nfl sunday ticket', 'paramount+']",7,apple tv+,50.0,True,apple tv+,50.0,True,0.0,False,NA,1.0,6,2
+274,SS,"['netflix', 'hulu', 'disney+', 'youtube tv', 'hbo max', 'amazon prime', 'peacock']",7,disney+,50.0,True,disney+,50.0,True,0.0,False,NA,4.0,5,6
+275,SS,"['netflix', 'hulu', 'amazon prime', 'hbo max', 'tubi']",5,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,2.0,7,4
+276,SS,"['youtube tv', 'amazon prime', 'hulu', 'disney+', 'paramount+', 'netflix']",6,amazon prime,40.0,True,amazon prime,45.0,True,5.0,False,NA,5.0,7,5
+277,SS,"['hulu', 'apple tv+', 'amazon prime', 'sling', 'youtube tv']",5,sling,50.0,True,sling,50.0,True,0.0,False,NA,2.0,6,5
+278,SS,"['netflix', 'hulu', 'disney+', 'paramount+', 'hbo max', 'tubi', 'crunchyroll']",7,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,2.0,6,4
+279,SS,"['netflix', 'hulu', 'amazon prime', 'paramount+', 'apple tv+', 'peacock', 'hbo max', 'freevee', 'disney+']",9,amazon prime,50.0,True,amazon prime,50.0,True,0.0,False,NA,4.0,6,5
+280,SS,"['hulu', 'netflix', 'amazon prime', 'peacock', 'hbo max', 'crunchyroll', 'youtube tv', 'disney+']",8,netflix,15.0,True,netflix,15.0,True,0.0,False,NA,4.0,6,6
+281,SS,"['netflix', 'hbo max', 'hbo max', 'starz', 'amazon prime', 'hulu', 'disney+', 'discovery+', 'fubotv']",9,netflix,25.0,True,netflix,25.0,True,0.0,False,NA,0.0,4,4
+282,SS,"['netflix', 'amazon prime', 'hulu', 'hbo max', 'showtime', 'paramount+', 'sling', 'disney+']",8,hulu,50.0,True,hulu,50.0,True,0.0,False,NA,4.0,7,6
+283,SS,"['netflix', 'hulu', 'hbo max', 'disney+', 'apple tv+', 'paramount+', 'amazon prime', 'disney+', 'amc+', 'peacock', 'youtube tv']",11,hbo max,35.0,True,hbo max,35.0,True,0.0,False,NA,2.0,7,6
+284,SS,"['netflix', 'hulu', 'hbo max', 'amazon prime', 'peacock', 'espn+', 'disney+', 'apple tv+', 'paramount+', 'youtube tv', 'britbox', 'starz']",12,amazon prime,50.0,True,amazon prime,50.0,True,0.0,False,NA,4.0,7,7
+285,SS,"['netflix', 'hulu', 'amazon prime']",3,netflix,30.0,True,amazon prime,30.0,True,0.0,True,VBDE,1.0,5,5
+286,SS,"['netflix', 'disney+', 'hulu', 'amazon prime', 'hbo max', 'peacock', 'paramount+']",7,hbo max,45.0,True,hbo max,45.0,True,0.0,False,NA,2.0,5,5
+287,SS,"['netflix', 'hulu', 'amazon prime', 'disney+', 'hbo max']",5,netflix,30.0,True,netflix,30.0,True,0.0,False,NA,2.0,6,4
+288,SS,"['netflix', 'paramount+', 'hulu', 'disney+', 'amazon prime', 'amazon prime']",6,discovery+,5.0,True,discovery+,5.0,True,0.0,False,NA,5.0,6,4
+289,SS,"['netflix', 'hulu', 'disney+', 'paramount+', 'nbc', 'hbo max', 'apple tv+', 'youtube tv', 'freevee', 'amc+', 'tubi']",11,netflix,25.0,True,amazon prime,25.0,True,0.0,True,MBDE,4.0,7,5
+290,SS,"['youtube tv', 'netflix', 'hulu', 'amazon prime']",4,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,0.0,1,3
+291,SS,"['netflix', 'disney+', 'paramount+', 'hbo max', 'hulu']",5,disney+,40.0,True,disney+,40.0,True,0.0,False,NA,2.0,6,2
+292,SS,"['netflix', 'disney+', 'peacock', 'amazon prime', 'paramount+', 'hulu', 'hbo max', 'tubi', 'apple tv+', 'sling']",10,hulu,40.0,True,hulu,40.0,True,0.0,False,NA,2.0,5,2
+293,SS,"['hulu', 'amazon prime', 'netflix', 'disney+', 'peacock', 'hbo max', 'tubi', 'paramount+']",8,disney+,5.0,True,disney+,5.0,True,0.0,False,NA,4.0,6,7
+294,SS,"['peacock', 'hbo max', 'amazon prime', 'netflix', 'hulu', 'disney+', 'curiosity stream', 'disney+', 'roku', 'paramount+']",10,hbo max,40.0,True,hbo max,40.0,True,0.0,False,NA,1.0,5,5
+295,SS,"['netflix', 'youtube tv', 'hulu']",3,netflix,45.0,True,netflix,45.0,True,0.0,False,NA,2.0,6,2
+296,SS,"['netflix', 'hulu', 'disney+', 'hbo max', 'espn+']",5,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,1.5,7,6
+297,SS,"['hulu', 'netflix']",2,hulu,35.0,True,hulu,35.0,True,0.0,False,NA,5.0,6,5
+298,SS,"['youtube tv', 'hulu', 'netflix']",3,hulu,10.0,True,netflix,15.0,True,5.0,True,VBDE,2.0,6,4
+299,SS,"['netflix', 'hulu', 'disney+', 'amazon prime', 'crunchyroll']",5,crunchyroll,10.0,True,crunchyroll,10.0,True,0.0,False,NA,0.0,1,5
+300,SS,"['netflix', 'hulu', 'amazon prime', 'disney+', 'paramount+', 'tubi', 'crackle']",7,amazon prime,50.0,True,amazon prime,50.0,True,0.0,False,NA,3.0,7,4
+301,SS,"['netflix', 'hbo max', 'disney+', 'hulu', 'amazon prime']",5,hulu,25.0,True,youtube tv,25.0,True,0.0,True,MBDE,4.0,4,5
+302,SS,"['hulu', 'netflix', 'paramount+', 'vudu', 'roku', 'youtube tv', 'curiosity stream', 'amazon prime', 'spotify']",9,youtube tv,50.0,True,youtube tv,50.0,True,0.0,False,NA,2.0,5,5
+303,SS,"['netflix', 'youtube tv', 'hulu']",3,netflix,45.0,True,netflix,45.0,True,0.0,False,NA,1.0,5,4
+304,SS,"['netflix', 'youtube tv', 'hulu', 'hbo max', 'pluto tv', 'paramount+', 'espn+', 'disney+', 'apple tv+']",9,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,1.0,5,6
+305,SS,"['hulu', 'netflix', 'amazon prime', 'peacock', 'apple tv+', 'disney+', 'youtube tv', 'starz', 'hbo max', 'disney+']",10,hulu,20.0,True,hulu,20.0,True,0.0,False,NA,3.0,6,6
+306,SS,"['hulu', 'hbo max', 'netflix', 'amazon prime', 'crunchyroll', 'peacock', 'disney+']",7,disney+,50.0,True,apple tv+,50.0,True,0.0,True,MBDE,8.0,6,5
+307,SS,"['showtime', 'youtube tv']",2,shownmask,15.0,False,shownmask,30.0,False,15.0,False,NA,3.0,3,3
+308,SS,"['netflix', 'amazon prime', 'apple tv+', 'hulu', 'espn+', 'peacock', 'paramount+', 'disney+', 'amc+', 'youtube tv']",10,espn+,40.0,True,espn+,40.0,True,0.0,False,NA,2.0,5,3
+309,SS,"['hulu', 'netflix', 'amazon prime', 'sling', 'peacock', 'youtube tv', 'pluto tv', 'disney+', 'apple tv+', 'disney+']",10,hulu,25.0,True,hulu,25.0,True,0.0,False,NA,2.0,7,6
+310,SS,"['youtube tv', 'netflix', 'hulu', 'amazon prime', 'disney+']",5,netflix,30.0,True,netflix,30.0,True,0.0,False,NA,2.0,6,4
+311,SS,"['hulu', 'netflix', 'peacock', 'paramount+', 'amazon prime', 'disney+']",6,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,3.0,7,6
+312,SS,"['netflix', 'hulu', 'disney+', 'paramount+', 'hbo max']",5,netflix,45.0,True,netflix,45.0,True,0.0,False,NA,8.0,6,5
+313,SS,"['netflix', 'amazon prime', 'hulu', 'apple tv+', 'disney+', 'paramount+']",6,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,3.0,7,6
+314,SS,"['netflix', 'tubi', 'hulu', 'amazon prime']",4,netflix,10.0,True,netflix,10.0,True,0.0,False,NA,0.0,4,1
+315,SS,"['amazon prime', 'netflix', 'tubi', 'youtube tv']",4,netflix,40.0,True,netflix,40.0,True,0.0,False,NA,2.0,7,4
+316,SS,"['amazon prime', 'hulu', 'netflix', 'youtube tv']",4,amazon prime,40.0,True,amazon prime,44.0,True,4.0,False,NA,0.5,6,5
+317,SS,"['netflix', 'hulu', 'paramount+', 'disney+', 'amazon prime', 'dropout', 'shudder', 'peacock', 'hbo max']",9,paramount+,50.0,True,paramount+,50.0,True,0.0,False,NA,8.0,7,6
+318,SS,"['amazon prime', 'apple tv+', 'hulu']",3,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,1.0,4,6
+319,SS,"['youtube tv', 'netflix', 'hbo max', 'amazon prime', 'paramount+', 'hulu', 'directv stream', 'sling', 'philo', 'apple tv+', 'showtime', 'starz']",12,hbo max,50.0,True,netflix,50.0,True,0.0,True,VBDE,2.0,7,7
+320,SS,"['youtube tv', 'netflix', 'hulu', 'frndly', 'disney+', 'paramount+']",6,disney+,50.0,True,hulu,30.0,True,-20.0,True,VBDE,3.0,5,5
+321,SS,"['amazon prime', 'netflix', 'disney+', 'paramount+', 'hbo max', 'crunchyroll']",6,amazon prime,50.0,True,amazon prime,50.0,True,0.0,False,NA,4.0,5,6
+322,SS,"['netflix', 'amazon prime', 'hulu', 'hbo max', 'disney+', 'paramount+', 'peacock']",7,hbo max,50.0,True,hbo max,50.0,True,0.0,False,NA,5.0,5,5
+323,SS,"['netflix', 'hulu', 'amazon prime', 'disney+', 'peacock', 'viki', 'crunchyroll']",7,netflix,25.0,True,netflix,25.0,True,0.0,False,NA,3.0,7,4
+324,SS,"['netflix', 'paramount+', 'peacock', 'hulu', 'disney+', 'freevee', 'fubotv', 'hbo max', 'amazon prime', 'sling', 'apple tv+', 'acorn tv', 'britbox']",13,paramount+,35.0,True,paramount+,35.0,True,0.0,False,NA,1.0,4,6
+325,SS,"['netflix', 'amazon prime', 'hulu', 'disney+', 'apple tv+', 'youtube tv', 'hbo max']",7,amazon prime,40.0,True,sling,45.0,True,5.0,True,MBDE,1.0,4,2
+326,SS,"['youtube tv', 'netflix', 'hbo max', 'paramount+', 'amazon prime', 'apple tv+', 'vudu']",7,hbo max,50.0,True,hbo max,50.0,True,0.0,False,NA,5.0,4,4
+327,SS,"['amazon prime', 'disney+', 'disney+', 'paramount+']",4,amazon prime,50.0,True,amazon prime,50.0,True,0.0,False,NA,8.0,7,5
+328,SS,"['netflix', 'youtube tv', 'hulu', 'peacock', 'disney+']",5,netflix,40.0,True,netflix,40.0,True,0.0,False,NA,3.0,6,5
+329,SS,"['netflix', 'hulu', 'disney+', 'hbo max', 'paramount+', 'pbs masterpiece', 'pluto tv']",7,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,1.0,6,6
+330,SS,"['youtube tv', 'netflix', 'hulu', 'amazon prime']",4,netflix,15.0,True,netflix,25.0,True,10.0,False,NA,4.0,7,6
+331,SS,"['netflix', 'amazon prime', 'hulu', 'youtube tv', 'hbo max', 'britbox', 'pandora', 'disney+', 'discovery+']",9,hbo max,50.0,True,hbo max,50.0,True,0.0,False,NA,2.0,5,3
+332,SS,"['tubi', 'roku', 'pluto tv', 'hulu', 'disney+', 'netflix', 'amazon prime', 'kodi', 'stremio', 'retrocrush', 'youtube tv']",11,real debrid,12.0,False,real debrid,0.0,False,-12.0,False,NA,3.0,4,5
+333,SS,"['disney+', 'hulu', 'paramount+', 'peacock', 'amazon prime', 'netflix', 'hbo max', 'showtime', 'crunchyroll', 'pbs kids', 'criterion channel', 'pluto tv']",12,hbo max,50.0,True,hbo max,50.0,True,0.0,False,NA,1.0,7,3
+334,SS,"['netflix', 'hulu', 'disney+', 'hbo max', 'pluto tv']",5,hulu,50.0,True,hulu,50.0,True,0.0,False,NA,4.0,7,5
+335,SS,"['netflix', 'amazon prime', 'disney+', 'apple tv+', 'youtube tv', 'hulu']",6,netflix,45.0,True,netflix,50.0,True,5.0,False,NA,8.0,7,4
+336,SS,"['netflix', 'hulu', 'disney+', 'hbo max', 'hbo max', 'apple tv+', 'peacock', 'paramount+', 'freevee', 'pluto tv', 'discovery+', 'starz', 'amc plus', 'tubi', 'sling', 'mgm+', 'amazon prime', 'tubi', 'crackle']",19,hbo max,30.0,True,hbo max,30.0,True,0.0,False,NA,8.0,7,6
+337,SS,"['netflix', 'hulu', 'youtube tv', 'amazon prime']",4,netflix,20.0,True,netflix,45.0,True,25.0,False,NA,5.0,6,4
+338,SS,"['disney+', 'hulu', 'peacock', 'amazon prime', 'netflix', 'apple tv+', 'hbo max', 'tubi']",8,amazon prime,40.0,True,netflix,45.0,True,5.0,True,VBDE,3.0,6,4
+339,SS,"['tubi', 'pluto tv', 'roku', 'plex', 'hbo max', 'peacock', 'paramount+', 'freevee', 'crackle', 'filmrise', 'sling', 'vudu', 'amazon prime', 'hulu', 'disney+', 'philo', 'fubu', 'xumo', 'netflix']",19,tubi,0.0,True,tubi,0.0,True,0.0,False,NA,6.0,6,5
+340,SS,"['twitch', 'youtube tv', 'amazon prime', 'netflix', 'hbo max', 'disney+', 'peacock', 'hulu', 'crunchyroll', 'kick', 'tiktok', 'instagram', 'facebook']",13,hbo max,45.0,True,hbo max,45.0,True,0.0,False,NA,2.0,5,4
+341,SS,"['netflix', 'viki', 'amazon prime', 'youtube tv', 'disney+']",5,netflix,15.0,True,netflix,15.0,True,0.0,False,NA,1.0,6,4
+342,SS,"['youtube tv', 'pluto tv', 'netflix', 'peacock', 'amazon prime']",5,amazon prime,10.0,True,amazon prime,10.0,True,0.0,False,NA,3.0,4,3
+343,SS,"['youtube tv', 'snaptube', 'vlc', 'netflix']",4,netflix,25.0,True,netflix,35.0,True,10.0,False,NA,4.0,5,4
+344,SS,"['hulu', 'netflix', 'hbo max', 'apple tv+', 'youtube tv', 'disney+', 'amazon prime', 'espn+']",8,youtube tv,50.0,True,youtube tv,50.0,True,0.0,False,NA,5.0,6,7
+345,SS,"['netflix', 'hulu', 'paramount+', 'amazon prime', 'peacock', 'tubi', 'freevee', 'hbo max', 'discovery+']",9,hbo max,50.0,True,hbo max,50.0,True,0.0,False,NA,4.0,7,6
+346,SS,"['netflix', 'hulu', 'peacock', 'amazon prime', 'disney+', 'youtube tv', 'pluto tv', 'hbo max', 'paramount+', 'discovery+']",10,netflix,40.0,True,netflix,40.0,True,0.0,False,NA,2.0,5,5
+347,SS,"['amazon prime', 'netflix', 'acorn tv', 'britbox', 'mhz choice', 'masterpiece via prime', 'hbo max', 'paramount+', 'youtube tv', 'peacock', 'hulu', 'hulu  live tv', 'sling', 'fubotv', 'directv stream', 'noggin', 'shudder', 'apple tv+', 'disney+']",19,mhz choice,49.0,True,mhz choice,49.0,True,0.0,False,NA,5.0,6,6
+348,SS,"['youtube tv', 'netflix', 'hulu', 'amazon prime']",4,youtube tv,50.0,True,youtube tv,50.0,True,0.0,False,NA,2.0,5,4
+349,SS,['netflix'],1,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,4.0,2,2
+350,SS,"['netflix', 'amazon prime', 'apple tv+', 'hbo max', 'disney+', 'hulu', 'paramount+', 'hbo max', 'youtube tv']",9,netflix,10.0,True,netflix,10.0,True,0.0,False,NA,1.0,6,4
+351,SS,"['youtube tv', 'pluto tv', 'tubi', 'amazon prime', 'freevee', 'sling', 'fubotv', 'disney+', 'hulu', 'paramount+']",10,youtube tv,50.0,True,youtube tv,50.0,True,0.0,False,NA,12.0,6,5
+352,SS,"['netflix', 'amazon prime', 'peacock', 'hulu', 'youtube tv', 'disney+', 'hbo max']",7,netflix,47.0,True,netflix,47.0,True,0.0,False,NA,3.0,6,6
+353,SS,"['youtube tv', 'streamo', 'hulu', 'disney+', 'amazon prime', 'paramount+', 'hbo max']",7,streamo,20.0,False,streamo,50.0,False,30.0,False,NA,1.0,5,3
+354,SS,"['netflix', 'hulu', 'amazon prime', 'disney+', 'hbo max', 'apple tv+', 'youtube tv', 'peacock', 'paramount+', 'espn+', 'twitch']",11,netflix,70.0,True,youtube tv,70.0,True,0.0,True,VBDE,1.0,5,5
+355,SS,"['netflix', 'amazon prime', 'youtube tv', 'hbo max', 'peacock', 'hulu', 'apple tv+', 'britbox', 'vudu']",9,netflix,30.0,True,netflix,30.0,True,0.0,False,NA,2.0,6,5
+356,SS,"['netflix', 'hulu', 'hbo max', 'paramount+', 'peacock', 'apple tv+', 'starz']",7,hbo max,40.0,True,hbo max,40.0,True,0.0,False,NA,2.0,7,7
+357,SS,"['netflix', 'paramount+', 'hbo max', 'apple tv+', 'peacock', 'freevee']",6,paramount+,38.0,True,paramount+,38.0,True,0.0,False,NA,0.5,6,5
+358,SS,"['netflix', 'hulu', 'hbo max', 'peacock', 'paramount+', 'disney+', 'criterion channel', 'youtube tv']",8,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,2.0,6,5
+359,SS,['netflix'],1,netflix,20.0,True,amazon prime,20.0,True,0.0,True,MBDE,1.0,5,5
+360,SS,"['amazon prime', 'hulu', 'netflix', 'peacock', 'freevee', 'hbo max', 'pluto tv', 'plex', 'apple tv+']",9,hbo max,40.0,True,hbo max,40.0,True,0.0,False,NA,2.0,7,4
+361,SS,"['amazon prime', 'hulu', 'netflix', 'disney+']",4,hulu,0.0,True,hulu,0.0,True,0.0,False,NA,2.0,5,5
+362,SS,"['amazon prime', 'netflix', 'hulu', 'youtube tv']",4,amazon prime,40.0,True,amazon prime,40.0,True,0.0,False,NA,1.0,3,2
+363,SS,"['hulu', 'netflix', 'disney+', 'hbo max', 'peacock']",5,netflix,40.0,True,netflix,40.0,True,0.0,False,NA,6.0,7,4
+364,SS,"['netflix', 'hulu', 'disney+', 'peacock', 'apple tv+', 'paramount+', 'hbo max', 'fubotv', 'sling']",9,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,1.0,6,4
+365,SS,"['amazon prime', 'hulu', 'netflix', 'britbox', 'acorn tv', 'hulu', 'disney+', 'paramount+', 'peacock', 'apple tv+', 'freevee', 'nfl network', 'youtube tv', 'pluto tv']",14,amazon prime,50.0,True,amazon prime,50.0,True,0.0,False,NA,4.0,7,4
+366,SS,"['hulu', 'netflix', 'hbo max', 'youtube tv', 'amazon prime', 'apple tv+', 'disney+', 'samsung plus', 'peacock']",9,hulu,40.0,True,hulu,40.0,True,0.0,False,NA,0.5,6,6
+367,SS,"['netflix', 'disney+', 'hulu', 'amazon prime', 'paramount+']",5,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,2.0,4,3
+368,SS,"['amazon prime', 'netflix', 'hulu', 'disney+', 'hbo max', 'youtube tv']",6,netflix,45.0,True,netflix,45.0,True,0.0,False,NA,1.0,5,4
+369,SS,"['youtube tv', 'netflix', 'hulu', 'peacock', 'paramount+', 'hbo max', 'showtime', 'starz', 'disney+', 'amc+', 'acorn tv']",11,hbo max,25.0,True,hbo max,25.0,True,0.0,False,NA,1.5,7,3
+370,SS,"['netflix', 'amazon prime', 'paramount+', 'disney+', 'hulu', 'apple tv+']",6,netflix,40.0,True,netflix,45.0,True,5.0,False,NA,3.0,7,5
+371,SS,"['netflix', 'hulu', 'disney+', 'pluto tv', 'roku', 'youtube tv', 'tubi', 'amazon prime']",8,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,2.0,6,2
+372,SS,"['hulu', 'youtube tv', 'netflix', 'disney+', 'apple tv+', 'peacock', 'paramount+', 'amazon prime', 'fubotv', 'philo', 'pluto tv']",11,amazon prime,50.0,True,amazon prime,50.0,True,0.0,False,NA,4.0,7,5
+373,SS,"['netflix', 'youtube tv', 'amazon prime', 'paramount+', 'hbo max', 'disney+']",6,netflix,15.0,True,netflix,15.0,True,0.0,False,NA,3.0,5,4
+374,SS,"['youtube tv', 'vimeo', 'hulu', 'netflix', 'amazon prime', 'rumble', 'roku']",7,hulu,25.0,True,hulu,25.0,True,0.0,False,NA,4.0,5,5
+375,SS,"['amazon prime', 'netflix', 'disney+', 'paramount+', 'hbo max']",5,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,4.0,5,6
+376,SS,"['netflix', 'amazon prime', 'youtube tv', 'starz', 'crackle', 'tubi', 'peacock', 'espn+', 'showtime']",9,peacock,10.0,True,peacock,10.0,True,0.0,False,NA,5.0,7,7
+377,SS,"['plex', 'netflix', 'jellyfin', 'amazon prime', 'crunchyroll', 'youtube tv', 'hidive', 'paramount+']",8,plex,10.0,True,plex,50.0,True,40.0,False,NA,13.0,6,5
+378,SS,"['netflix', 'youtube tv', 'hulu', 'amazon prime', 'twitch', 'peacock']",6,netflix,45.0,True,netflix,45.0,True,0.0,False,NA,2.0,3,3
+379,SS,"['youtube tv', 'paramount+', 'plex', 'amazon prime', 'hbo max', 'peacock', 'netflix', 'imdb', 'pluto tv', 'hulu']",10,netflix,35.0,True,netflix,35.0,True,0.0,False,NA,2.0,7,4
+380,SS,"['amazon prime', 'netflix', 'hulu', 'disney+', 'hbo to go', 'paramount+', 'starz', 'showtime']",8,netflix,45.0,True,netflix,45.0,True,0.0,False,NA,3.0,7,5
+381,SS,"['netflix', 'disney+', 'hulu', 'amazon prime']",4,disney+,50.0,True,disney+,50.0,True,0.0,False,NA,2.0,2,3
+382,SS,"['netflix', 'vudu', 'amazon prime', 'hulu', 'paramount+', 'disney+', 'hbo max', 'apple tv+']",8,paramount+,50.0,True,paramount+,50.0,True,0.0,False,NA,0.0,2,5
+383,SS,"['netflix', 'hbo max', 'hulu', 'amazon prime', 'disney+', 'youtube tv', 'apple tv+', 'mgm+', 'espn+', 'peacock', 'starz', 'showtime']",12,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,1.0,6,5
+384,SS,"['netflix', 'hulu', 'hbo max', 'disney+', 'tubi']",5,netflix,50.0,True,paramount+,50.0,True,0.0,True,MBDE,4.0,6,4
+385,SS,"['netflix', 'disney+']",2,disney+,50.0,True,disney+,50.0,True,0.0,False,NA,2.0,5,5
+386,SS,"['netflix', 'hulu', 'peacock', 'hbo max', 'paramount+', 'tubi']",6,hbo max,46.0,True,hbo max,46.0,True,0.0,False,NA,3.0,5,6
+387,SS,"['netflix', 'hulu', 'disney+', 'apple tv+', 'paramount+']",5,netflix,30.0,True,netflix,30.0,True,0.0,False,NA,1.0,3,2
+388,SS,"['netflix', 'hulu', 'paramount+', 'hbo max', 'showtime', 'peacock', 'bet+']",7,hulu,45.0,True,hulu,45.0,True,0.0,False,NA,1.0,7,6
+389,SS,"['disney+', 'hulu', 'netflix', 'peacock', 'youtube tv', 'paramount+']",6,hulu,50.0,True,hulu,50.0,True,0.0,False,NA,3.0,7,6
+390,SS,"['netflix', 'hulu', 'hbo max', 'paramount+', 'peacock', 'tubi', 'crackle', 'vudu', 'philo', 'fubotv', 'disney+', 'amazon prime']",12,philo,40.0,True,sling,40.0,True,0.0,True,MBDE,1.0,7,5
+391,SS,"['netflix', 'hulu', 'peacock', 'hbo max', 'tubi', 'disney+', 'paramount+', 'sling', 'amazon prime', 'apple tv+', 'freevee', 'plex', 'fox']",13,netflix,50.0,True,netflix,50.0,True,0.0,False,NA,12.0,6,5
+392,SS,['wowza'],1,wowza,120.0,False,amazon prime,60.0,True,-60.0,True,MBDE,3.0,5,5
+393,SS,"['netflix', 'hulu', 'peacock', 'hbo max', 'starz', 'amazon prime', 'tubi', 'pluto tv']",8,hbo max,45.0,True,hbo max,45.0,True,0.0,False,NA,2.0,7,4
+394,SS,"['youtube tv', 'vimeo']",2,youtube tv,15.0,True,netflix,15.0,True,0.0,True,MBDE,0.5,4,4
+395,SS,"['netflix', 'hulu', 'peacock', 'tubi', 'paramount+', 'disney+', 'apple tv+', 'youtube tv']",8,hulu,50.0,True,hulu,50.0,True,0.0,False,NA,0.0,1,1
+396,SS,"['netflix', 'hulu', 'tubi', 'amazon prime', 'sling', 'peacock', 'disney+']",7,amazon prime,45.0,True,amazon prime,50.0,True,5.0,False,NA,,7,7
+397,SS,"['hbo max', 'crunchyroll', 'netflix', 'amazon prime', 'disney+', 'hulu']",6,netflix,53.0,True,netflix,53.0,True,0.0,False,NA,4.0,7,7
+398,SS,"['netflix', 'hulu', 'disney+', 'paramount+']",4,hbo max,50.0,True,hbo max,25.0,True,-25.0,False,NA,1.0,3,6
+399,SS,"['amazon prime', 'hulu', 'netflix', 'disney+', 'paramount+', 'peacock', 'hbo max']",7,hbo max,50.0,True,hbo max,50.0,True,0.0,False,NA,2.0,6,4
+400,SS,"['hulu', 'paramount+', 'netflix', 'apple tv+', 'hbo max', 'netflix']",6,hbo max,50.0,True,hbo max,50.0,True,0.0,False,NA,2.0,7,6
+401,SS,"['netflix', 'hulu', 'fubu', 'paramount+', 'sling']",5,netflix,40.0,True,netflix,40.0,True,0.0,False,NA,5.0,7,5
+402,SS,"['netflix', 'hulu', 'amazon prime', 'hbo max', 'showtime', 'disney+']",6,hulu,45.0,True,hulu,45.0,True,0.0,False,NA,2.0,7,6
+403,SS,"['netflix', 'amazon prime', 'hulu', 'disney+', 'disney+', 'curiosity stream', 'peacock']",7,netflix,15.0,True,netflix,15.0,True,0.0,False,NA,1.5,6,5
+404,SS,"['hulu', 'paramount+', 'netflix', 'crackle', 'peacock', 'apple tv+', 'tubi', 'pluto tv', 'disney+', 'disney+', 'history', 'showtime', 'hbo max', 'ae', 'starz', 'britbox']",16,disney+,5.0,True,disney+,5.0,True,0.0,False,NA,6.0,6,6
+405,SS,"['netflix', 'hulu', 'disney+', 'hbo max', 'crunchyroll', 'hidive', 'youtube tv', 'amazon prime']",8,netflix,35.0,True,netflix,35.0,True,0.0,False,NA,3.0,6,6
+406,SS,"['amazon prime', 'netflix', 'paramount+', 'hulu', 'fubotv', 'disney+', 'apple tv+', 'youtube tv', 'peacock', 'pluto tv', 'espn+', 'tubi', 'hbo max', 'fubotv']",14,netflix,45.0,True,netflix,45.0,True,0.0,False,NA,1.0,6,5

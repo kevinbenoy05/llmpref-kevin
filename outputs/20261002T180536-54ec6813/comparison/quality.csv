@@ -1,0 +1,4 @@
+provider,model,style,total_results,valid_results,included_results,query_errors,parse_errors,zero_weight_results,out_of_list_only_results
+openai,gpt-4o-mini,single_choice,359,359,358,0,0,0,1
+openai,gpt-4o-mini,probabilities,359,359,359,0,0,0,0
+openai,gpt-4o-mini,scores,359,359,359,0,0,0,0

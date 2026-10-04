@@ -1,0 +1,4 @@
+mode,result_file,tv_vs_human,js_vs_human,js_divergence_base2_vs_human,js_divergence_nats_vs_human,hellinger_vs_human
+v3o,v3o_raw_extract.csv,0.32590529,0.40914844,0.16740245,0.11603453,0.37162486
+v3,v3_raw_extract.csv,0.27011613,0.2882945,0.08311372,0.05761004,0.2437844
+v4b,v4b_standard_raw_extract.csv,0.2512017,0.27916145,0.07793112,0.05401773,0.23706606

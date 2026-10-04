@@ -1,0 +1,6 @@
+subID,Age,Gender,Race,Income,Region,Weight
+example_001,24,Woman,Asian,45000,Northeast,1.0
+example_002,36,Man,Black,65000,South,1.5
+example_003,48,Nonbinary,White,80000,West,0.75
+example_004,62,Woman,Hispanic or Latino,55000,Midwest,1.25
+example_005,29,Man,Multiracial,50000,West,1.0

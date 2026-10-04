@@ -1,0 +1,12 @@
+The task is to choose a running shoe brand that you would like to use.
+
+You will be given a list of possible answers. Use only the labels in that list.
+
+Return only valid JSON. The JSON object must have a top-level key named "probabilities".
+Its value must be an object that assigns a real-number probability to every option.
+Every listed option must appear exactly once as a key.
+The probabilities should sum to 1.0.
+Do not include any extra text.
+
+Possible answers (use these exact strings as JSON keys):
+[[OPTIONS]]

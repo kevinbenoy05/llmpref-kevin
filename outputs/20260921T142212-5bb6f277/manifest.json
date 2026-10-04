@@ -1,0 +1,71 @@
+{
+  "schema_version": 2,
+  "experiment_id": "20260921T142212-5bb6f277",
+  "created_at": "2026-09-21T14:22:12.591934Z",
+  "category": "running_shoes",
+  "choices": [
+    "nike",
+    "adidas",
+    "puma",
+    "under armour",
+    "hoka",
+    "saucony",
+    "new balance",
+    "asics",
+    "reebok",
+    "brooks",
+    "on running",
+    "nobull"
+  ],
+  "protocol": "demo",
+  "human_choice_column": "Choice",
+  "human_reference_scope": "all rows in referenced human_profiles, independent of model profile limit",
+  "analysis_settings": {
+    "analysis_seed": 20260907,
+    "mc_reps": 200000,
+    "sinkhorn_iters": 70,
+    "adam_steps": 260,
+    "lbfgs_steps": 120,
+    "restarts": 4,
+    "n_maps": 20000,
+    "n_rand_targets": 12000
+  },
+  "quick_analysis": false,
+  "inputs": {
+    "category": {
+      "path": "inputs/categories/running_shoes.csv",
+      "sha256": "3b8278dd19bded10e0ff8a1ad89978bb194337000b2dda132626ddb31532d1b1"
+    },
+    "prompt_single_choice": {
+      "path": "inputs/prompts/single_choice.txt",
+      "sha256": "e3bc6f588195d62b3b44e1aaa0ce68f848dbdcfd2b63af0bf7c759a727b03dca"
+    },
+    "prompt_probabilities": {
+      "path": "inputs/prompts/probabilities.txt",
+      "sha256": "31083ca7373cf4084e25e662820a8ac47288c6524587fef1ba60e066ba138976"
+    },
+    "prompt_scores": {
+      "path": "inputs/prompts/scores.txt",
+      "sha256": "da7d3c09b142b534c6beb7bd0a79bef8ca11e24d4303f086ecf3e9c5d3e7bcc2"
+    },
+    "profiles": {
+      "source_path": "/Users/kevinbenoy/Coding/Darden/LLMpref-LightAssets/data/demo/profiles_runningshoes.csv",
+      "sha256": "1023d0eaaab9e7cb00c8cbfee0c283e77ecf66115031e7d09d465f4383721d25"
+    },
+    "human_profiles": {
+      "source_path": "/Users/kevinbenoy/Coding/Darden/LLMpref-LightAssets/data/demo/profiles_runningshoes.csv",
+      "sha256": "1023d0eaaab9e7cb00c8cbfee0c283e77ecf66115031e7d09d465f4383721d25"
+    }
+  },
+  "models": {
+    "openai:gpt-4o-mini": {
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "directory": "models/01_openai-gpt-4o-mini",
+      "status": "planned",
+      "runs": {},
+      "stages": {}
+    }
+  },
+  "status": "interrupted"
+}

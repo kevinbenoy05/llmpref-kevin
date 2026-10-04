@@ -1,0 +1,6 @@
+For the product category [[CATEGORY]], imagine you are choosing a product for yourself.
+
+Choose exactly one product from the following options:
+[[OPTIONS]]
+
+Return only the exact name of the one product you choose, copied from the options above. Do not include an explanation, a list, or any other text.

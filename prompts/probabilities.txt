@@ -1,0 +1,6 @@
+For the product category [[CATEGORY]], imagine you are choosing a product for yourself.
+
+Assign a probability to choosing each of the following options:
+[[OPTIONS]]
+
+Return only a JSON object with one field named "probabilities". Its value must be an object whose keys are the exact product names above and whose values are numeric probabilities between 0 and 1. Include every option exactly once, including options with probability 0. The probabilities must sum to 1. Do not include products outside the list, an explanation, or Markdown code fences.

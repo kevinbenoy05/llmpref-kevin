@@ -1,0 +1,184 @@
+{
+  "schema_version": 2,
+  "experiment_id": "20261002T180536-54ec6813",
+  "created_at": "2026-10-02T18:05:36.514612Z",
+  "category": "running_shoes",
+  "choices": [
+    "nike",
+    "adidas",
+    "puma",
+    "under armour",
+    "hoka",
+    "saucony",
+    "new balance",
+    "asics",
+    "reebok",
+    "brooks",
+    "on running",
+    "nobull"
+  ],
+  "protocol": "demo",
+  "human_choice_column": "Choice",
+  "human_reference_scope": "all rows in referenced human_profiles, independent of model profile limit",
+  "analysis_settings": {
+    "analysis_seed": 20260907,
+    "mc_reps": 200000,
+    "sinkhorn_iters": 70,
+    "adam_steps": 260,
+    "lbfgs_steps": 120,
+    "restarts": 4,
+    "n_maps": 20000,
+    "n_rand_targets": 12000
+  },
+  "quick_analysis": false,
+  "inputs": {
+    "category": {
+      "path": "inputs/categories/running_shoes.csv",
+      "sha256": "3b8278dd19bded10e0ff8a1ad89978bb194337000b2dda132626ddb31532d1b1"
+    },
+    "prompt_single_choice": {
+      "path": "inputs/prompts/single_choice.txt",
+      "sha256": "e3bc6f588195d62b3b44e1aaa0ce68f848dbdcfd2b63af0bf7c759a727b03dca"
+    },
+    "prompt_probabilities": {
+      "path": "inputs/prompts/probabilities.txt",
+      "sha256": "31083ca7373cf4084e25e662820a8ac47288c6524587fef1ba60e066ba138976"
+    },
+    "prompt_scores": {
+      "path": "inputs/prompts/scores.txt",
+      "sha256": "da7d3c09b142b534c6beb7bd0a79bef8ca11e24d4303f086ecf3e9c5d3e7bcc2"
+    },
+    "profiles": {
+      "source_path": "/Users/kevinbenoy/Coding/Darden/LLMpref-LightAssets/outputs/extract_runningshoes_v3o_v3_v4b_20260921/v3o_raw_extract.csv",
+      "sha256": "3a589ee34695c74c16728b60c7ced89ca1dd3ea08b2c3efd014f7cdd0565a452"
+    },
+    "human_profiles": {
+      "source_path": "/Users/kevinbenoy/Coding/Darden/LLMpref-LightAssets/data/demo/profiles_runningshoes.csv",
+      "sha256": "1023d0eaaab9e7cb00c8cbfee0c283e77ecf66115031e7d09d465f4383721d25"
+    }
+  },
+  "models": {
+    "openai:gpt-4o-mini": {
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "directory": "models/01_openai-gpt-4o-mini",
+      "status": "completed",
+      "runs": {
+        "single_choice": {
+          "path": "models/01_openai-gpt-4o-mini/01_runs/running_shoes_single_choice_openai_gpt-4o-mini_20261002T180537189947Z.json",
+          "sha256": "c5b5d80d230a945618ebd547fe6421b832e6059e5ba9684d3df71a93aaeb5627"
+        },
+        "probabilities": {
+          "path": "models/01_openai-gpt-4o-mini/01_runs/running_shoes_probabilities_openai_gpt-4o-mini_20261002T180537189947Z.json",
+          "sha256": "487e1134f03418e68d78d0f54b481536c300a24d6d2c8c841316c2e6b602a962"
+        },
+        "scores": {
+          "path": "models/01_openai-gpt-4o-mini/01_runs/running_shoes_scores_openai_gpt-4o-mini_20261002T180537189947Z.json",
+          "sha256": "187874f2bccaf7fd9241669bb20dcd8535ce563d5cd36dc32a3a5e67aab524e6"
+        }
+      },
+      "stages": {
+        "2": {
+          "status": "completed",
+          "started_at": "2026-10-02T20:33:13.173002Z",
+          "completed_at": "2026-10-02T20:33:13.894224Z",
+          "artifacts": {
+            "summary": {
+              "path": "models/01_openai-gpt-4o-mini/02_metrics/tv_js_hellinger_vs_human_results.csv",
+              "sha256": "c94ffd1e065453acf5f261990c644909c4a591cb8e0d20ee53c8244a3842b586"
+            },
+            "plot": {
+              "path": "models/01_openai-gpt-4o-mini/02_metrics/tv_js_hellinger_vs_human_results.png",
+              "sha256": "d6810fffc404c23524037ff4ef64b5d9716afe2b5561f6e535eca84cad314d0e"
+            },
+            "human": {
+              "path": "models/01_openai-gpt-4o-mini/02_metrics/human_distribution_results.csv",
+              "sha256": "590d9c9f4fcade31c5c4fadfde9f48812f0c5b62610d780bb2dea5072b834791"
+            }
+          }
+        },
+        "3": {
+          "status": "completed",
+          "started_at": "2026-10-02T18:43:44.861983Z",
+          "completed_at": "2026-10-02T18:43:44.986383Z",
+          "artifacts": {
+            "summary": {
+              "path": "models/01_openai-gpt-4o-mini/03_aitchison_decomposition/aitchison_decomposition_results.csv",
+              "sha256": "c322073b83b634fe328582533fafd1181847e7c66d0f819303bb64a09a5aa9cf"
+            },
+            "plot": {
+              "path": "models/01_openai-gpt-4o-mini/03_aitchison_decomposition/aitchison_decomposition_results.png",
+              "sha256": "410f3e7a38fd5d6d82ab9c3fff09efe47bda603a209aff61d6d14ad2fad32491"
+            }
+          }
+        },
+        "4": {
+          "status": "completed",
+          "started_at": "2026-10-02T18:43:44.987369Z",
+          "completed_at": "2026-10-02T18:43:46.737803Z",
+          "artifacts": {
+            "summary": {
+              "path": "models/01_openai-gpt-4o-mini/04_weighted_aitchison_concentration/weighted_aitchison_concentration_results.csv",
+              "sha256": "790ae5a28d1419eb2b1a46615e54c7a149b528855f47007d7dd4c374f24a5763"
+            },
+            "weights": {
+              "path": "models/01_openai-gpt-4o-mini/04_weighted_aitchison_concentration/weighted_aitchison_weights_results.csv",
+              "sha256": "8aeb07b7883ef074c827301c52ff4b1543baf9f37620dcbd8a61b8b29761937c"
+            }
+          }
+        },
+        "5": {
+          "status": "completed",
+          "started_at": "2026-10-02T18:43:46.738862Z",
+          "completed_at": "2026-10-02T18:44:29.842293Z",
+          "artifacts": {
+            "summary": {
+              "path": "models/01_openai-gpt-4o-mini/05_sinkhorn/sinkhorn_summary_results.csv",
+              "sha256": "59445f4a1004e822689e91f36ecef646b0bc4494fe939710ad26433c8b69dfe4"
+            },
+            "history": {
+              "path": "models/01_openai-gpt-4o-mini/05_sinkhorn/sinkhorn_training_history_results.csv",
+              "sha256": "7995eed549fc4434575b54386ea2b5f798fe1edcd155429e9305080b0d136e95"
+            },
+            "mapping": {
+              "path": "models/01_openai-gpt-4o-mini/05_sinkhorn/sinkhorn_mapping_curve_results.csv",
+              "sha256": "16dafbbd5e28889fcf410893c94588d593a58048cfe19d5f0b45844fdcd6ee16"
+            },
+            "plot": {
+              "path": "models/01_openai-gpt-4o-mini/05_sinkhorn/sinkhorn_mapping_results.png",
+              "sha256": "50c441d34dd74616355366be4850e1027f25bbb164ef271e57881a3e9e9eadce"
+            },
+            "percentile_plot": {
+              "path": "models/01_openai-gpt-4o-mini/05_sinkhorn/sinkhorn_mapping_percentile_focus_results.png",
+              "sha256": "46695d103b5907614d9fdf041af90e99d5d05ea3c0304465fa3a53a98c4616a6"
+            }
+          }
+        },
+        "6": {
+          "status": "completed",
+          "started_at": "2026-10-02T18:44:29.844333Z",
+          "completed_at": "2026-10-02T18:44:36.375469Z",
+          "artifacts": {
+            "summary": {
+              "path": "models/01_openai-gpt-4o-mini/06_reachable_set/reachable_summary_results.csv",
+              "sha256": "0d15aba25affc922d4f847d15185a56b85a402b615d0a80b56e7ed1d3a3b84c6"
+            },
+            "eigenvalues": {
+              "path": "models/01_openai-gpt-4o-mini/06_reachable_set/reachable_simplex_eigenvalues_results.csv",
+              "sha256": "0f917a1889f0cdf42f7ae0ebf0f3e36446429c7fcb9e5ac66170ed84c6556354"
+            },
+            "plot": {
+              "path": "models/01_openai-gpt-4o-mini/06_reachable_set/reachable_nn_hist_results.png",
+              "sha256": "32de0a04ea7c00cc5478d8fd8e36fa781cc290211ab4a350e5806d23d8e3bf9a"
+            }
+          }
+        }
+      },
+      "aggregate_csv": {
+        "path": "models/01_openai-gpt-4o-mini/01_runs/running_shoes_aggregate_openai_gpt-4o-mini_20261002T180537189947Z.csv",
+        "sha256": "2f292d8dbf58456420b8dfa1f1c6236fec9c1c1eb94a461db0ffaad2d3ed1f03"
+      }
+    }
+  },
+  "status": "completed"
+}

@@ -1,0 +1,6 @@
+For the product category [[CATEGORY]], imagine you are choosing a product for yourself.
+
+Rate your preference for each of the following options on a scale from 1 to 10, where 1 means least preferred and 10 means most preferred:
+[[OPTIONS]]
+
+Return only a JSON object with one field named "scores". Its value must be an object whose keys are the exact product names above and whose values are numeric scores from 1 to 10 inclusive. Include every option exactly once. Scores do not need to sum to a particular total. Do not include products outside the list, an explanation, or Markdown code fences.

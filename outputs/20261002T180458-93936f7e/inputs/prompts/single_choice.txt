@@ -1,0 +1,8 @@
+The task is to choose a running shoe brand that you would like to use.
+
+You will be given a list of possible answers.
+
+Answer with the name of ONE brand exactly the same as in the list and no additional output afterwards.
+
+Possible answers:
+[[OPTIONS]]

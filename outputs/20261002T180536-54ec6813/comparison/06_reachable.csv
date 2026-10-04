@@ -1,0 +1,2 @@
+provider,model,experiment_id,n_choices,n_v4_rows,n_maps,n_rand_targets,v3_nearest_reachable_tv,v4_nearest_reachable_tv,rand_nn_mean,rand_nn_sd,z_v3_vs_rand,p_rand_nn_le_v3,simplex_pr_dimension,simplex_dim90
+openai,gpt-4o-mini,20261002T180536-54ec6813,12,359,20000,12000,0.02799747,0.0,0.32595572,0.07283199,-4.0910353,8.333e-05,1.11255888,1
