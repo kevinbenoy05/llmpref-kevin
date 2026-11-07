@@ -12,10 +12,10 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from scripts.aggregation import aggregate_results
-from scripts.common import PROJECT_ROOT
-from scripts.config import ExperimentConfig, build_argument_parser, load_environment
-from scripts.run_experiment import main, prepare_experiment, run_experiment
+from scripts.stages.s01_collect.aggregate import aggregate_results
+from scripts.shared.common import PROJECT_ROOT
+from scripts.shared.config import ExperimentConfig, build_argument_parser, load_environment
+from scripts.stages.s01_collect.stage import main, prepare_experiment, run_experiment
 
 
 class FakeModel:
@@ -122,6 +122,30 @@ class ExperimentTests(unittest.TestCase):
         self.assertEqual([row["weight"] for row in first], [1] * 4 + [3] * 4)
         self.assertEqual(len(prepare_experiment(replace(config, num_profiles=1))[1]), 4)
 
+    def test_no_shuffle_preserves_category_csv_order_for_all_protocols(self):
+        args = build_argument_parser().parse_args(["--no-shuffle"])
+        self.assertTrue(args.no_shuffle)
+        expected = ["coca-cola", "pepsi"]
+        demo_profiles = self.root / "demo_profiles.csv"
+        demo_profiles.write_text(
+            "Age,Gender,Race,Weight\n25,Female,Asian,1\n50,Male,White,3\n",
+            encoding="utf-8",
+        )
+        for protocol in ("paired", "demo"):
+            with self.subTest(protocol=protocol):
+                config = replace(
+                    self.config,
+                    protocol=protocol,
+                    profiles=demo_profiles if protocol == "demo" else self.config.profiles,
+                    repeats=3,
+                    no_shuffle=True,
+                )
+                category, samples, _ = prepare_experiment(config)
+                self.assertEqual(category.choices, expected)
+                for sample in samples:
+                    self.assertEqual(sample["shuffled_choices"], expected)
+                    self.assertTrue(all(order == expected for order in sample["choices_by_style"].values()))
+
     def test_dry_run_never_calls_model_or_invents_probabilities(self):
         report = self.run_quietly(replace(self.config, dry_run=True), FakeModel([]))
         self.assertNotIn("aggregate", report["paths"])
@@ -222,8 +246,8 @@ class ExperimentTests(unittest.TestCase):
             self.assertEqual(os.environ["LLMPREF_TEST_NEW"], "value")
 
     def test_main_returns_failed_status_when_a_style_has_no_estimate(self):
-        with patch("scripts.run_experiment.run_experiment", return_value={"aggregates": {"scores": {"probabilities": None}}}), \
-             patch("scripts.run_experiment.load_environment"):
+        with patch("scripts.stages.s01_collect.stage.run_experiment", return_value={"aggregates": {"scores": {"probabilities": None}}}), \
+             patch("scripts.stages.s01_collect.stage.load_environment"):
             self.assertEqual(main([]), 1)
 
 
@@ -234,7 +258,7 @@ class SDKIntegrationTests(unittest.TestCase):
             from openai import OpenAI
         except ImportError:
             self.skipTest("Install requirements.txt to run the real SDK transport test")
-        from scripts.model_client import ModelClient
+        from scripts.stages.s01_collect.client import ModelClient
         requests = []
 
         def handler(request):

@@ -10,9 +10,9 @@ from threading import Barrier
 import unittest
 from unittest.mock import Mock, patch
 
-from scripts.config import build_argument_parser, experiment_configs
-from scripts.model_client import ModelClient, query_models
-from scripts.run_experiment import run_experiments
+from scripts.shared.config import build_argument_parser, experiment_configs
+from scripts.stages.s01_collect.client import ModelClient, query_models
+from scripts.stages.s01_collect.stage import run_experiments
 
 
 def claude_response():
@@ -70,7 +70,7 @@ class ProviderTests(unittest.TestCase):
         error = RuntimeError("rate limited secret")
         error.code = 429
         method.side_effect = [error, gemini_response()]
-        with patch("scripts.model_client.time.sleep") as sleep:
+        with patch("scripts.stages.s01_collect.client.time.sleep") as sleep:
             result = client.query("Choose")
         self.assertEqual(result["attempts"], 2)
         self.assertEqual(result["query_error"], "")
@@ -146,7 +146,7 @@ class NativeSDKTests(unittest.TestCase):
                         return httpx.Response(429, json=body, request=request)
                     return httpx.Response(200, json=claude_response() if provider == "claude" else gemini_response(), request=request)
 
-                with patch("httpx.Client.send", autospec=True, side_effect=send), patch("scripts.model_client.time.sleep") as sleep:
+                with patch("httpx.Client.send", autospec=True, side_effect=send), patch("scripts.stages.s01_collect.client.time.sleep") as sleep:
                     with ModelClient("test-key", api_base="https://provider.example", model="test-model",
                                      provider=provider, timeout=12, max_retries=1) as client:
                         result = client.query("Choose")
@@ -207,7 +207,7 @@ class MultiExperimentTests(unittest.TestCase):
             clients.append(client)
             return client
 
-        with tempfile.TemporaryDirectory() as directory, patch("scripts.run_experiment.create_model_client", side_effect=factory), redirect_stdout(io.StringIO()):
+        with tempfile.TemporaryDirectory() as directory, patch("scripts.stages.s01_collect.stage.create_model_client", side_effect=factory), redirect_stdout(io.StringIO()):
             configs = self.configs("--prompt-styles", "single_choice", "--output-dir", directory)
             reports = run_experiments(configs)
             paths = [report["paths"]["single_choice"] for report in reports.values()]
@@ -228,7 +228,7 @@ class MultiExperimentTests(unittest.TestCase):
             query.assert_not_called()
 
     def test_dry_runs_need_no_clients_and_preserve_each_model(self):
-        with tempfile.TemporaryDirectory() as directory, patch("scripts.run_experiment.create_model_client") as factory, redirect_stdout(io.StringIO()):
+        with tempfile.TemporaryDirectory() as directory, patch("scripts.stages.s01_collect.stage.create_model_client") as factory, redirect_stdout(io.StringIO()):
             reports = run_experiments(self.configs("--dry-run", "--output-dir", directory))
             factory.assert_not_called()
             self.assertEqual(len(reports), 3)

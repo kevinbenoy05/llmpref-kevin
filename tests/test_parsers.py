@@ -2,8 +2,8 @@ import json
 import math
 import unittest
 
-from scripts.common import Category, normalize_text
-from scripts.parsers import parse_response
+from scripts.shared.common import Category, normalize_text
+from scripts.stages.s01_collect.parser import parse_response
 
 
 class ParserTests(unittest.TestCase):

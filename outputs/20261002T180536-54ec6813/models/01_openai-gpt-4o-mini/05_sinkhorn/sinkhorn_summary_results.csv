@@ -1,2 +1,0 @@
-category,n_v4_rows,n_v3_rows,n_choices,score_min,score_max,baseline_sinkhorn_div,optimized_sinkhorn_div,sinkhorn_improvement,baseline_mean_tv_to_v3_mean,optimized_mean_tv_to_v3_mean,mean_tv_improvement,best_restart_id,best_init_kind,best_scale_b
-running_shoes,359,359,12,1.0,10.0,0.11024120546104646,0.0010588657474968968,0.10918233971354957,0.3063137483812832,0.03399618171711237,0.27231756666417084,0,linear,0.8269759794595807

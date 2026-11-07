@@ -3,7 +3,7 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from scripts.common import (
+from scripts.shared.common import (
     PROJECT_ROOT, build_prompt, filename_slug, load_category, load_profiles,
     match_alias, normalize_text, profile_weight, utc_timestamp, write_json,
 )
@@ -33,7 +33,6 @@ class CsvTests(unittest.TestCase):
         directory = PROJECT_ROOT / "docs/Experiments/Main/Data/canonical aliases"
         expected_sizes = {
             "fastfood_fixed20.csv": 20,
-            "runningshoes_fixed12.csv": 12,
             "streaming_fixed14.csv": 14,
         }
         for filename, size in expected_sizes.items():

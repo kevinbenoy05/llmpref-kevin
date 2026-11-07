@@ -1,6 +1,6 @@
 # LLM product preference simulations
 
-For the full six-stage demo workflow with separate analyses and comparison reports for every model, see the [pipeline guide](../README.md). The `run_experiment.py` instructions below describe the original paired collection workflow; `run_pipeline.py` and `run_all.sh` run the new demo protocol.
+For the full six-stage demo workflow with separate analyses and comparison reports for every model, see the [pipeline guide](../README.md). `run_experiment.sh` runs one bundled category, while `run_all.sh` runs all three bundled categories in parallel. The module commands below provide direct access to the pipeline and stage-1 collection workflows.
 
 Run the same respondent profiles and product options through three LLM prompt styles, then compare their aggregate choice probabilities. OpenAI, Claude, and Gemini models can run concurrently, with separate results for each model. Categories, profiles, prompts, and endpoints are configurable.
 
@@ -24,7 +24,7 @@ Open `.env` in your editor and set the keys for the providers you use: `OPENAI_A
 Preview the completed prompts before making requests:
 
 ```bash
-python scripts/run_experiment.py --category running_shoes --num-profiles 2 --dry-run
+python -m scripts.stages.s01_collect.stage --category running_shoes --num-profiles 2 --dry-run
 ```
 
 A dry run writes prompt previews to JSON without contacting a provider, loading the API client, or requiring a key. It does not invent model responses or aggregate results. Without a `.env` file, a dry run and the offline tests also work using only Python's standard library; reading `.env` requires `python-dotenv` from `requirements.txt`.
@@ -32,7 +32,7 @@ A dry run writes prompt previews to JSON without contacting a provider, loading 
 Run a small experiment:
 
 ```bash
-python scripts/run_experiment.py \
+python -m scripts.stages.s01_collect.stage \
   --category running_shoes \
   --model gpt-4o-mini \
   --api-base https://api.openai.com/v1 \
@@ -50,7 +50,7 @@ This makes six requests: two profiles × one repeat × three prompt styles. Each
 Replace `YOUR_CLAUDE_MODEL` and `YOUR_GEMINI_MODEL` with model IDs enabled for your accounts:
 
 ```bash
-python scripts/run_experiment.py \
+python -m scripts.stages.s01_collect.stage \
   --models openai:gpt-4o-mini claude:YOUR_CLAUDE_MODEL gemini:YOUR_GEMINI_MODEL \
   --num-profiles 2 \
   --max-workers 3 \
@@ -66,13 +66,13 @@ With `--models`, credentials and endpoints come from each provider's environment
 
 ## Use the model helper in Python
 
-All model calling logic lives in [`scripts/model_client.py`](../scripts/model_client.py). `ModelClient.query()` routes to `query_openai()`, `query_claude()`, or `query_gemini()`. The three methods return the same record format and can also be called explicitly on a client configured for that provider.
+All model calling logic lives in [`scripts/stages/s01_collect/client.py`](../scripts/stages/s01_collect/client.py). `ModelClient.query()` routes to `query_openai()`, `query_claude()`, or `query_gemini()`. The three methods return the same record format and can also be called explicitly on a client configured for that provider.
 
 ```python
 import os
 from contextlib import ExitStack
-from scripts.config import load_environment
-from scripts.model_client import ModelClient, query_models
+from scripts.shared.config import load_environment
+from scripts.stages.s01_collect.client import ModelClient, query_models
 
 load_environment(None)  # Load the project's .env, if present.
 with ExitStack() as stack:
@@ -103,15 +103,15 @@ Each record includes `provider`, `model`, `response_text`, `response_id`, `usage
 
 ```text
 data/categories/          Product names and aliases, one CSV per category
-data/profiles/            Respondent CSVs, including five synthetic examples
-prompts/                 Editable templates for the three prompt styles
+data/profiles/            Respondent CSVs, named by category
+prompts/CATEGORY/         Category-specific templates for the three prompt styles
 outputs/                 Generated detailed JSON and aggregate CSV files
-scripts/run_experiment.py Command-line entry point and experiment loop
-scripts/config.py        Defaults, arguments, and settings validation
-scripts/common.py        Paths, CSVs, aliases, prompt rendering, and JSON
-scripts/model_client.py  OpenAI/Claude/Gemini methods, normalized results, parallel calls, retries
-scripts/parsers.py       Response parsing and probability conversion
-scripts/aggregation.py   Weighted aggregation across valid responses
+scripts/stages/s01_collect/stage.py      Stage-1 command and experiment loop
+scripts/stages/s01_collect/client.py     Provider requests, normalized results, and retries
+scripts/stages/s01_collect/parser.py     Response parsing and probability conversion
+scripts/stages/s01_collect/aggregate.py  Weighted aggregation across valid responses
+scripts/shared/config.py                 Defaults, arguments, and settings validation
+scripts/shared/common.py                 Paths, CSVs, aliases, prompt rendering, and JSON
 tests/                   Offline unit and integration checks
 docs/Experiments/        Original research assets and methodology
 docs/Methods/            Original analysis-method specifications
@@ -131,7 +131,7 @@ coca-cola,Coca Cola
 pepsi,Pepsi
 ```
 
-Then run `python scripts/run_experiment.py --category soft_drinks`. Column order does not matter. Each distinct canonical name becomes one option; repeated canonical names add aliases. Canonical names also match themselves. The parser normalizes names before alias lookup, so capitalization, surrounding whitespace, and common punctuation variations do not need separate rows. An alias must identify only one canonical product. Add newly observed aliases to the table as the [data instructions](Experiments/Main/Data/README_DATA.md) require.
+Then run `python -m scripts.stages.s01_collect.stage --category soft_drinks`. Column order does not matter. Each distinct canonical name becomes one option; repeated canonical names add aliases. Canonical names also match themselves. The parser normalizes names before alias lookup, so capitalization, surrounding whitespace, and common punctuation variations do not need separate rows. An alias must identify only one canonical product. Add newly observed aliases to the table as the [data instructions](Experiments/Main/Data/README_DATA.md) require.
 
 Use `--categories-dir path/to/categories` to load a different category folder. No Python edits are needed to add a CSV category.
 
@@ -152,7 +152,7 @@ Column names are matched without case sensitivity. Profile fields can include ag
 For the existing `indiv_charac*.csv` research files, the default prompt fields are **age, gender, and ethnicity**, following [PromptCompletion.md](Experiments/Main/Prompts/PromptCompletion.md). Task-order columns, analysis scores, and location are excluded from the default prompt. To explicitly include location when using `indiv_charac_with_location.csv`:
 
 ```bash
-python scripts/run_experiment.py \
+python -m scripts.stages.s01_collect.stage \
   --profiles docs/Experiments/Main/Data/indiv_charac_with_location.csv \
   --profile-fields age,gender,ethnicity,location \
   --num-profiles 2 \
@@ -163,7 +163,8 @@ For other profile CSVs, available non-identifier fields are included by default.
 
 ## Edit prompts and understand conversion
 
-Templates are loaded from `prompts/`:
+The paired workflow loads generic templates from `prompts/generic/`. The full
+pipeline automatically loads `prompts/CATEGORY/` when that folder exists:
 
 | File / style | Requested answer | Conversion to a probability distribution |
 | --- | --- | --- |
@@ -201,7 +202,7 @@ Transient request failures are retried up to `--max-retries` times, default 3, i
 
 ## Command-line settings
 
-Run `python scripts/run_experiment.py --help` for the full argument descriptions.
+Run `python -m scripts.stages.s01_collect.stage --help` for the full argument descriptions.
 
 | Argument | Default / meaning |
 | --- | --- |
@@ -215,6 +216,7 @@ Run `python scripts/run_experiment.py --help` for the full argument descriptions
 | `--num-profiles` | All rows; otherwise the first N |
 | `--repeats` | `1` per profile and style |
 | `--seed` | `123` for option shuffling |
+| `--no-shuffle` | Keep options in category CSV order instead of shuffling |
 | `--temperature`, `--top-p` | Temperature `1.0`; top-p `1.0` for OpenAI, omitted for Claude/Gemini; `none` omits either |
 | `--max-tokens` | `800` |
 | `--token-parameter` | `max_tokens`; also accepts `max_completion_tokens` |

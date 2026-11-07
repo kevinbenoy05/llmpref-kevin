@@ -1,4 +1,0 @@
-mode,result_file,tv_vs_human,js_vs_human,js_divergence_base2_vs_human,js_divergence_nats_vs_human,hellinger_vs_human
-v3o,running_shoes_single_choice_openai_gpt-4o-mini_20261002T180537189947Z.json,0.30633666,0.40218084,0.16174943,0.11211616,0.36858714
-v3,running_shoes_probabilities_openai_gpt-4o-mini_20261002T180537189947Z.json,0.3160547,0.32804741,0.1076151,0.0745931,0.27929389
-v4b,running_shoes_scores_openai_gpt-4o-mini_20261002T180537189947Z.json,0.24206363,0.29992166,0.089953,0.06235067,0.25527564

@@ -9,11 +9,11 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from scripts.common import build_prompt
-from scripts.config import ExperimentConfig, build_argument_parser
-from scripts.demo_protocol import aggregate_demo
-from scripts.run_experiment import prepare_experiment
-from scripts.run_pipeline import main, parser, resolve_configs, checked_path, checked_input_path, artifact
+from scripts.shared.common import build_prompt
+from scripts.shared.config import ExperimentConfig, build_argument_parser
+from scripts.stages.s01_collect.prompts import aggregate_demo
+from scripts.stages.s01_collect.stage import prepare_experiment
+from scripts.pipeline.cli import main, parser, resolve_configs, checked_path, checked_input_path, artifact
 
 
 class FakeClient:
@@ -52,13 +52,22 @@ class PipelineTests(unittest.TestCase):
         self.clients.append(client)
         return client
     def run_main(self, args):
-        with patch('scripts.run_experiment.create_model_client', side_effect=self.factory), redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()) as err:
+        with patch('scripts.stages.s01_collect.stage.create_model_client', side_effect=self.factory), redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()) as err:
             result = main(args)
         return result, err.getvalue()
     def manifest(self):
         paths = list((self.root / 'outputs').glob('*/manifest.json'))
         self.assertEqual(len(paths), 1)
         return paths[0], json.loads(paths[0].read_text())
+
+    def test_bundled_categories_select_matching_profiles_and_prompts(self):
+        """Resolve bundled category inputs without explicit path arguments."""
+        for category in ('running_shoes', 'fast_food', 'streaming_services'):
+            with self.subTest(category=category):
+                args = parser().parse_args(['--category', category, '--dry-run'])
+                config = resolve_configs(args)[0]
+                self.assertEqual(config.profiles.name, f'{category}.csv')
+                self.assertEqual(config.prompts_dir.name, category)
 
     def test_full_pipeline_and_local_rerun_keep_models_and_mappings_separate(self):
         code, errors = self.run_main(self.args)
@@ -101,7 +110,7 @@ class PipelineTests(unittest.TestCase):
         self.assertIn('different model directory', errors)
 
     def test_dry_run_needs_no_sdk_and_records_matched_prompts(self):
-        with patch('scripts.run_experiment.create_model_client') as factory, redirect_stdout(io.StringIO()):
+        with patch('scripts.stages.s01_collect.stage.create_model_client') as factory, redirect_stdout(io.StringIO()):
             self.assertEqual(main(self.args + ['--dry-run']), 0)
             factory.assert_not_called()
         path, manifest = self.manifest()
@@ -207,7 +216,7 @@ class ProtocolTests(unittest.TestCase):
 
     def test_demo_prompt_wording_and_per_style_seed(self):
         import random
-        args = build_argument_parser().parse_args(['--protocol', 'demo', '--profiles', 'data/demo/profiles_runningshoes.csv', '--num-profiles', '2', '--seed', '20260907'])
+        args = build_argument_parser().parse_args(['--protocol', 'demo', '--profiles', 'data/profiles/running_shoes.csv', '--num-profiles', '2', '--seed', '20260907'])
         config = ExperimentConfig.from_args(args)
         category, samples, _ = prepare_experiment(config)
         for index, style in enumerate(config.prompt_styles, 1):
@@ -222,9 +231,9 @@ class ProtocolTests(unittest.TestCase):
 
 class NumericalTests(unittest.TestCase):
     def test_chunked_nearest_distance_matches_direct_calculation(self):
-        from scripts.run_pipeline import preflight_analysis
+        from scripts.pipeline.registry import preflight_analysis
         preflight_analysis([6])
-        from scripts.analysis.reachable import nearest_tv_distances
+        from scripts.stages.s06_reachable.stage import nearest_tv_distances
         import numpy as np
         rng = np.random.default_rng(42)
         reachable = rng.dirichlet(np.ones(4), size=600)
@@ -233,9 +242,9 @@ class NumericalTests(unittest.TestCase):
         np.testing.assert_allclose(nearest_tv_distances(targets, reachable, chunk_size=3), expected)
 
     def test_mapping_initialization_supports_short_score_ranges(self):
-        from scripts.run_pipeline import preflight_analysis
+        from scripts.pipeline.registry import preflight_analysis
         preflight_analysis([5])
-        from scripts.analysis.sinkhorn import initial_eta, baseline_row_probs, collect_v4_scores
+        from scripts.stages.s05_sinkhorn.stage import initial_eta, baseline_row_probs, collect_v4_scores
         import numpy as np
         for size in (2, 4, 9):
             self.assertEqual(initial_eta('smooth_random', size, np.random.default_rng(42)).shape, (size,))
@@ -246,10 +255,10 @@ class NumericalTests(unittest.TestCase):
         self.assertAlmostEqual(baseline_row_probs(scores, temperature)[0, 0], 1 / (1 + math.e))
 
     def test_weighted_decomposition_components_and_angle_are_consistent(self):
-        from scripts.run_pipeline import preflight_analysis
+        from scripts.pipeline.registry import preflight_analysis
         preflight_analysis([3])
-        from scripts.analysis.context import AnalysisContext, MODES
-        from scripts.analysis.decomposition import run
+        from scripts.pipeline.context_types import AnalysisContext, MODES
+        from scripts.stages.s03_decomposition.stage import run
         import numpy as np
         with tempfile.TemporaryDirectory() as directory, redirect_stdout(io.StringIO()):
             root = Path(directory)

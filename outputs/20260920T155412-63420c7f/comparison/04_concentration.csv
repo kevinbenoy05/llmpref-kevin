@@ -1,2 +1,0 @@
-provider,model,experiment_id,modes,observed_c,observed_r,null_mean_c,null_sd_c,z_sigma,p_right_tail,mc_reps
-openai,gpt-4o-mini,20260920T155412-63420c7f,"v3o,v3,v4b",0.93463812,0.97797005,0.00012668,0.17443744,5.35728702,0.0,200000

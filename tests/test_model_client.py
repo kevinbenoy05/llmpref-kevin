@@ -5,7 +5,7 @@ from types import SimpleNamespace
 import unittest
 from unittest.mock import Mock, patch
 
-from scripts.model_client import ModelClient
+from scripts.stages.s01_collect.client import ModelClient
 
 
 class HTTPFailure(Exception):
@@ -34,7 +34,7 @@ class ModelClientTests(unittest.TestCase):
         response = Mock()
         response.model_dump.return_value = completion()
         self.create.return_value = response
-        with patch("scripts.model_client.time.perf_counter", side_effect=[10.0, 10.75]):
+        with patch("scripts.stages.s01_collect.client.time.perf_counter", side_effect=[10.0, 10.75]):
             result = client.query("Choose a shoe.")
         self.create.assert_called_once_with(
             model="test-model",
@@ -87,7 +87,7 @@ class ModelClientTests(unittest.TestCase):
     def test_three_retries_stop_after_four_attempts_with_exponential_backoff(self):
         client = self.make_client()
         self.create.side_effect = HTTPFailure(429)
-        with patch("scripts.model_client.time.sleep") as sleep:
+        with patch("scripts.stages.s01_collect.client.time.sleep") as sleep:
             result = client.query("Choose")
         self.assertEqual(self.create.call_count, 4)
         self.assertEqual([call.args[0] for call in sleep.call_args_list], [1, 2, 4])
@@ -103,7 +103,7 @@ class ModelClientTests(unittest.TestCase):
             with self.subTest(failure=failure, status=getattr(failure, "status_code", None)):
                 client = self.make_client(retry_delay=0.25)
                 self.create.side_effect = [failure, completion("Adidas")]
-                with patch("scripts.model_client.time.sleep") as sleep:
+                with patch("scripts.stages.s01_collect.client.time.sleep") as sleep:
                     result = client.query("Choose")
                 self.assertEqual(result["attempts"], 2)
                 self.assertEqual(result["response_text"], "Adidas")
@@ -117,7 +117,7 @@ class ModelClientTests(unittest.TestCase):
             with self.subTest(failure=failure, status=getattr(failure, "status_code", None)):
                 client = self.make_client()
                 self.create.side_effect = failure
-                with patch("scripts.model_client.time.sleep") as sleep:
+                with patch("scripts.stages.s01_collect.client.time.sleep") as sleep:
                     result = client.query("Choose")
                 self.create.assert_called_once()
                 sleep.assert_not_called()
@@ -127,7 +127,7 @@ class ModelClientTests(unittest.TestCase):
     def test_zero_retries_and_key_redaction(self):
         client = self.make_client(max_retries=0)
         self.create.side_effect = HTTPFailure(500, "rejected secret-test-key")
-        with patch("scripts.model_client.time.sleep") as sleep:
+        with patch("scripts.stages.s01_collect.client.time.sleep") as sleep:
             result = client.query("Choose")
         self.create.assert_called_once()
         sleep.assert_not_called()
@@ -138,7 +138,7 @@ class ModelClientTests(unittest.TestCase):
         client = self.make_client()
         raw = {"id": "malformed", "choices": []}
         self.create.return_value = raw
-        with patch("scripts.model_client.time.sleep") as sleep:
+        with patch("scripts.stages.s01_collect.client.time.sleep") as sleep:
             result = client.query("Choose")
         self.assertEqual(result["raw_response"], raw)
         self.assertTrue(result["query_error"])

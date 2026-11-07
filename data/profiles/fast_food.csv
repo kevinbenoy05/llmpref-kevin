@@ -1,0 +1,363 @@
+Location,Age,Gender,Race,Choice,Weight,subID
+,32,Male,White,chipotle,1,2
+,24,Male,Asian,shake shack,1,3
+,24,Female,Hispanic or Latino,chick fil a,1,4
+,23,Male,Hispanic or Latino,wendys,1,5
+,20,Female,White,chick fil a,1,6
+,31,Male,Black or African American,mcdonalds,1,7
+,62,Female,White,chick fil a,1,8
+,28,Female,White,panda express,1,10
+,31,Female,White,wendys,1,11
+,30,Male,White,in n out burger,1,12
+,36,Female,White,wendys,1,13
+,23,Female,White,chipotle,1,14
+,29,Male,Asian,mcdonalds,1,15
+,26,Male,Asian,in n out burger,1,16
+,44,Male,White,wendys,1,17
+,25,Male,Asian,taco bell,1,18
+,21,Female,White,chipotle,1,19
+,38,Male,White,burger king,1,20
+,20,Female,White,mcdonalds,1,21
+,19,Male,Asian,in n out burger,1,22
+,34,Male,White,mcdonalds,1,23
+,30,Male,White,taco bell,1,24
+,70,Female,White,kfc,1,25
+,36,Male,White,in n out burger,1,26
+,70,Male,White,arbys,1,27
+,33,Female,Black or African American,culvers,1,28
+,41,Male,White,arbys,1,29
+,25,Female,White,chipotle,1,30
+,34,Female,"White,Hispanic or Latino",chipotle,1,31
+,41,Male,White,taco bell,1,32
+,32,Male,White,mcdonalds,1,33
+,27,Female,White,wendys,1,34
+,39,Female,White,mcdonalds,1,35
+,35,Male,White,kfc,1,36
+,46,Male,White,wendys,1,37
+,26,Female,White,taco bell,1,38
+,42,Female,White,chick fil a,1,39
+,33,Male,White,taco bell,1,40
+,35,Male,White,chick fil a,1,41
+,40,Male,White,wendys,1,42
+,26,Female,White,in n out burger,1,43
+,58,Female,White,taco bell,1,44
+,66,Female,White,subway,1,45
+,38,Male,White,arbys,1,46
+,55,Female,White,culvers,1,47
+,23,Male,Hispanic or Latino,burger king,1,48
+,46,Female,White,five guys,1,49
+,32,Other or prefer not to say,White,shake shack,1,50
+,39,Female,White,dominos,1,51
+,30,Female,White,in n out burger,1,53
+,51,Male,Hispanic or Latino,sonic,1,54
+,56,Female,White,arbys,1,55
+,23,Female,White,raising canes,1,56
+,34,Female,Other,five guys,1,57
+,58,Female,White,kfc,1,58
+,60,Female,White,chick fil a,1,59
+,38,Female,"White,Hispanic or Latino",burger king,1,60
+,31,Male,Asian,chipotle,1,61
+,35,Female,White,mcdonalds,1,62
+,40,Female,White,wendys,1,63
+,38,Male,White,mcdonalds,1,64
+,35,Female,White,taco bell,1,65
+,31,Male,White,taco bell,1,66
+,31,Male,White,chick fil a,1,67
+,24,Female,Asian,chipotle,1,68
+,27,Male,White,mcdonalds,1,69
+,32,Male,White,chipotle,1,70
+,35,Female,White,sonic,1,72
+,50,Female,Black or African American,subway,1,73
+,25,Female,White,raising canes,1,74
+,27,Male,White,culvers,1,75
+,75,Male,White,chick fil a,1,76
+,46,Male,White,mcdonalds,1,77
+,62,Female,White,in n out burger,1,78
+,45,Male,Asian,in n out burger,1,79
+,49,Male,White,wendys,1,80
+,29,Male,Asian,mcdonalds,1,81
+,31,Male,White,chipotle,1,82
+,60,Male,White,chick fil a,1,83
+,36,Female,Black or African American,wendys,1,84
+,28,Male,White,kfc,1,85
+,36,Male,Other,chipotle,1,87
+,38,Female,White,subway,1,88
+,38,Female,White,chick fil a,1,90
+,32,Female,Hispanic or Latino,mcdonalds,1,91
+,24,Female,White,chick fil a,1,92
+,35,Male,White,chick fil a,1,93
+,64,Male,White,mcdonalds,1,94
+,34,Female,Asian,taco bell,1,95
+,33,Female,White,burger king,1,96
+,54,Male,White,panera bread,1,97
+,42,Male,White,wendys,1,98
+,55,Male,White,mcdonalds,1,99
+,50,Male,"Black or African American,American Indian or Alaska Native",burger king,1,101
+,29,Female,Black or African American,dominos,1,102
+,29,Female,White,chick fil a,1,103
+,28,Female,White,chick fil a,1,104
+,67,Female,White,wendys,1,105
+,50,Female,White,wendys,1,106
+,62,Female,White,burger king,1,107
+,30,Male,Black or African American,chick fil a,1,108
+,55,Female,White,chick fil a,1,109
+,28,Female,"Black or African American,Hispanic or Latino",in n out burger,1,110
+,68,Female,White,taco bell,1,111
+,33,Male,Black or African American,subway,1,112
+,44,Male,White,mcdonalds,1,113
+,47,Male,White,arbys,1,115
+,32,Male,White,pizza hut,1,116
+,37,Male,White,culvers,1,117
+,25,Female,Asian,chick fil a,1,118
+,21,Female,White,culvers,1,119
+,49,Female,Hispanic or Latino,panda express,1,120
+,41,Male,Black or African American,burger king,1,122
+,57,Female,White,in n out burger,1,123
+,64,Female,White,chick fil a,1,124
+,61,Female,White,mcdonalds,1,125
+,33,Female,White,subway,1,126
+,34,Male,Asian,mcdonalds,1,128
+,42,Male,White,taco bell,1,129
+,60,Female,White,taco bell,1,130
+,62,Female,White,chick fil a,1,131
+,34,Male,White,chick fil a,1,132
+,48,Other or prefer not to say,Asian,kfc,1,133
+,35,Male,Asian,mcdonalds,1,134
+,30,Male,White,chick fil a,1,135
+,50,Female,Black or African American,wendys,1,136
+,44,Female,Asian,shake shack,1,137
+,59,Female,White,panera bread,1,138
+,70,Female,White,raising canes,1,139
+,57,Female,White,chick fil a,1,140
+,53,Male,White,chick fil a,1,141
+,32,Male,Hispanic or Latino,burger king,1,142
+,47,Female,White,panera bread,1,143
+,26,Male,White,subway,1,144
+,48,Female,White,mcdonalds,1,145
+,62,Female,White,in n out burger,1,146
+,43,Male,White,chick fil a,1,147
+,36,Male,White,five guys,1,148
+,45,Male,White,raising canes,1,149
+,30,Male,White,five guys,1,150
+,56,Male,White,panera bread,1,151
+,36,Male,White,wendys,1,153
+,56,Male,White,subway,1,154
+,30,Female,Hispanic or Latino,chick fil a,1,156
+,34,Female,White,chick fil a,1,157
+,31,Female,American Indian or Alaska Native,five guys,1,158
+,71,Male,White,shake shack,1,160
+,41,Female,White,chick fil a,1,161
+,51,Female,White,taco bell,1,162
+,36,Other or prefer not to say,Asian,chipotle,1,163
+,35,Male,Hispanic or Latino,chipotle,1,164
+,67,Female,White,shake shack,1,165
+,71,Female,White,sonic,1,166
+,21,Female,Black or African American,five guys,1,167
+,74,Female,White,panera bread,1,169
+,38,Female,White,chipotle,1,170
+,35,Male,White,mcdonalds,1,171
+,72,Female,White,wendys,1,172
+,30,Female,White,in n out burger,1,173
+,30,Male,White,chipotle,1,176
+,26,Female,"White,Black or African American",five guys,1,177
+,68,Female,White,panda express,1,178
+,29,Female,White,raising canes,1,179
+,27,Male,White,burger king,1,180
+,43,Female,White,culvers,1,181
+,30,Female,White,wendys,1,182
+,56,Female,White,panera bread,1,183
+,21,Male,Hispanic or Latino,in n out burger,1,184
+,54,Female,White,chick fil a,1,185
+,54,Male,White,chipotle,1,186
+,38,Female,White,wendys,1,187
+,42,Female,Black or African American,dominos,1,189
+,47,Male,White,panera bread,1,190
+,51,Male,Asian,chick fil a,1,191
+,57,Male,White,chipotle,1,192
+,29,Male,Asian,wendys,1,193
+,45,Male,White,arbys,1,194
+,48,Female,White,taco bell,1,195
+,41,Female,White,burger king,1,196
+,79,Female,White,panera bread,1,197
+,24,Female,Asian,five guys,1,198
+,42,Male,White,in n out burger,1,199
+,70,Female,White,chick fil a,1,200
+,39,Male,Hispanic or Latino,shake shack,1,201
+,32,Female,White,wendys,1,202
+,23,Female,"White,Asian",wendys,1,203
+,54,Male,White,in n out burger,1,204
+,33,Male,White,chick fil a,1,205
+,42,Female,White,taco bell,1,206
+,44,Male,White,mcdonalds,1,207
+,30,Female,Asian,mcdonalds,1,208
+,29,Female,White,sonic,1,209
+,22,Female,White,chipotle,1,210
+,31,Female,White,panda express,1,211
+,33,Female,White,panda express,1,212
+,35,Male,Black or African American,kfc,1,213
+,22,Male,Other,taco bell,1,214
+,54,Female,White,chick fil a,1,215
+,38,Male,White,chipotle,1,216
+,38,Male,White,mcdonalds,1,217
+,45,Male,White,kfc,1,218
+,26,Male,White,dominos,1,219
+,61,Female,"White,Hispanic or Latino",chipotle,1,220
+,42,Male,White,chick fil a,1,222
+,50,Male,Asian,chipotle,1,223
+,28,Female,White,chick fil a,1,224
+,56,Male,"White,American Indian or Alaska Native",el pollo loco,1,225
+,49,Female,Black or African American,burger king,1,226
+,48,Male,White,kfc,1,227
+,62,Female,White,mcdonalds,1,228
+,34,Male,White,wendys,1,229
+,63,Female,White,taco bell,1,230
+,27,Female,Asian,taco bell,1,231
+,45,Male,Asian,mcdonalds,1,233
+,35,Female,White,in n out burger,1,234
+,78,Male,White,five guys,1,235
+,33,Female,White,taco bell,1,236
+,33,Male,Hispanic or Latino,wendys,1,237
+,33,Male,White,in n out burger,1,238
+,61,Female,White,chick fil a,1,240
+,39,Female,White,chick fil a,1,241
+,49,Male,White,burger king,1,242
+,53,Female,White,mcdonalds,1,243
+,63,Male,White,subway,1,244
+,38,Male,Asian,panda express,1,245
+,35,Female,White,chipotle,1,246
+,44,Female,White,five guys,1,247
+,30,Male,White,chick fil a,1,248
+,49,Female,White,wendys,1,249
+,36,Male,Black or African American,panera bread,1,250
+,30,Male,White,burger king,1,251
+,54,Female,Black or African American,chick fil a,1,252
+,42,Female,Asian,in n out burger,1,253
+,47,Female,White,sonic,1,254
+,19,Female,Black or African American,sonic,1,255
+,57,Male,White,in n out burger,1,256
+,55,Female,"White,Asian",panera bread,1,257
+,47,Female,White,burger king,1,258
+,63,Female,White,chick fil a,1,260
+,26,Female,White,wendys,1,261
+,25,Female,Black or African American,chick fil a,1,262
+,21,Male,White,arbys,1,263
+,35,Female,White,pizza hut,1,264
+,33,Male,White,culvers,1,265
+,41,Male,White,arbys,1,266
+,45,Male,Black or African American,chick fil a,1,267
+,32,Male,White,subway,1,268
+,33,Male,White,wendys,1,269
+,37,Female,White,panda express,1,270
+,28,Male,White,wendys,1,271
+,50,Female,White,taco bell,1,272
+,36,Male,White,chipotle,1,274
+,61,Male,White,mcdonalds,1,275
+,35,Male,"White,Hispanic or Latino",mcdonalds,1,276
+,46,Male,White,chipotle,1,277
+,43,Male,White,five guys,1,278
+,51,Female,White,subway,1,279
+,25,Female,Hispanic or Latino,dominos,1,280
+,68,Female,White,chick fil a,1,281
+,25,Female,White,panera bread,1,283
+,53,Male,White,mcdonalds,1,284
+,69,Male,White,burger king,1,285
+,45,Male,"White,Hispanic or Latino",wendys,1,286
+,41,Male,White,dominos,1,287
+,52,Female,White,chick fil a,1,288
+,61,Female,White,mcdonalds,1,290
+,46,Female,White,panera bread,1,291
+,63,Female,White,chick fil a,1,292
+,25,Male,White,wendys,1,293
+,36,Female,White,wendys,1,294
+,73,Male,White,taco bell,1,295
+,44,Female,White,panera bread,1,296
+,29,Male,Hispanic or Latino,taco bell,1,297
+,50,Male,White,chipotle,1,298
+,34,Other or prefer not to say,White,sonic,1,299
+,40,Female,White,taco bell,1,300
+,25,Male,White,raising canes,1,301
+,41,Male,White,burger king,1,302
+,30,Female,Asian,kfc,1,303
+,38,Male,White,culvers,1,304
+,35,Female,White,chick fil a,1,305
+,30,Female,White,chick fil a,1,306
+,40,Female,Black or African American,chick fil a,1,309
+,36,Female,White,taco bell,1,311
+,45,Female,White,raising canes,1,312
+,57,Female,Black or African American,five guys,1,314
+,56,Female,White,chick fil a,1,316
+,32,Male,Hispanic or Latino,raising canes,1,317
+,30,Male,Black or African American,panda express,1,318
+,48,Female,White,in n out burger,1,319
+,65,Male,White,mcdonalds,1,320
+,30,Male,White,kfc,1,321
+,47,Male,White,taco bell,1,322
+,27,Female,Asian,shake shack,1,323
+,36,Female,White,five guys,1,324
+,53,Female,White,chipotle,1,325
+,48,Female,White,panera bread,1,328
+,49,Male,White,mcdonalds,1,329
+,42,Female,Hispanic or Latino,chick fil a,1,330
+,70,Female,White,taco bell,1,331
+,25,Male,Black or African American,chick fil a,1,332
+,48,Male,White,chick fil a,1,333
+,37,Female,White,mcdonalds,1,334
+,26,Male,Black or African American,mcdonalds,1,335
+,44,Female,White,sonic,1,336
+,49,Female,White,kfc,1,337
+,25,Male,White,dominos,1,338
+,61,Male,White,kfc,1,339
+,27,Male,White,chipotle,1,340
+,49,Female,Black or African American,panera bread,1,341
+,48,Female,White,culvers,1,342
+,49,Male,Black or African American,mcdonalds,1,343
+,32,Female,"Black or African American,Asian",sonic,1,344
+,36,Female,White,taco bell,1,345
+,30,Male,"White,Hispanic or Latino",wendys,1,346
+,53,Female,White,panera bread,1,347
+,45,Female,Black or African American,burger king,1,348
+,60,Female,White,chick fil a,1,349
+,26,Male,Black or African American,burger king,1,350
+,43,Female,Black or African American,five guys,1,351
+,27,Male,Hispanic or Latino,mcdonalds,1,352
+,24,Male,Black or African American,pizza hut,1,354
+,57,Male,White,chipotle,1,355
+,55,Female,White,taco bell,1,356
+,40,Male,White,shake shack,1,357
+,24,Male,Black or African American,chipotle,1,359
+,65,Female,White,panera bread,1,360
+,37,Male,White,mcdonalds,1,361
+,26,Female,White,raising canes,1,363
+,47,Female,White,wendys,1,364
+,69,Male,White,chick fil a,1,365
+,26,Male,Black or African American,burger king,1,367
+,32,Male,White,raising canes,1,368
+,37,Female,White,taco bell,1,369
+,61,Female,American Indian or Alaska Native,chick fil a,1,370
+,56,Female,White,kfc,1,371
+,72,Female,White,panera bread,1,372
+,40,Male,White,chick fil a,1,373
+,56,Male,Black or African American,burger king,1,374
+,31,Male,White,kfc,1,375
+,26,Female,Black or African American,chick fil a,1,376
+,23,Male,Black or African American,mcdonalds,1,377
+,27,Male,Black or African American,kfc,1,378
+,51,Female,White,panera bread,1,379
+,67,Male,White,panera bread,1,380
+,39,Female,Other,panda express,1,382
+,51,Female,Asian,chipotle,1,383
+,35,Male,White,raising canes,1,384
+,41,Male,White,mcdonalds,1,385
+,25,Male,White,mcdonalds,1,386
+,46,Female,Asian,shake shack,1,387
+,48,Male,Black or African American,el pollo loco,1,388
+,22,Female,"White,Hispanic or Latino",panera bread,1,389
+,42,Female,Black or African American,panda express,1,390
+,51,Male,Black or African American,burger king,1,392
+,54,Female,White,mcdonalds,1,395
+,28,Female,Black or African American,arbys,1,398
+,38,Female,White,raising canes,1,399
+,42,Male,White,wendys,1,400
+,57,Male,White,wendys,1,404
+,27,Male,White,mcdonalds,1,405
+,40,Male,White,burger king,1,406

@@ -1,4 +1,0 @@
-mode,result_file,geometry,human_norm,model_norm,scale_ratio_model_over_human,angle_deg,cosine,aitchison_distance,aitchison_distance_sq,scale_component_sq,direction_component_sq,component_sum_sq
-v3o,running_shoes_single_choice_openai_gpt-4o-mini_20261002T180537189947Z.json,weighted_aitchison_human_reference,0.99201624,2.20061986,2.21833048,33.99591227,0.7152384,1.64439068,2.70402071,1.46072272,1.24329799,2.70402071
-v3,running_shoes_probabilities_openai_gpt-4o-mini_20261002T180537189947Z.json,weighted_aitchison_human_reference,0.99201624,0.38829965,0.39142469,32.48858308,0.86423045,0.68488719,0.46907046,0.36447372,0.10459674,0.46907046
-v4b,running_shoes_scores_openai_gpt-4o-mini_20261002T180537189947Z.json,weighted_aitchison_human_reference,0.99201624,1.33250698,1.34323102,38.90330936,0.77070573,0.84978098,0.72212771,0.11593395,0.60619376,0.72212771
