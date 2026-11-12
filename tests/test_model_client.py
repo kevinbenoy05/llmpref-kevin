@@ -79,6 +79,38 @@ class ModelClientTests(unittest.TestCase):
             "max_completion_tokens": 800,
         })
 
+    def test_responses_api_sends_max_output_tokens_and_reads_message_text(self):
+        sdk = Mock()
+        sdk.responses.create.return_value = {
+            "id": "resp-test",
+            "output": [
+                {"type": "reasoning", "summary": []},
+                {"type": "message", "role": "assistant",
+                 "content": [{"type": "output_text", "text": "Ni"}, {"type": "output_text", "text": "ke"}]},
+            ],
+            "usage": {"input_tokens": 10, "output_tokens": 30, "total_tokens": 40,
+                      "output_tokens_details": {"reasoning_tokens": 28}},
+        }
+        client = ModelClient("secret-test-key", "https://provider.example/v1", "test-model", client=sdk,
+                             temperature=None, top_p=None, max_tokens=500, openai_api="responses")
+        result = client.query("Choose")
+        sdk.chat.completions.create.assert_not_called()
+        self.assertEqual(sdk.responses.create.call_args.kwargs, {
+            "model": "test-model", "input": [{"role": "user", "content": "Choose"}],
+            "max_output_tokens": 500, "store": False,
+        })
+        self.assertEqual(result["response_text"], "Nike")
+        self.assertEqual(result["response_id"], "resp-test")
+        self.assertEqual(result["usage"], {"prompt_tokens": 10, "completion_tokens": 30, "total_tokens": 40})
+
+    def test_responses_api_is_openai_only_and_rejects_seed(self):
+        with self.assertRaises(ValueError):
+            ModelClient("k", None, "m", client=Mock(), provider="claude", top_p=None, openai_api="responses")
+        with self.assertRaises(ValueError):
+            ModelClient("k", None, "m", client=Mock(), model_seed=1, openai_api="responses")
+        with self.assertRaises(ValueError):
+            ModelClient("k", None, "m", client=Mock(), openai_api="completions")
+
     def test_missing_sdk_reports_actionable_import_error(self):
         with patch.dict("sys.modules", {"openai": None}):
             with self.assertRaisesRegex(ImportError, "pip install -r requirements.txt"):

@@ -47,6 +47,8 @@ def build_argument_parser() -> argparse.ArgumentParser:
     parser.add_argument("--top-p", type=optional_float, default=argparse.SUPPRESS, help="0–1 or 'none'; default 1 for OpenAI, omitted for Claude/Gemini.")
     parser.add_argument("--max-tokens", type=int, default=800)
     parser.add_argument("--token-parameter", choices=("max_tokens", "max_completion_tokens"), default="max_tokens")
+    parser.add_argument("--openai-api", choices=("chat", "responses"), default="chat",
+                        help="OpenAI endpoint: Chat Completions (default) or the Responses API, which *-pro models require.")
     parser.add_argument("--softmax-temperature", type=float, default=1.0, help="Positive score-to-probability temperature.")
     parser.add_argument("--output-dir", type=Path, default=PROJECT_ROOT / "outputs",
                         help="Parent directory for a new timestamped experiment folder (default: outputs).")
@@ -91,6 +93,7 @@ class ExperimentConfig:
     api_key_env: str
     dry_run: bool
     provider: str = "openai"
+    openai_api: str = "chat"
     protocol: str = "paired"
     experiment_id: str | None = None
 
@@ -133,7 +136,8 @@ class ExperimentConfig:
 
     def validate(self) -> None:
         """Reject unsafe or unsupported stage-1 configuration values."""
-        validate_provider_settings(self.provider, self.temperature, self.top_p, self.token_parameter, self.model_seed)
+        validate_provider_settings(self.provider, self.temperature, self.top_p, self.token_parameter, self.model_seed,
+                                   self.openai_api)
         if not self.category.strip() or self.category in (".", "..") or "/" in self.category or "\\" in self.category:
             raise ValueError("--category must be a CSV filename stem, without directory separators.")
         if not self.model.strip():

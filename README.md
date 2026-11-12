@@ -128,7 +128,9 @@ Shared command-line settings apply to all selected models, with existing provide
 }
 ```
 
-Use exact selected `provider:model` labels as keys. Supported overrides are temperature, top_p, max_tokens, token_parameter, model_seed, timeout, max_retries, retry_delay, api_base, and api_key_env. The latter names an environment variable; it does not contain a key. Omitted sampling values are not sent. Choose settings accepted by the particular model; provider support does not imply every model accepts every parameter.
+Use exact selected `provider:model` labels as keys. Supported overrides are temperature, top_p, max_tokens, token_parameter, openai_api, model_seed, timeout, max_retries, retry_delay, api_base, and api_key_env. The latter names an environment variable; it does not contain a key. Omitted sampling values are not sent. Choose settings accepted by the particular model; provider support does not imply every model accepts every parameter.
+
+OpenAI models that are not available on Chat Completions (such as the `*-pro` models) need `"openai_api": "responses"` (or `--openai-api responses`). The Responses API always sends the cap as `max_output_tokens`, which includes reasoning tokens, so `token_parameter` is ignored there; it does not accept `model_seed`.
 
 Experiment inputs, shuffling, and score-conversion temperature remain shared. Effective request settings are saved in each response file.
 

@@ -113,7 +113,7 @@ def create_model_client(config: ExperimentConfig) -> ModelClient:
     return ModelClient(
         api_key=api_key, api_base=config.api_base, model=config.model, provider=config.provider,
         temperature=config.temperature, top_p=config.top_p, max_tokens=config.max_tokens,
-        token_parameter=config.token_parameter, model_seed=config.model_seed,
+        token_parameter=config.token_parameter, model_seed=config.model_seed, openai_api=config.openai_api,
         timeout=config.timeout, max_retries=config.max_retries, retry_delay=config.retry_delay,
     )
 

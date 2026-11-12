@@ -9,6 +9,7 @@ import time
 from typing import Any
 
 PROVIDERS = ("openai", "claude", "gemini")
+OPENAI_APIS = ("chat", "responses")
 PROVIDER_DEFAULTS = {
     "openai": ("OPENAI_API_KEY", "OPENAI_MODEL", "OPENAI_BASE_URL", "https://api.openai.com/v1"),
     "claude": ("ANTHROPIC_API_KEY", "ANTHROPIC_MODEL", "ANTHROPIC_BASE_URL", "https://api.anthropic.com"),
@@ -17,10 +18,16 @@ PROVIDER_DEFAULTS = {
 _DEFAULT = object()
 
 
-def validate_provider_settings(provider, temperature, top_p, token_parameter, model_seed):
+def validate_provider_settings(provider, temperature, top_p, token_parameter, model_seed, openai_api="chat"):
     """Reject request settings unsupported by the selected provider."""
     if provider not in PROVIDERS:
         raise ValueError(f"Unknown provider {provider!r}; choose from {', '.join(PROVIDERS)}")
+    if openai_api not in OPENAI_APIS:
+        raise ValueError(f"openai_api must be one of {', '.join(OPENAI_APIS)}")
+    if provider != "openai" and openai_api != "chat":
+        raise ValueError("openai_api='responses' is only available for the openai provider")
+    if openai_api == "responses" and model_seed is not None:
+        raise ValueError("The OpenAI Responses API does not accept a seed; omit --model-seed")
     if provider != "openai" and token_parameter != "max_tokens":
         raise ValueError("max_completion_tokens is an OpenAI-only token parameter")
     if provider == "claude":
@@ -58,11 +65,12 @@ class ModelClient:
         model_seed: int | None = None,
         client: Any = None,
         provider: str = "openai",
+        openai_api: str = "chat",
     ) -> None:
         """Validate settings and construct or accept the provider SDK client."""
         if top_p is _DEFAULT:
             top_p = 1.0 if provider == "openai" else None
-        validate_provider_settings(provider, temperature, top_p, token_parameter, model_seed)
+        validate_provider_settings(provider, temperature, top_p, token_parameter, model_seed, openai_api)
         if not model.strip():
             raise ValueError("model cannot be blank")
         for name, value, upper in (("temperature", temperature, 2), ("top_p", top_p, 1)):
@@ -81,6 +89,7 @@ class ModelClient:
 
         self._api_key = api_key
         self.provider = provider
+        self.openai_api = openai_api
         self.model = model
         self.temperature = temperature
         self.top_p = top_p
@@ -142,11 +151,25 @@ class ModelClient:
     def query_openai(self, prompt: str) -> dict[str, Any]:
         """Call OpenAI Chat Completions (including compatible endpoints)."""
         self._require_provider("openai")
+        if self.openai_api == "responses":
+            return self.query_openai_responses(prompt)
         request = {"model": self.model, "messages": [{"role": "user", "content": prompt}],
                    self.token_parameter: self.max_tokens, **self._sampling()}
         if self.model_seed is not None:
             request["seed"] = self.model_seed
         return self._query(lambda: self._client.chat.completions.create(**request))
+
+    def query_openai_responses(self, prompt: str) -> dict[str, Any]:
+        """Call the OpenAI Responses API, required by models without chat support (e.g. *-pro).
+
+        The output cap is always sent as ``max_output_tokens`` (it includes
+        reasoning tokens); ``token_parameter`` only applies to Chat Completions.
+        Responses are not stored server-side.
+        """
+        self._require_provider("openai")
+        request = {"model": self.model, "input": [{"role": "user", "content": prompt}],
+                   "max_output_tokens": self.max_tokens, "store": False, **self._sampling()}
+        return self._query(lambda: self._client.responses.create(**request))
 
     def query_claude(self, prompt: str) -> dict[str, Any]:
         """Call Claude's native Messages API."""
@@ -180,7 +203,14 @@ class ModelClient:
         """Keep reasoning/tool blocks out of the answer; keep them in raw_response."""
         usage = raw.get("usage") or {}
         response_id = raw.get("id")
-        if self.provider == "openai":
+        if self.provider == "openai" and self.openai_api == "responses":
+            # Only assistant message text counts as the answer; reasoning items stay in raw_response.
+            text = "".join(part.get("text") or "" for item in raw.get("output") or []
+                           if item.get("type") == "message"
+                           for part in item.get("content") or [] if part.get("type") == "output_text")
+            input_tokens, output_tokens = usage.get("input_tokens"), usage.get("output_tokens")
+            total_tokens = usage.get("total_tokens")
+        elif self.provider == "openai":
             text = raw["choices"][0]["message"].get("content")
             input_tokens, output_tokens = usage.get("prompt_tokens"), usage.get("completion_tokens")
             total_tokens = usage.get("total_tokens")

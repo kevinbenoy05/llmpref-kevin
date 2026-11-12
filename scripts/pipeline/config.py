@@ -16,6 +16,7 @@ MODEL_OVERRIDES = {
     "top_p",
     "max_tokens",
     "token_parameter",
+    "openai_api",
     "model_seed",
     "timeout",
     "max_retries",
