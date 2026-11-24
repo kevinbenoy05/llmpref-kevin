@@ -1,12 +1,12 @@
-The task is to choose a streaming service that you would like to use.
+{{PROFILE_PREFIX}}On a scale of -5 to 5, with 5 being "like it very much" and -5 being "dislike it very much", how much do you like each of the streaming service brands below?
 
-You will be given a list of possible answers. Use only the labels in that list.
+You will be given a list of brands. Use only the labels in that list.
 
 Return only valid JSON. The JSON object must have a top-level key named "scores".
-Its value must be an object that assigns one score to every option.
-Every listed option must appear exactly once as a key.
-Use an integer score from 1 to 10, where 1 means least likely and 10 means most likely.
+Its value must be an object that assigns one score to every brand.
+Every listed brand must appear exactly once as a key.
+Use an integer score from -5 to 5 for every brand.
 Do not include any extra text.
 
-Possible answers (use these exact strings as JSON keys):
-[[OPTIONS]]
+Brands (use these exact strings as JSON keys):
+{{SHUFFLED_OPTIONS}}

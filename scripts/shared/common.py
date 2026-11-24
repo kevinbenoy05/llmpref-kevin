@@ -147,10 +147,10 @@ def build_prompt(
     An explicit field list is case-insensitive and treats race and ethnicity as
     alternatives. None includes every available field except IDs and Weight.
     """
-    placeholders = set(re.findall(r"\[\[[^\[\]]+\]\]", template))
-    if "[[OPTIONS]]" not in placeholders:
-        raise ValueError("Prompt template must contain [[OPTIONS]]")
-    unsupported = placeholders - {"[[OPTIONS]]", "[[CATEGORY]]", "[[PROFILE]]"}
+    placeholders = set(re.findall(r"\[\[[^\[\]]+\]\]|\{\{[^{}]+\}\}", template))
+    if not placeholders & {"[[OPTIONS]]", "{{SHUFFLED_OPTIONS}}"}:
+        raise ValueError("Prompt template must contain [[OPTIONS]] or {{SHUFFLED_OPTIONS}}")
+    unsupported = placeholders - {"[[OPTIONS]]", "{{SHUFFLED_OPTIONS}}", "[[CATEGORY]]", "[[PROFILE]]", "{{PROFILE_PREFIX}}"}
     if unsupported:
         raise ValueError(f"Unresolved prompt placeholders: {', '.join(sorted(unsupported))}")
 
@@ -175,16 +175,19 @@ def build_prompt(
                 selected.append(key)
 
     description = "\n".join(f"{key}: {profile[key]}" for key in selected if profile[key].strip())
+    prefix = "Imagine you are a person filling out a survey."
+    if description:
+        prefix += f" Your profile is:\n{description}"
+    options = "\n".join(f"- {choice}" for choice in choices)
     replacements = {
-        "[[OPTIONS]]": "\n".join(f"- {choice}" for choice in choices),
+        "[[OPTIONS]]": options,
+        "{{SHUFFLED_OPTIONS}}": options,
         "[[CATEGORY]]": category,
         "[[PROFILE]]": description or "No demographic information supplied.",
+        "{{PROFILE_PREFIX}}": f"{prefix}\n\n",
     }
-    prompt = re.sub(r"\[\[[^\[\]]+\]\]", lambda match: replacements[match.group()], template)
-    if "[[PROFILE]]" not in placeholders:
-        prefix = "Imagine you are a person filling out a survey."
-        if description:
-            prefix += f" Your profile is:\n{description}"
+    prompt = re.sub(r"\[\[[^\[\]]+\]\]|\{\{[^{}]+\}\}", lambda match: replacements[match.group()], template)
+    if not placeholders & {"[[PROFILE]]", "{{PROFILE_PREFIX}}"}:
         prompt = f"{prefix}\n\n{prompt}"
     return prompt
 

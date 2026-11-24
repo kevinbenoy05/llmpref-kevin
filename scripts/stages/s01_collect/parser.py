@@ -114,8 +114,8 @@ def _numeric_entries(
         number = _number(value, f"Value for {name!r}")
         if style == "probabilities" and number < 0:
             raise ValueError(f"Probability for {name!r} must be nonnegative")
-        if style == "scores" and not 1 <= number <= 10:
-            raise ValueError(f"Score for {name!r} must be between 1 and 10")
+        if style == "scores" and not -5 <= number <= 5:
+            raise ValueError(f"Score for {name!r} must be between -5 and 5")
         entries.append((name, canonical, number))
 
     missing = [choice for choice in category.choices if choice not in seen_choices]

@@ -20,17 +20,21 @@ def build_demo_prompt(template, category, choices, profile, style, profile_field
     location = fields.get("location", "").strip()
     include_location = bool(location) and (selected_fields is None or "location" in selected_fields)
     prompt = template.strip()
-    if "[[OPTIONS]]" not in prompt:
-        raise ValueError("Prompt template must contain [[OPTIONS]]")
+    if "[[OPTIONS]]" not in prompt and "{{SHUFFLED_OPTIONS}}" not in prompt:
+        raise ValueError("Prompt template must contain [[OPTIONS]] or {{SHUFFLED_OPTIONS}}")
     if category != "running_shoes":
         prompt = prompt.replace("a running shoe brand", f"a product in {category.replace('_', ' ')}")
-    prompt = prompt.replace("[[CATEGORY]]", category).replace("[[OPTIONS]]", json.dumps(choices, ensure_ascii=False, indent=2))
-    if "[[" in prompt:
-        raise ValueError("Unsupported placeholder in demo prompt")
+    options = json.dumps(choices, ensure_ascii=False, indent=2)
+    prompt = (prompt.replace("[[CATEGORY]]", category).replace("[[OPTIONS]]", options)
+              .replace("{{SHUFFLED_OPTIONS}}", options))
     if style == "single_choice":
         prompt += "\n\nReturn exactly one label from the provided list as plain text only.\nDo not return JSON and do not add explanations."
     origin = f" from {location}" if include_location else ""
-    return f"Imagine you are a {fields['age']} year old {race} {fields['gender']}{origin} filling out a survey. {prompt}"
+    prefix = f"Imagine you are a {fields['age']} year old {race} {fields['gender']}{origin} filling out a survey. "
+    prompt = prompt.replace("{{PROFILE_PREFIX}}", prefix) if "{{PROFILE_PREFIX}}" in prompt else prefix + prompt
+    if "[[" in prompt or "{{" in prompt:
+        raise ValueError("Unsupported placeholder in demo prompt")
+    return prompt
 
 
 def aggregate_demo(results, choices, style, temperature=1.0):

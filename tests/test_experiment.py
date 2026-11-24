@@ -60,7 +60,7 @@ class ExperimentTests(unittest.TestCase):
         client = FakeModel([
             "Coke", "Pepsi",
             '{"probabilities":{"Coke":2,"pepsi":2}}', '{"probabilities":{"Coke":1,"pepsi":3}}',
-            '{"scores":{"Coke":10,"pepsi":1}}', '{"scores":{"Coke":1,"pepsi":10}}',
+            '{"scores":{"Coke":5,"pepsi":-4}}', '{"scores":{"Coke":-4,"pepsi":5}}',
         ])
         report = self.run_quietly(self.config, client)
         self.assertEqual(len(client.prompts), 6)

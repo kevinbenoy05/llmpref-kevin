@@ -77,11 +77,11 @@ class ParserTests(unittest.TestCase):
                 self.assertEqual(result["probabilities"], {})
 
     def test_softmax_known_formula_and_no_phantom_other_mass(self):
-        result = self.parse("scores", '{"scores": {"Coke": 8, "Pepsi": 7}}')
+        result = self.parse("scores", '{"scores": {"Coke": -2, "Pepsi": -3}}')
         self.assert_distribution(result)
         self.assertAlmostEqual(result["probabilities"]["Coca-Cola"], 1 / (1 + math.exp(-1)))
         self.assertEqual(result["probabilities"]["__other__"], 0)
-        self.assertEqual(result["scores"], {"Coca-Cola": 8, "Pepsi": 7})
+        self.assertEqual(result["scores"], {"Coca-Cola": -2, "Pepsi": -3})
 
     def test_softmax_unknown_options_are_transformed_before_pooling(self):
         result = self.parse("scores", '{"Coke": 2, "Pepsi": 2, "Sprite": 2, "Fanta": 2}')
@@ -89,7 +89,7 @@ class ParserTests(unittest.TestCase):
         self.assertEqual(result["probabilities"], {"Coca-Cola": 0.25, "Pepsi": 0.25, "__other__": 0.5})
 
     def test_softmax_temperature_and_tiny_temperature_are_stable(self):
-        response = '{"Coke": 10, "Pepsi": 1}'
+        response = '{"Coke": 5, "Pepsi": -4}'
         tiny = self.parse("scores", response, 5e-324)
         self.assert_distribution(tiny)
         self.assertEqual(tiny["probabilities"]["Coca-Cola"], 1)
@@ -98,13 +98,16 @@ class ParserTests(unittest.TestCase):
         self.assertLess(warm["probabilities"]["Coca-Cola"], cool["probabilities"]["Coca-Cola"])
 
     def test_scores_and_temperatures_validate_ranges(self):
-        for value in [0, 11, -1, True, "8", None]:
+        for value in [6, -6, 10, True, "3", None]:
             with self.subTest(value=value):
                 result = self.parse("scores", json.dumps({"Coke": value, "Pepsi": 5}))
                 self.assertTrue(result["parse_error"])
+        for value in [-5, 0, 5]:
+            with self.subTest(value=value):
+                self.assertFalse(self.parse("scores", json.dumps({"Coke": value, "Pepsi": 5}))["parse_error"])
         for temperature in [0, -1, float("inf"), float("nan"), True]:
             with self.subTest(temperature=temperature):
-                self.assertTrue(self.parse("scores", '{"Coke": 8, "Pepsi": 5}', temperature)["parse_error"])
+                self.assertTrue(self.parse("scores", '{"Coke": 3, "Pepsi": 5}', temperature)["parse_error"])
 
     def test_malformed_or_deeply_nested_json_does_not_crash(self):
         for response in ['{"Coke":', "[" * 2000 + "]" * 2000, '```json\n{"Coke": 1}\n']:

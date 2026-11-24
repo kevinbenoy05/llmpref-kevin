@@ -29,7 +29,7 @@ STYLE_TO_VERSION = {"probabilities": "v3", "single_choice": "v3o", "scores": "v4
 VERSION_DESCRIPTIONS = {
     "v3": "Probability distribution over the options.",
     "v3o": "One direct choice from the options.",
-    "v4b": "Integer score from 1 to 10 for each option.",
+    "v4b": "Integer score from -5 to 5 for each option.",
 }
 CATEGORY_NAMES = {
     "fast_food": "fastfood",
@@ -57,6 +57,7 @@ class ExportError(Exception):
 
 
 def sha256(path: Path) -> str:
+    """Return the SHA-256 hex digest of a file's bytes."""
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
@@ -72,11 +73,13 @@ def repo_relative(path_text: str) -> str:
 
 
 def parse_timestamp(text: str) -> datetime:
+    """Parse an ISO timestamp, converting timezone-aware values to UTC."""
     stamp = datetime.fromisoformat(text)
     return stamp.astimezone(timezone.utc) if stamp.tzinfo else stamp
 
 
 def select_model(manifests: dict[Path, dict], wanted: str | None) -> str:
+    """Pick the one model label to export, using --model when several exist."""
     labels = sorted({label for m in manifests.values() for label in m.get("models", {})})
     if wanted:
         matches = [l for l in labels if wanted in (l, l.split(":", 1)[-1])]
@@ -102,6 +105,7 @@ def profile_prefix(profile: dict, config: dict, redact: bool) -> tuple[str, list
     fields = [keys["age"], race_key, keys["gender"]] + ([location_key] if use_location else [])
 
     def value(key: str) -> str:
+        """Return a profile value, or a [FIELD] placeholder when redacting."""
         return f"[{key.upper()}]" if redact else str(profile[key]).strip() if key == location_key else str(profile[key])
 
     origin = f" from {value(location_key)}" if use_location else ""
@@ -111,6 +115,7 @@ def profile_prefix(profile: dict, config: dict, redact: bool) -> tuple[str, list
 
 
 def load_raw(path: Path, category: str, version: str, allow_incomplete: bool) -> dict:
+    """Load one raw stage-1 output file and reject dry or incomplete runs."""
     payload = json.loads(path.read_text(encoding="utf-8"))
     config = payload.get("config", {})
     where = f"{category}/{version} ({path.name})"
@@ -160,6 +165,7 @@ def uniform(values: dict[str, object]) -> object:
 
 
 def build_run_id(timestamps: list[datetime], label: str) -> str:
+    """Build a run name from the first and last timestamps plus a label."""
     start, end = min(timestamps), max(timestamps)
     if start.date() == end.date():
         return f"{start:%Y-%m-%dT%H-%M-%S}_to_{end:%H-%M-%S}_{label}"
@@ -167,6 +173,7 @@ def build_run_id(timestamps: list[datetime], label: str) -> str:
 
 
 def export(args: argparse.Namespace) -> Path:
+    """Package one output folder into a shareable run archive."""
     source = Path(args.folder).resolve()
     if not (source / "manifest.json").is_file():
         raise ExportError(f"{source} is not an output folder (no manifest.json); "
@@ -374,6 +381,7 @@ def export(args: argparse.Namespace) -> Path:
 
 
 def main() -> None:
+    """Parse command-line arguments and run the export."""
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("folder", help="One output folder, e.g. outputs/shuffle/<experiment_id>")
     parser.add_argument("--author", required=True, help="Real name of the person responsible for the run")

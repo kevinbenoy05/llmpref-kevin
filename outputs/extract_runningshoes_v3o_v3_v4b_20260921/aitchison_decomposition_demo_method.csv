@@ -1,4 +1,0 @@
-mode,result_file,geometry,human_norm,model_norm,scale_ratio_model_over_human,angle_deg,cosine,aitchison_distance,aitchison_distance_sq,scale_component_sq,direction_component_sq,component_sum_sq
-v3o,v3o_raw_extract.csv,weighted_aitchison_human_reference,0.99201624,2.15073354,2.16804268,27.65726394,0.84256647,1.41930066,2.01441436,1.34262578,0.67178858,2.01441436
-v3,v3_raw_extract.csv,weighted_aitchison_human_reference,0.99201624,0.51366496,0.51779894,28.36769841,0.85318078,0.61518088,0.37844752,0.22881995,0.14962757,0.37844752
-v4b,v4b_standard_raw_extract.csv,weighted_aitchison_human_reference,0.99201624,1.21760033,1.2273996,37.53787968,0.79560604,0.73800721,0.54465465,0.05088818,0.49376647,0.54465465

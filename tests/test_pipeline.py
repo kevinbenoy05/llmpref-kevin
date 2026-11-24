@@ -27,7 +27,7 @@ class FakeClient:
         self.prompts.append(prompt)
         reverse = self.config.provider == 'claude'
         if 'named "scores"' in prompt:
-            text = json.dumps({'scores': {'a': 2 if reverse else 9, 'b': 6, 'c': 9 if reverse else 2}})
+            text = json.dumps({'scores': {'a': -3 if reverse else 4, 'b': 1, 'c': 4 if reverse else -3}})
         elif 'named "probabilities"' in prompt:
             text = json.dumps({'probabilities': {'a': .1 if reverse else .7, 'b': .2, 'c': .7 if reverse else .1}})
         else:
@@ -226,7 +226,12 @@ class ProtocolTests(unittest.TestCase):
                 rng.shuffle(expected)
                 self.assertEqual(sample['choices_by_style'][style], expected)
         self.assertTrue(samples[0]['prompts']['single_choice'].startswith('Imagine you are a 32 year old White Male filling out a survey. The task is to choose a running shoe brand'))
-        self.assertIn('Use an integer score from 1 to 10', samples[0]['prompts']['scores'])
+        scores_prompt = samples[0]['prompts']['scores']
+        self.assertTrue(scores_prompt.startswith('Imagine you are a 32 year old White Male filling out a survey. On a scale of -5 to 5'))
+        self.assertIn('each of the running shoe brands below?', scores_prompt)
+        self.assertIn('Use an integer score from -5 to 5 for every brand.', scores_prompt)
+        self.assertEqual(scores_prompt.count('Imagine you are'), 1)
+        self.assertNotIn('{{', scores_prompt)
 
 
 class NumericalTests(unittest.TestCase):
