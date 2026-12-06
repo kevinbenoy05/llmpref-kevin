@@ -147,61 +147,41 @@ def label_points(axis: plt.Axes, points: list[dict[str, object]]) -> None:
         )
 
 
-def plot_category(rows: list[dict[str, object]], labels: list[str], category: str, destination: Path) -> None:
-    """Draw one figure: a row per model, a column per prompt style, every product labeled."""
-    # __other__ has no human share and sits at (0, 0), so leave it off the chart.
-    selected = [row for row in rows if row["category"] == category and row["product"] != "__other__"]
-    methods = list(METHODS.items())
-    # Human share is identical in every panel, so all panels share one x range; the model
-    # share differs per panel, so each y range fits its own data.
-    x_upper = max(float(r["human_share"]) for r in selected) * 1.6
+def draw_panel(axis: plt.Axes, points: list[dict[str, object]], x_upper: float, style: dict[str, str]) -> None:
+    """Draw one human-vs-model scatter panel with the diagonal and product labels."""
     lower = -LINTHRESH * 0.3
+    y_upper = max(float(r["model_share"]) for r in points) * 1.6
 
-    figure, axes = plt.subplots(len(labels), len(methods), figsize=(16, 5.2 * len(labels)), squeeze=False)
-    figure.subplots_adjust(left=0.08, right=0.98, top=0.9, bottom=0.07, wspace=0.18, hspace=0.22)
+    axis.set_xscale("symlog", linthresh=LINTHRESH, linscale=0.3)
+    axis.set_yscale("symlog", linthresh=LINTHRESH, linscale=0.3)
+    axis.set_xlim(lower, x_upper)
+    axis.set_ylim(lower, y_upper)
+    style_share_axis(axis.xaxis, x_upper)
+    style_share_axis(axis.yaxis, y_upper)
 
-    for row_index, label in enumerate(labels):
-        style = MODEL_STYLES[row_index % len(MODEL_STYLES)]
-        for column_index, (method, method_details) in enumerate(methods):
-            axis = axes[row_index][column_index]
-            points = [r for r in selected if r["model"] == label and r["method"] == method]
-            y_upper = max(float(r["model_share"]) for r in points) * 1.6
+    line_end = max(x_upper, y_upper)
+    axis.plot([0, line_end], [0, line_end], color=MUTED, linewidth=1, linestyle="--", zorder=1)
+    axis.scatter(
+        [float(r["human_share"]) for r in points],
+        [float(r["model_share"]) for r in points],
+        s=34,
+        color=style["color"],
+        marker=style["marker"],
+        edgecolor="white",
+        linewidth=0.6,
+        zorder=3,
+    )
+    label_points(axis, points)
 
-            axis.set_xscale("symlog", linthresh=LINTHRESH, linscale=0.3)
-            axis.set_yscale("symlog", linthresh=LINTHRESH, linscale=0.3)
-            axis.set_xlim(lower, x_upper)
-            axis.set_ylim(lower, y_upper)
-            style_share_axis(axis.xaxis, x_upper)
-            style_share_axis(axis.yaxis, y_upper)
+    axis.grid(alpha=0.22)
+    axis.set_axisbelow(True)
+    for side in ("top", "right"):
+        axis.spines[side].set_visible(False)
 
-            line_end = max(x_upper, y_upper)
-            axis.plot([0, line_end], [0, line_end], color=MUTED, linewidth=1, linestyle="--", zorder=1)
-            axis.scatter(
-                [float(r["human_share"]) for r in points],
-                [float(r["model_share"]) for r in points],
-                s=34,
-                color=style["color"],
-                marker=style["marker"],
-                edgecolor="white",
-                linewidth=0.6,
-                zorder=3,
-            )
-            label_points(axis, points)
 
-            axis.grid(alpha=0.22)
-            axis.set_axisbelow(True)
-            for side in ("top", "right"):
-                axis.spines[side].set_visible(False)
-            if row_index == 0:
-                axis.set_title(method_details["label"], fontsize=13, weight="bold", color=TEXT, pad=10)
-            if row_index == len(labels) - 1:
-                axis.set_xlabel("Human share")
-            if column_index == 0:
-                axis.set_ylabel("Model share")
-                axis.annotate(label, xy=(-0.24, 0.5), xycoords="axes fraction", rotation=90,
-                              ha="center", va="center", fontsize=14, weight="bold", color=style["color"])
-
-    figure.suptitle(f"{CATEGORIES[category]['label']}: human vs model share by product", fontsize=16, weight="bold")
+def finish_grid_figure(figure: plt.Figure, title: str, destination: Path) -> None:
+    """Add the shared title and reading note, then save."""
+    figure.suptitle(title, fontsize=16, weight="bold")
     figure.text(
         0.5,
         0.958,
@@ -215,10 +195,75 @@ def plot_category(rows: list[dict[str, object]], labels: list[str], category: st
     plt.close(figure)
 
 
+def plot_category(rows: list[dict[str, object]], labels: list[str], category: str, destination: Path) -> None:
+    """Draw one figure: a row per model, a column per prompt style, every product labeled."""
+    # __other__ has no human share and sits at (0, 0), so leave it off the chart.
+    selected = [row for row in rows if row["category"] == category and row["product"] != "__other__"]
+    methods = list(METHODS.items())
+    # Human share is identical in every panel, so all panels share one x range; the model
+    # share differs per panel, so each y range fits its own data.
+    x_upper = max(float(r["human_share"]) for r in selected) * 1.6
+
+    figure, axes = plt.subplots(len(labels), len(methods), figsize=(16, 5.2 * len(labels)), squeeze=False)
+    figure.subplots_adjust(left=0.08, right=0.98, top=0.9, bottom=0.07, wspace=0.18, hspace=0.22)
+
+    for row_index, label in enumerate(labels):
+        style = MODEL_STYLES[row_index % len(MODEL_STYLES)]
+        for column_index, (method, method_details) in enumerate(methods):
+            axis = axes[row_index][column_index]
+            points = [r for r in selected if r["model"] == label and r["method"] == method]
+            draw_panel(axis, points, x_upper, style)
+            if row_index == 0:
+                axis.set_title(method_details["label"], fontsize=13, weight="bold", color=TEXT, pad=10)
+            if row_index == len(labels) - 1:
+                axis.set_xlabel("Human share")
+            if column_index == 0:
+                axis.set_ylabel("Model share")
+                axis.annotate(label, xy=(-0.24, 0.5), xycoords="axes fraction", rotation=90,
+                              ha="center", va="center", fontsize=14, weight="bold", color=style["color"])
+
+    finish_grid_figure(figure, f"{CATEGORIES[category]['label']}: human vs model share by product", destination)
+
+
+def plot_model(rows: list[dict[str, object]], label: str, style: dict[str, str], destination: Path) -> None:
+    """Draw one figure for one model: a row per category, a column per prompt style."""
+    selected = [row for row in rows if row["model"] == label and row["product"] != "__other__"]
+    categories = [category for category in CATEGORIES if any(r["category"] == category for r in selected)]
+    methods = list(METHODS.items())
+
+    figure, axes = plt.subplots(len(categories), len(methods), figsize=(16, 5.2 * len(categories)), squeeze=False)
+    figure.subplots_adjust(left=0.08, right=0.98, top=0.9, bottom=0.07, wspace=0.18, hspace=0.22)
+
+    for row_index, category in enumerate(categories):
+        in_category = [r for r in selected if r["category"] == category]
+        # Human shares differ by category, so each row gets its own x range.
+        x_upper = max(float(r["human_share"]) for r in in_category) * 1.6
+        for column_index, (method, method_details) in enumerate(methods):
+            axis = axes[row_index][column_index]
+            points = [r for r in in_category if r["method"] == method]
+            draw_panel(axis, points, x_upper, style)
+            if row_index == 0:
+                axis.set_title(method_details["label"], fontsize=13, weight="bold", color=TEXT, pad=10)
+            if row_index == len(categories) - 1:
+                axis.set_xlabel("Human share")
+            if column_index == 0:
+                axis.set_ylabel("Model share")
+                axis.annotate(CATEGORIES[category]["label"], xy=(-0.24, 0.5), xycoords="axes fraction",
+                              rotation=90, ha="center", va="center", fontsize=14, weight="bold", color=TEXT)
+
+    finish_grid_figure(figure, f"{label}: human vs model share by product", destination)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("models", nargs="+", type=parse_model, metavar="LABEL=FOLDER")
     parser.add_argument("--output-dir", type=Path, required=True)
+    parser.add_argument(
+        "--by",
+        choices=("category", "model"),
+        default="category",
+        help="One figure per category (rows = models) or one figure per model (rows = categories)",
+    )
     args = parser.parse_args()
 
     labels = [label for label, _ in args.models]
@@ -234,6 +279,14 @@ def main() -> None:
         writer.writeheader()
         writer.writerows(rows)
     print(csv_path)
+
+    if args.by == "model":
+        for index, label in enumerate(labels):
+            slug = "".join(ch if ch.isalnum() or ch in "-." else "_" for ch in label)
+            destination = output_dir / f"{slug}_human_vs_model_scatter.png"
+            plot_model(rows, label, MODEL_STYLES[index % len(MODEL_STYLES)], destination)
+            print(destination)
+        return
 
     for category in CATEGORIES:
         destination = output_dir / f"{category}_human_vs_model_scatter.png"
