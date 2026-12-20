@@ -235,6 +235,68 @@ class ProtocolTests(unittest.TestCase):
 
 
 class NumericalTests(unittest.TestCase):
+    def test_enclosing_cap_matches_known_cases_and_brute_force(self):
+        from scripts.stages.s04_concentration.enclosing_cap import cap_area_fraction, cap_cos_radius, cap_radius_deg
+        import numpy as np
+
+        def gram(points):
+            return points @ points.T
+
+        # Three orthonormal dots: circumcap centred on (1,1,1)/sqrt(3).
+        self.assertAlmostEqual(float(cap_cos_radius(np.eye(3))), 1 / math.sqrt(3))
+        # Identical dots: zero area.
+        self.assertAlmostEqual(float(cap_area_fraction(cap_cos_radius(np.ones((3, 3))))), 0.0)
+        # Third dot between the farthest pair: the cap's diameter is that pair (60 deg apart).
+        arc = np.array([[1, 0, 0], [math.cos(math.radians(60)), math.sin(math.radians(60)), 0],
+                        [math.cos(math.radians(20)), math.sin(math.radians(20)), 0]])
+        self.assertAlmostEqual(float(cap_radius_deg(cap_cos_radius(gram(arc)))), 30.0)
+        # Three dots 120 deg apart on a great circle: a hemisphere.
+        ring = np.array([[math.cos(t), math.sin(t), 0] for t in (0, 2 * math.pi / 3, 4 * math.pi / 3)])
+        self.assertAlmostEqual(float(cap_area_fraction(cap_cos_radius(gram(ring)))), 0.5)
+
+        # Brute force: search for the best centre, zooming in around the best so far.
+        rng = np.random.default_rng(7)
+
+        def best_cos(points):
+            cand = rng.normal(size=(20000, 3))
+            cand /= np.linalg.norm(cand, axis=1, keepdims=True)
+            best = cand[np.argmax(np.min(cand @ points.T, axis=1))]
+            for scale in np.geomspace(.05, 1e-8, 40):
+                cand = np.vstack([best, best + rng.normal(scale=scale, size=(2000, 3))])
+                cand /= np.linalg.norm(cand, axis=1, keepdims=True)
+                best = cand[np.argmax(np.min(cand @ points.T, axis=1))]
+            return float(np.min(points @ best))
+
+        triples = []
+        for _ in range(25):
+            base = rng.normal(size=3)
+            pts = base + rng.normal(scale=rng.uniform(.05, 2), size=(3, 3))
+            triples.append(pts / np.linalg.norm(pts, axis=1, keepdims=True))
+        batch = cap_cos_radius(np.stack([gram(t) for t in triples]))
+        for points, cos_r in zip(triples, batch):
+            self.assertAlmostEqual(float(cos_r), best_cos(points), places=5)
+
+    def test_stage4_reports_enclosing_cap(self):
+        from scripts.pipeline.registry import preflight_analysis
+        preflight_analysis([4])
+        from scripts.pipeline.context_types import AnalysisContext, MODES
+        from scripts.stages.s04_concentration.stage import run
+        import numpy as np
+        with tempfile.TemporaryDirectory() as directory, redirect_stdout(io.StringIO()):
+            root = Path(directory)
+            choices = ['a', 'b', 'c', 'd']
+            dists = {'v3o': [.5, .3, .1, .1], 'v3': [.45, .3, .15, .1], 'v4b': [.4, .35, .15, .1]}
+            payloads = {m: {'config': {}, 'aggregate': {'probabilities': dict(zip(choices, dists[m]))}} for m in MODES}
+            ctx = AnalysisContext('test', 'test:model', choices, [{'Weight': 100}],
+                                  np.array([.4, .3, .2, .1]), payloads,
+                                  {m: root / f'{m}.json' for m in MODES}, root,
+                                  {'analysis_seed': 1, 'mc_reps': 2000})
+            with run(ctx)['summary'].open() as handle:
+                row = next(csv.DictReader(handle))
+            area, radius = float(row['cap_area_pct']), float(row['cap_radius_deg'])
+            self.assertAlmostEqual(area, 100 * (1 - math.cos(math.radians(radius))) / 2, places=6)
+            self.assertLess(area, float(row['null_mean_cap_area_pct']))
+
     def test_chunked_nearest_distance_matches_direct_calculation(self):
         from scripts.pipeline.registry import preflight_analysis
         preflight_analysis([6])
