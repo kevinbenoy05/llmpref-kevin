@@ -61,6 +61,33 @@ def cap_cos_radius(gram: np.ndarray) -> np.ndarray:
     return cos_r[0] if single else cos_r
 
 
+def cap_geometry(points: np.ndarray) -> tuple[np.ndarray, np.ndarray, float]:
+    """Place three Euclidean unit vectors on an ordinary 3D sphere.
+
+    Returns (coords, centre, cos_r): the three dots as rows of 3D coordinates
+    (exact; all angles preserved), the smallest cap's centre, and cos(radius).
+    Used for drawing; the statistics come from cap_cos_radius alone.
+    """
+    points = np.asarray(points, dtype=float)
+    q, _ = np.linalg.qr(points.T)
+    coords = points @ q
+    coords /= np.linalg.norm(coords, axis=1, keepdims=True)
+    gram = np.clip(coords @ coords.T, -1.0, 1.0)
+    cos_r = float(cap_cos_radius(gram))
+
+    pairs = ((0, 1, 2), (0, 2, 1), (1, 2, 0))
+    i, j, k = min(pairs, key=lambda p: gram[p[0], p[1]])
+    if gram[i, k] + gram[j, k] >= 1.0 + gram[i, j] - 1e-12:
+        centre = coords[i] + coords[j]
+    elif np.linalg.det(gram) > 1e-12:
+        centre = np.linalg.solve(gram, np.ones(3)) @ coords
+    else:
+        centre = np.cross(coords[1] - coords[0], coords[2] - coords[0])
+    norm = np.linalg.norm(centre)
+    centre = centre / norm if norm > 0 else coords[0]
+    return coords, centre, cos_r
+
+
 def cap_area_fraction(cos_r: np.ndarray) -> np.ndarray:
     """Return the cap's area as a fraction of the full 3D sphere."""
     return (1.0 - np.asarray(cos_r, dtype=float)) / 2.0

@@ -296,6 +296,13 @@ class NumericalTests(unittest.TestCase):
             area, radius = float(row['cap_area_pct']), float(row['cap_radius_deg'])
             self.assertAlmostEqual(area, 100 * (1 - math.cos(math.radians(radius))) / 2, places=6)
             self.assertLess(area, float(row['null_mean_cap_area_pct']))
+            # Saved 3D dots all lie within the cap, and at least one sits on its edge.
+            with (root / '04_weighted_aitchison_concentration' / 'weighted_aitchison_sphere_points_results.csv').open() as handle:
+                pts = {r['point']: np.array([float(r[k]) for k in 'xyz']) for r in csv.DictReader(handle)}
+            cos_r = math.cos(math.radians(radius))
+            dots = [float(pts[m] @ pts['cap_centre']) for m in MODES]
+            self.assertTrue(all(d >= cos_r - 1e-6 for d in dots))
+            self.assertAlmostEqual(min(dots), cos_r, places=6)
 
     def test_chunked_nearest_distance_matches_direct_calculation(self):
         from scripts.pipeline.registry import preflight_analysis

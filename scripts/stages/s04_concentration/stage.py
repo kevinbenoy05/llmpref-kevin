@@ -8,7 +8,7 @@ import numpy as np
 
 from scripts.shared.math import compute_reliability_weights, weighted_clr, weighted_dot, weighted_norm
 from scripts.pipeline.context import MODES, aggregate_distribution
-from scripts.stages.s04_concentration.enclosing_cap import cap_area_fraction, cap_cos_radius, cap_radius_deg
+from scripts.stages.s04_concentration.enclosing_cap import cap_area_fraction, cap_cos_radius, cap_geometry, cap_radius_deg
 
 
 
@@ -175,7 +175,18 @@ def run(ctx) -> dict:
         for c, wi, pi in zip(choices, w, ref_probs):
             writer.writerow([c, f"{float(wi):.10f}", f"{float(pi):.10f}"])
 
+    # The three dots and the cap centre in 3D coordinates, for drawing the sphere.
+    points_csv = out_dir / f"weighted_aitchison_sphere_points_{ts}.csv"
+    with points_csv.open("w", encoding="utf-8", newline="") as f:
+        writer = csv.writer(f)
+        writer.writerow(["point", "x", "y", "z"])
+        if np.isfinite(cap_cos_obs):
+            coords, centre, _ = cap_geometry(np.stack(dirs) * np.sqrt(w)[None, :])
+            for name, xyz in [*zip(MODES, coords), ("cap_centre", centre)]:
+                writer.writerow([name, *(f"{float(v):.10f}" for v in xyz)])
+
     print(csv_path)
     print(weights_csv)
+    print(points_csv)
 
-    return {"summary": csv_path, "weights": weights_csv}
+    return {"summary": csv_path, "weights": weights_csv, "sphere_points": points_csv}
